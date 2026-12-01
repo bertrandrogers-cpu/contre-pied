@@ -50008,7 +50008,7 @@
   "p": 0.6011,
   "odds": null,
   "min_odds": 1.71,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-186899:w2",
   "kind": "contre_pied",
   "created": "2026-11-30T09:39:12.908220+01:00"
@@ -50023,7 +50023,7 @@
   "p": 0.594,
   "odds": null,
   "min_odds": 1.73,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-186896:w2",
   "kind": "contre_pied",
   "created": "2026-11-30T09:39:12.908220+01:00"
@@ -50053,7 +50053,7 @@
   "p": 0.535,
   "odds": null,
   "min_odds": 1.93,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-186862:w2",
   "kind": "contre_pied",
   "created": "2026-11-30T09:39:12.908220+01:00"
@@ -50158,7 +50158,7 @@
   "p": 0.3744,
   "odds": null,
   "min_odds": 2.75,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-186852:s1",
   "kind": "contre_pied",
   "created": "2026-11-30T09:39:12.908220+01:00"
@@ -50173,7 +50173,7 @@
   "p": 0.8162,
   "odds": null,
   "min_odds": 1.26,
-  "result": null,
+  "result": "won",
   "uid": "solide:tn-186852:w2",
   "kind": "solide",
   "created": "2026-11-30T09:39:12.908220+01:00"
@@ -50188,7 +50188,7 @@
   "p": 0.648,
   "odds": null,
   "min_odds": 1.59,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-186900:jeux-:25.5",
   "kind": "stat",
   "created": "2026-11-30T09:39:12.908220+01:00"
@@ -50487,12 +50487,12 @@
     "p": 0.3744,
     "odds": null,
     "min_odds": 2.75,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.3744,
   "odds": 2.75,
-  "result": null,
+  "result": "lost",
   "created": "2026-11-30T09:39:12.908220+01:00"
  },
  {
@@ -50505,7 +50505,7 @@
   "p": 0.6456,
   "odds": null,
   "min_odds": 1.6,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-186860:jeux+:19.5",
   "kind": "stat",
   "created": "2026-11-30T17:14:56.624940+01:00"
@@ -50564,12 +50564,12 @@
     "p": 0.6011,
     "odds": null,
     "min_odds": 1.71,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.20107,
   "odds": 5.43,
-  "result": null,
+  "result": "lost",
   "created": "2026-11-30T17:14:56.624940+01:00"
  },
  {
@@ -50587,7 +50587,7 @@
     "p": 0.3744,
     "odds": null,
     "min_odds": 2.75,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-186906",
@@ -50640,7 +50640,7 @@
   ],
   "p": 0.01766,
   "odds": 65.64,
-  "result": null,
+  "result": "lost",
   "created": "2026-11-30T17:14:56.624940+01:00"
  },
  {
@@ -50658,7 +50658,7 @@
     "p": 0.535,
     "odds": null,
     "min_odds": 1.93,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-186852",
@@ -50670,7 +50670,7 @@
     "p": 0.3744,
     "odds": null,
     "min_odds": 2.75,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-186906",
@@ -50771,7 +50771,557 @@
   ],
   "p": 0.00089,
   "odds": 1121.9,
-  "result": null,
+  "result": "lost",
   "created": "2026-11-30T17:14:56.624940+01:00"
+ },
+ {
+  "match_id": "tn-186895",
+  "match": "Abigail Rencheli - Varvara Lepchenko",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-01T17:30:00+01:00",
+  "key": "w1",
+  "label": "Victoire Abigail Rencheli",
+  "p": 0.6523,
+  "odds": null,
+  "min_odds": 1.58,
+  "result": null,
+  "uid": "contre_pied:tn-186895:w1",
+  "kind": "contre_pied",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186866",
+  "match": "Mariam Bolkvadze - Veronika Podrez",
+  "league": "WTA · Open Angers Loire Trélazé",
+  "ko": "2026-12-02T20:00:00+01:00",
+  "key": "s2",
+  "label": "Veronika Podrez gagne au moins un set",
+  "p": 0.7931,
+  "odds": null,
+  "min_odds": 1.3,
+  "result": null,
+  "uid": "solide:tn-186866:s2",
+  "kind": "solide",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186895",
+  "match": "Abigail Rencheli - Varvara Lepchenko",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-01T17:30:00+01:00",
+  "key": "s1",
+  "label": "Abigail Rencheli gagne au moins un set",
+  "p": 0.7913,
+  "odds": null,
+  "min_odds": 1.3,
+  "result": null,
+  "uid": "solide:tn-186895:s1",
+  "kind": "solide",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186898",
+  "match": "Bianca Jolie Fernandez - Ipek Oz",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-01T16:00:00+01:00",
+  "key": "s1",
+  "label": "Bianca Jolie Fernandez gagne au moins un set",
+  "p": 0.7851,
+  "odds": null,
+  "min_odds": 1.31,
+  "result": null,
+  "uid": "solide:tn-186898:s1",
+  "kind": "solide",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186895",
+  "match": "Abigail Rencheli - Varvara Lepchenko",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-01T17:30:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6446,
+  "odds": null,
+  "min_odds": 1.6,
+  "result": null,
+  "uid": "stat:tn-186895:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186870",
+  "match": "Diana Martynov - Katarina Zavatska",
+  "league": "WTA · Open Angers Loire Trélazé",
+  "ko": "2026-12-02T20:00:00+01:00",
+  "key": "jeux-:25.5",
+  "label": "Moins de 25,5 jeux dans le match",
+  "p": 0.6442,
+  "odds": null,
+  "min_odds": 1.6,
+  "result": null,
+  "uid": "stat:tn-186870:jeux-:25.5",
+  "kind": "stat",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186859",
+  "match": "Teodora Kostovic - Jessika Ponchet",
+  "league": "WTA · Open Angers Loire Trélazé",
+  "ko": "2026-12-02T20:00:00+01:00",
+  "key": "jeux+:19.5",
+  "label": "Plus de 19,5 jeux dans le match",
+  "p": 0.6432,
+  "odds": null,
+  "min_odds": 1.6,
+  "result": null,
+  "uid": "stat:tn-186859:jeux+:19.5",
+  "kind": "stat",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186866",
+  "match": "Mariam Bolkvadze - Veronika Podrez",
+  "league": "WTA · Open Angers Loire Trélazé",
+  "ko": "2026-12-02T20:00:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6432,
+  "odds": null,
+  "min_odds": 1.6,
+  "result": null,
+  "uid": "stat:tn-186866:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186892",
+  "match": "Lourdes Ayala - Fernanda Labrana",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-01T16:00:00+01:00",
+  "key": "jeux+:19.5",
+  "label": "Plus de 19,5 jeux dans le match",
+  "p": 0.6411,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:tn-186892:jeux+:19.5",
+  "kind": "stat",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186903",
+  "match": "Camila Romero - Marie Vogt",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-01T19:00:00+01:00",
+  "key": "jeux+:19.5",
+  "label": "Plus de 19,5 jeux dans le match",
+  "p": 0.6411,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:tn-186903:jeux+:19.5",
+  "kind": "stat",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186890",
+  "match": "Alexandra Osborne - Mell Reasco Gonzalez",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-01T20:30:00+01:00",
+  "key": "jeux+:19.5",
+  "label": "Plus de 19,5 jeux dans le match",
+  "p": 0.6411,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:tn-186890:jeux+:19.5",
+  "kind": "stat",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186873",
+  "match": "Zhang Shuai - Sarah Iliev",
+  "league": "WTA · Open Angers Loire Trélazé",
+  "ko": "2026-12-02T20:00:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6397,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:tn-186873:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "match_id": "tn-186872",
+  "match": "Oceane Dodin - Alice Tubello",
+  "league": "WTA · Open Angers Loire Trélazé",
+  "ko": "2026-12-01T20:00:00+01:00",
+  "key": "jeux+:19.5",
+  "label": "Plus de 19,5 jeux dans le match",
+  "p": 0.6382,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:tn-186872:jeux+:19.5",
+  "kind": "stat",
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "uid": "combo:9516346d53",
+  "kind": "combo",
+  "name": "Le combiné béton",
+  "legs": [
+   {
+    "match_id": "tn-186866",
+    "match": "Mariam Bolkvadze - Veronika Podrez",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-02T20:00:00+01:00",
+    "key": "s2",
+    "label": "Veronika Podrez gagne au moins un set",
+    "p": 0.7931,
+    "odds": null,
+    "min_odds": 1.3,
+    "result": null
+   },
+   {
+    "match_id": "tn-186895",
+    "match": "Abigail Rencheli - Varvara Lepchenko",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T17:30:00+01:00",
+    "key": "s1",
+    "label": "Abigail Rencheli gagne au moins un set",
+    "p": 0.7913,
+    "odds": null,
+    "min_odds": 1.3,
+    "result": null
+   },
+   {
+    "match_id": "tn-186898",
+    "match": "Bianca Jolie Fernandez - Ipek Oz",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T16:00:00+01:00",
+    "key": "s1",
+    "label": "Bianca Jolie Fernandez gagne au moins un set",
+    "p": 0.7851,
+    "odds": null,
+    "min_odds": 1.31,
+    "result": null
+   }
+  ],
+  "p": 0.49273,
+  "odds": 2.22,
+  "result": null,
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "uid": "combo:3cdc8b1602",
+  "kind": "combo",
+  "name": "Petite chatte",
+  "legs": [
+   {
+    "match_id": "tn-186897",
+    "match": "Despina Papamichail - Miriana Tona",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T19:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Miriana Tona",
+    "p": 0.5478,
+    "odds": null,
+    "min_odds": 1.88,
+    "result": null
+   },
+   {
+    "match_id": "tn-186870",
+    "match": "Diana Martynov - Katarina Zavatska",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-02T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Diana Martynov",
+    "p": 0.6106,
+    "odds": null,
+    "min_odds": 1.69,
+    "result": null
+   },
+   {
+    "match_id": "tn-186893",
+    "match": "Darja Semenistaja - Daria Egorova",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T17:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Daria Egorova",
+    "p": 0.5642,
+    "odds": null,
+    "min_odds": 1.83,
+    "result": null
+   }
+  ],
+  "p": 0.18872,
+  "odds": 5.79,
+  "result": null,
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "uid": "combo:e6e601d1ef",
+  "kind": "combo",
+  "name": "Grosse chatte",
+  "legs": [
+   {
+    "match_id": "tn-186906",
+    "match": "Sol Ailin Larraya Guidi - Tatjana Maria",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T17:30:00+01:00",
+    "key": "w1",
+    "label": "Victoire Sol Ailin Larraya Guidi",
+    "p": 0.443,
+    "odds": null,
+    "min_odds": 2.32,
+    "result": null
+   },
+   {
+    "match_id": "tn-186868",
+    "match": "Clara Burel - Clervie Ngounoue",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-01T18:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Clervie Ngounoue",
+    "p": 0.4439,
+    "odds": null,
+    "min_odds": 2.32,
+    "result": null
+   },
+   {
+    "match_id": "tn-186889",
+    "match": "Justina Gonzalez Daniele - Julia Riera",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T16:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Justina Gonzalez Daniele",
+    "p": 0.4745,
+    "odds": null,
+    "min_odds": 2.17,
+    "result": null
+   },
+   {
+    "match_id": "tn-186872",
+    "match": "Oceane Dodin - Alice Tubello",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-01T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Alice Tubello",
+    "p": 0.5055,
+    "odds": null,
+    "min_odds": 2.04,
+    "result": null
+   },
+   {
+    "match_id": "tn-186851",
+    "match": "Greet Minnen - Lidia Encheva",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-01T13:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Lidia Encheva",
+    "p": 0.5062,
+    "odds": null,
+    "min_odds": 2.03,
+    "result": null
+   }
+  ],
+  "p": 0.02388,
+  "odds": 48.54,
+  "result": null,
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "uid": "combo:3a61c35551",
+  "kind": "combo",
+  "name": "Le ticket à 1000",
+  "legs": [
+   {
+    "match_id": "tn-186851",
+    "match": "Greet Minnen - Lidia Encheva",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-01T13:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Lidia Encheva",
+    "p": 0.5062,
+    "odds": null,
+    "min_odds": 2.03,
+    "result": null
+   },
+   {
+    "match_id": "tn-186858",
+    "match": "Liv Boulard - Elsa Jacquemot",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-01T14:30:00+01:00",
+    "key": "w1",
+    "label": "Victoire Liv Boulard",
+    "p": 0.5272,
+    "odds": null,
+    "min_odds": 1.95,
+    "result": null
+   },
+   {
+    "match_id": "tn-186889",
+    "match": "Justina Gonzalez Daniele - Julia Riera",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T16:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Justina Gonzalez Daniele",
+    "p": 0.4745,
+    "odds": null,
+    "min_odds": 2.17,
+    "result": null
+   },
+   {
+    "match_id": "tn-186898",
+    "match": "Bianca Jolie Fernandez - Ipek Oz",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T16:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Bianca Jolie Fernandez",
+    "p": 0.6343,
+    "odds": null,
+    "min_odds": 1.62,
+    "result": null
+   },
+   {
+    "match_id": "tn-186906",
+    "match": "Sol Ailin Larraya Guidi - Tatjana Maria",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T17:30:00+01:00",
+    "key": "w1",
+    "label": "Victoire Sol Ailin Larraya Guidi",
+    "p": 0.443,
+    "odds": null,
+    "min_odds": 2.32,
+    "result": null
+   },
+   {
+    "match_id": "tn-186893",
+    "match": "Darja Semenistaja - Daria Egorova",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T17:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Daria Egorova",
+    "p": 0.5642,
+    "odds": null,
+    "min_odds": 1.83,
+    "result": null
+   },
+   {
+    "match_id": "tn-186895",
+    "match": "Abigail Rencheli - Varvara Lepchenko",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T17:30:00+01:00",
+    "key": "w1",
+    "label": "Victoire Abigail Rencheli",
+    "p": 0.6523,
+    "odds": null,
+    "min_odds": 1.58,
+    "result": null
+   },
+   {
+    "match_id": "tn-186868",
+    "match": "Clara Burel - Clervie Ngounoue",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-01T18:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Clervie Ngounoue",
+    "p": 0.4439,
+    "odds": null,
+    "min_odds": 2.32,
+    "result": null
+   },
+   {
+    "match_id": "tn-186897",
+    "match": "Despina Papamichail - Miriana Tona",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T19:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Miriana Tona",
+    "p": 0.5478,
+    "odds": null,
+    "min_odds": 1.88,
+    "result": null
+   },
+   {
+    "match_id": "tn-186872",
+    "match": "Oceane Dodin - Alice Tubello",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-01T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Alice Tubello",
+    "p": 0.5055,
+    "odds": null,
+    "min_odds": 2.04,
+    "result": null
+   },
+   {
+    "match_id": "tn-186870",
+    "match": "Diana Martynov - Katarina Zavatska",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-02T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Diana Martynov",
+    "p": 0.6106,
+    "odds": null,
+    "min_odds": 1.69,
+    "result": null
+   },
+   {
+    "match_id": "tn-186866",
+    "match": "Mariam Bolkvadze - Veronika Podrez",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-02T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Veronika Podrez",
+    "p": 0.6453,
+    "odds": null,
+    "min_odds": 1.6,
+    "result": null
+   }
+  ],
+  "p": 0.00063,
+  "odds": 1576.39,
+  "result": null,
+  "created": "2026-12-01T03:30:57.691156+01:00"
+ },
+ {
+  "uid": "coup:2cdf5beb9d",
+  "kind": "coup",
+  "name": "La grosse cote du jour",
+  "legs": [
+   {
+    "match_id": "tn-186906",
+    "match": "Sol Ailin Larraya Guidi - Tatjana Maria",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-01T17:30:00+01:00",
+    "key": "w1",
+    "label": "Victoire Sol Ailin Larraya Guidi",
+    "p": 0.443,
+    "odds": null,
+    "min_odds": 2.32,
+    "result": null
+   },
+   {
+    "match_id": "tn-186868",
+    "match": "Clara Burel - Clervie Ngounoue",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-01T18:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Clervie Ngounoue",
+    "p": 0.4439,
+    "odds": null,
+    "min_odds": 2.32,
+    "result": null
+   }
+  ],
+  "p": 0.19669,
+  "odds": 5.39,
+  "result": null,
+  "created": "2026-12-01T03:30:57.691156+01:00"
  }
 ]
