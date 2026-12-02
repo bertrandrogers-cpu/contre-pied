@@ -49993,7 +49993,7 @@
   "p": 0.6106,
   "odds": null,
   "min_odds": 1.69,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-186870:w1",
   "kind": "contre_pied",
   "created": "2026-11-30T09:39:12.908220+01:00"
@@ -50799,7 +50799,7 @@
   "p": 0.7931,
   "odds": null,
   "min_odds": 1.3,
-  "result": null,
+  "result": "won",
   "uid": "solide:tn-186866:s2",
   "kind": "solide",
   "created": "2026-12-01T03:30:57.691156+01:00"
@@ -50859,7 +50859,7 @@
   "p": 0.6442,
   "odds": null,
   "min_odds": 1.6,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-186870:jeux-:25.5",
   "kind": "stat",
   "created": "2026-12-01T03:30:57.691156+01:00"
@@ -50874,7 +50874,7 @@
   "p": 0.6432,
   "odds": null,
   "min_odds": 1.6,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-186859:jeux+:19.5",
   "kind": "stat",
   "created": "2026-12-01T03:30:57.691156+01:00"
@@ -50889,7 +50889,7 @@
   "p": 0.6432,
   "odds": null,
   "min_odds": 1.6,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-186866:jeux-:24.5",
   "kind": "stat",
   "created": "2026-12-01T03:30:57.691156+01:00"
@@ -50934,7 +50934,7 @@
   "p": 0.6411,
   "odds": null,
   "min_odds": 1.61,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-186890:jeux+:19.5",
   "kind": "stat",
   "created": "2026-12-01T03:30:57.691156+01:00"
@@ -50949,7 +50949,7 @@
   "p": 0.6397,
   "odds": null,
   "min_odds": 1.61,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-186873:jeux-:24.5",
   "kind": "stat",
   "created": "2026-12-01T03:30:57.691156+01:00"
@@ -51364,7 +51364,7 @@
   "p": 0.8548,
   "odds": null,
   "min_odds": 1.21,
-  "result": null,
+  "result": "won",
   "uid": "solide:tn-186865:s2",
   "kind": "solide",
   "created": "2026-12-01T23:48:12.939776+01:00"
@@ -51699,7 +51699,7 @@
     "p": 0.8548,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC0-20261202-rangers-dundee-united",
@@ -51758,7 +51758,7 @@
     "p": 0.6106,
     "odds": null,
     "min_odds": 1.69,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "E0-20261202-newcastle-man-united",
@@ -51799,7 +51799,7 @@
   ],
   "p": 0.12616,
   "odds": 9.19,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-01T23:48:12.939776+01:00"
  },
  {
@@ -51817,7 +51817,7 @@
     "p": 0.8548,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261202-sociedad-real-madrid",
@@ -51972,7 +51972,7 @@
     "p": 0.6453,
     "odds": null,
     "min_odds": 1.6,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-186870",
@@ -51984,7 +51984,7 @@
     "p": 0.6106,
     "odds": null,
     "min_odds": 1.69,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-186865",
@@ -51996,7 +51996,7 @@
     "p": 0.7331,
     "odds": null,
     "min_odds": 1.4,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-186912",
@@ -52008,7 +52008,7 @@
     "p": 0.6391,
     "odds": null,
     "min_odds": 1.61,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-186914",
@@ -52032,7 +52032,7 @@
     "p": 0.6046,
     "odds": null,
     "min_odds": 1.7,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261202-man-city-leeds",
@@ -52157,7 +52157,7 @@
   ],
   "p": 0.00063,
   "odds": 1599.74,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-01T23:48:12.939776+01:00"
  },
  {
@@ -52199,12 +52199,298 @@
     "p": 0.6106,
     "odds": null,
     "min_odds": 1.69,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.2525,
   "odds": 4.33,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-01T23:48:12.939776+01:00"
+ },
+ {
+  "match_id": "tn-186916",
+  "match": "Ipek Oz - Julia Riera",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-04T20:00:00+01:00",
+  "key": "s2",
+  "label": "Julia Riera gagne au moins un set",
+  "p": 0.783,
+  "odds": null,
+  "min_odds": 1.32,
+  "result": null,
+  "uid": "solide:tn-186916:s2",
+  "kind": "solide",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "E0-20261203-tottenham-fulham",
+  "match": "Tottenham - Fulham",
+  "league": "Premier League",
+  "ko": "2026-12-03T21:00:00+01:00",
+  "key": "1N",
+  "label": "Tottenham ou nul",
+  "p": 0.7805,
+  "odds": null,
+  "min_odds": 1.32,
+  "result": null,
+  "uid": "solide:E0-20261203-tottenham-fulham:1N",
+  "kind": "solide",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "E0-20261203-tottenham-fulham",
+  "match": "Tottenham - Fulham",
+  "league": "Premier League",
+  "ko": "2026-12-03T21:00:00+01:00",
+  "key": "tirs-:26.5",
+  "label": "Moins de 26,5 tirs",
+  "p": 0.6469,
+  "odds": null,
+  "min_odds": 1.59,
+  "result": null,
+  "uid": "stat:E0-20261203-tottenham-fulham:tirs-:26.5",
+  "kind": "stat",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "tn-186861",
+  "match": "Weronika Falkowska - Veronika Podrez",
+  "league": "WTA · Open Angers Loire Trélazé",
+  "ko": "2026-12-03T11:00:00+01:00",
+  "key": "jeux-:25.5",
+  "label": "Moins de 25,5 jeux dans le match",
+  "p": 0.6458,
+  "odds": null,
+  "min_odds": 1.59,
+  "result": null,
+  "uid": "stat:tn-186861:jeux-:25.5",
+  "kind": "stat",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "tn-186909",
+  "match": "Darja Semenistaja - Fernanda Labrana",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-03T20:00:00+01:00",
+  "key": "jeux+:18.5",
+  "label": "Plus de 18,5 jeux dans le match",
+  "p": 0.6451,
+  "odds": null,
+  "min_odds": 1.6,
+  "result": null,
+  "uid": "stat:tn-186909:jeux+:18.5",
+  "kind": "stat",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "tn-186908",
+  "match": "Mell Reasco Gonzalez - Valeriya Strakhova",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-03T20:00:00+01:00",
+  "key": "jeux-:25.5",
+  "label": "Moins de 25,5 jeux dans le match",
+  "p": 0.6415,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:tn-186908:jeux-:25.5",
+  "kind": "stat",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "tn-186863",
+  "match": "Clara Burel - Katarina Zavatska",
+  "league": "WTA · Open Angers Loire Trélazé",
+  "ko": "2026-12-03T19:00:00+01:00",
+  "key": "jeux+:19.5",
+  "label": "Plus de 19,5 jeux dans le match",
+  "p": 0.6354,
+  "odds": null,
+  "min_odds": 1.62,
+  "result": null,
+  "uid": "stat:tn-186863:jeux+:19.5",
+  "kind": "stat",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "tn-186857",
+  "match": "Aliona Falei - Elsa Jacquemot",
+  "league": "WTA · Open Angers Loire Trélazé",
+  "ko": "2026-12-03T20:30:00+01:00",
+  "key": "jeux-:25.5",
+  "label": "Moins de 25,5 jeux dans le match",
+  "p": 0.6336,
+  "odds": null,
+  "min_odds": 1.63,
+  "result": null,
+  "uid": "stat:tn-186857:jeux-:25.5",
+  "kind": "stat",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "tn-186910",
+  "match": "Diletta Cherubini - Abigail Rencheli",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-03T20:00:00+01:00",
+  "key": "jeux+:19.5",
+  "label": "Plus de 19,5 jeux dans le match",
+  "p": 0.6335,
+  "odds": null,
+  "min_odds": 1.63,
+  "result": null,
+  "uid": "stat:tn-186910:jeux+:19.5",
+  "kind": "stat",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "tn-186874",
+  "match": "Mina Hodzic - Oceane Dodin",
+  "league": "WTA · Open Angers Loire Trélazé",
+  "ko": "2026-12-03T13:00:00+01:00",
+  "key": "jeux+:19.5",
+  "label": "Plus de 19,5 jeux dans le match",
+  "p": 0.6329,
+  "odds": null,
+  "min_odds": 1.63,
+  "result": null,
+  "uid": "stat:tn-186874:jeux+:19.5",
+  "kind": "stat",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "tn-186916",
+  "match": "Ipek Oz - Julia Riera",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-04T20:00:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6233,
+  "odds": null,
+  "min_odds": 1.65,
+  "result": null,
+  "uid": "stat:tn-186916:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "match_id": "tn-186913",
+  "match": "Miriana Tona - Marie Vogt",
+  "league": "WTA · Quito Open",
+  "ko": "2026-12-03T20:00:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6215,
+  "odds": null,
+  "min_odds": 1.66,
+  "result": null,
+  "uid": "stat:tn-186913:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "uid": "combo:16be2b5cc1",
+  "kind": "combo",
+  "name": "Le combiné béton",
+  "legs": [
+   {
+    "match_id": "tn-186916",
+    "match": "Ipek Oz - Julia Riera",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-04T20:00:00+01:00",
+    "key": "s2",
+    "label": "Julia Riera gagne au moins un set",
+    "p": 0.783,
+    "odds": null,
+    "min_odds": 1.32,
+    "result": null
+   },
+   {
+    "match_id": "E0-20261203-tottenham-fulham",
+    "match": "Tottenham - Fulham",
+    "league": "Premier League",
+    "ko": "2026-12-03T21:00:00+01:00",
+    "key": "1N",
+    "label": "Tottenham ou nul",
+    "p": 0.7805,
+    "odds": null,
+    "min_odds": 1.32,
+    "result": null
+   }
+  ],
+  "p": 0.61109,
+  "odds": 1.74,
+  "result": null,
+  "created": "2026-12-02T22:41:56.449884+01:00"
+ },
+ {
+  "uid": "combo:48f2ca90ec",
+  "kind": "combo",
+  "name": "Grosse chatte",
+  "legs": [
+   {
+    "match_id": "E0-20261203-tottenham-fulham",
+    "match": "Tottenham - Fulham",
+    "league": "Premier League",
+    "ko": "2026-12-03T21:00:00+01:00",
+    "key": "cadres-:8.5",
+    "label": "Moins de 8,5 tirs cadrés",
+    "p": 0.6572,
+    "odds": null,
+    "min_odds": 1.57,
+    "result": null
+   },
+   {
+    "match_id": "tn-186861",
+    "match": "Weronika Falkowska - Veronika Podrez",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-03T11:00:00+01:00",
+    "key": "jeux-:25.5",
+    "label": "Moins de 25,5 jeux dans le match",
+    "p": 0.6458,
+    "odds": null,
+    "min_odds": 1.59,
+    "result": null
+   },
+   {
+    "match_id": "tn-186909",
+    "match": "Darja Semenistaja - Fernanda Labrana",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-03T20:00:00+01:00",
+    "key": "jeux+:18.5",
+    "label": "Plus de 18,5 jeux dans le match",
+    "p": 0.6451,
+    "odds": null,
+    "min_odds": 1.6,
+    "result": null
+   },
+   {
+    "match_id": "tn-186908",
+    "match": "Mell Reasco Gonzalez - Valeriya Strakhova",
+    "league": "WTA · Quito Open",
+    "ko": "2026-12-03T20:00:00+01:00",
+    "key": "jeux-:25.5",
+    "label": "Moins de 25,5 jeux dans le match",
+    "p": 0.6415,
+    "odds": null,
+    "min_odds": 1.61,
+    "result": null
+   },
+   {
+    "match_id": "tn-186863",
+    "match": "Clara Burel - Katarina Zavatska",
+    "league": "WTA · Open Angers Loire Trélazé",
+    "ko": "2026-12-03T19:00:00+01:00",
+    "key": "jeux+:19.5",
+    "label": "Plus de 19,5 jeux dans le match",
+    "p": 0.6354,
+    "odds": null,
+    "min_odds": 1.62,
+    "result": null
+   }
+  ],
+  "p": 0.11158,
+  "odds": 10.39,
+  "result": null,
+  "created": "2026-12-02T22:41:56.449884+01:00"
  }
 ]
