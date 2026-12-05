@@ -54613,5 +54613,28 @@
   "odds": 3.25,
   "result": null,
   "created": "2026-12-05T00:19:41.121162+01:00"
+ },
+ {
+  "uid": "coup:519b6b4e40",
+  "kind": "coup",
+  "name": "La grosse cote du jour",
+  "legs": [
+   {
+    "match_id": "G1-20261206-paok-volos-nfc",
+    "match": "PAOK - Volos NFC",
+    "league": "Super League (Grèce)",
+    "ko": "2026-12-06T18:30:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.3606,
+    "odds": null,
+    "min_odds": 2.86,
+    "result": null
+   }
+  ],
+  "p": 0.36062,
+  "odds": 2.86,
+  "result": null,
+  "created": "2026-12-05T08:59:30.568470+01:00"
  }
 ]
