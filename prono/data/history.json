@@ -52756,7 +52756,7 @@
   "p": 0.8903,
   "odds": null,
   "min_odds": 1.16,
-  "result": null,
+  "result": "won",
   "uid": "solide:ROU-20261205-csikszereda-m-ciuc-fc-arges:u35",
   "kind": "solide",
   "created": "2026-12-04T14:54:25.489068+01:00"
@@ -52771,7 +52771,7 @@
   "p": 0.8718,
   "odds": null,
   "min_odds": 1.18,
-  "result": null,
+  "result": "won",
   "uid": "solide:NOR-20261205-valerenga-rosenborg:a_scores",
   "kind": "solide",
   "created": "2026-12-04T14:54:25.489068+01:00"
@@ -52786,7 +52786,7 @@
   "p": 0.8511,
   "odds": null,
   "min_odds": 1.21,
-  "result": null,
+  "result": "won",
   "uid": "solide:SWZ-20261205-zurich-lugano:a_scores",
   "kind": "solide",
   "created": "2026-12-04T14:54:25.489068+01:00"
@@ -52801,7 +52801,7 @@
   "p": 0.8463,
   "odds": null,
   "min_odds": 1.22,
-  "result": null,
+  "result": "won",
   "uid": "solide:POL-20261206-radomiak-radom-rakow:o15",
   "kind": "solide",
   "created": "2026-12-04T14:54:25.489068+01:00"
@@ -52816,7 +52816,7 @@
   "p": 0.8404,
   "odds": null,
   "min_odds": 1.23,
-  "result": null,
+  "result": "won",
   "uid": "solide:POL-20261204-zaglebie-wisla:u35",
   "kind": "solide",
   "created": "2026-12-04T14:54:25.489068+01:00"
@@ -52831,7 +52831,7 @@
   "p": 0.8389,
   "odds": null,
   "min_odds": 1.23,
-  "result": null,
+  "result": "won",
   "uid": "solide:DNK-20261205-aarhus-randers-fc:h_scores",
   "kind": "solide",
   "created": "2026-12-04T14:54:25.489068+01:00"
@@ -52846,7 +52846,7 @@
   "p": 0.8371,
   "odds": null,
   "min_odds": 1.23,
-  "result": null,
+  "result": "won",
   "uid": "solide:POL-20261205-motor-lublin-lech-poznan:a_scores",
   "kind": "solide",
   "created": "2026-12-04T14:54:25.489068+01:00"
@@ -52861,7 +52861,7 @@
   "p": 0.8315,
   "odds": null,
   "min_odds": 1.24,
-  "result": null,
+  "result": "won",
   "uid": "solide:ROU-20261207-sepsi-sf-gheorghe-corvinul:u35",
   "kind": "solide",
   "created": "2026-12-04T14:54:25.489068+01:00"
@@ -52876,7 +52876,7 @@
   "p": 0.8308,
   "odds": null,
   "min_odds": 1.24,
-  "result": null,
+  "result": "won",
   "uid": "solide:SWZ-20261206-lausanne-sion:o15",
   "kind": "solide",
   "created": "2026-12-04T14:54:25.489068+01:00"
@@ -52896,7 +52896,7 @@
     "p": 0.8903,
     "odds": null,
     "min_odds": 1.16,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "NOR-20261205-valerenga-rosenborg",
@@ -52908,7 +52908,7 @@
     "p": 0.8718,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-186880",
@@ -52925,7 +52925,7 @@
   ],
   "p": 0.66305,
   "odds": 1.65,
-  "result": null,
+  "result": "won",
   "created": "2026-12-04T14:54:25.489068+01:00"
  },
  {
@@ -53026,7 +53026,7 @@
     "p": 0.8271,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "POL-20261204-zaglebie-wisla",
@@ -53038,7 +53038,7 @@
     "p": 0.8404,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "NOR-20261205-aalesund-bodo-glimt",
@@ -53050,7 +53050,7 @@
     "p": 0.8676,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "AUT-20261205-hartberg-grazer-ak",
@@ -53062,7 +53062,7 @@
     "p": 0.8211,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "DNK-20261205-aarhus-randers-fc",
@@ -53074,7 +53074,7 @@
     "p": 0.8389,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "POL-20261205-motor-lublin-lech-poznan",
@@ -53086,7 +53086,7 @@
     "p": 0.8371,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261205-vaduz-young-boys",
@@ -53098,7 +53098,7 @@
     "p": 0.8211,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261205-thun-luzern",
@@ -53110,7 +53110,7 @@
     "p": 0.8669,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "NOR-20261205-valerenga-rosenborg",
@@ -53122,7 +53122,7 @@
     "p": 0.8718,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "AUT-20261205-sk-rapid-lask",
@@ -53134,7 +53134,7 @@
     "p": 0.8578,
     "odds": null,
     "min_odds": 1.2,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SWZ-20261205-zurich-lugano",
@@ -53146,7 +53146,7 @@
     "p": 0.8511,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "POL-20261206-radomiak-radom-rakow",
@@ -53158,7 +53158,7 @@
     "p": 0.8463,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "DNK-20261206-midtjylland-silkeborg",
@@ -53170,7 +53170,7 @@
     "p": 0.8613,
     "odds": null,
     "min_odds": 1.2,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "AUT-20261206-wolfsberger-ac-a-lustenau",
@@ -53182,7 +53182,7 @@
     "p": 0.8284,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "NOR-20261206-sarpsborg-08-brann",
@@ -53194,7 +53194,7 @@
     "p": 0.8542,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261206-lausanne-sion",
@@ -53206,7 +53206,7 @@
     "p": 0.8308,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261206-st-gallen-grasshoppers",
@@ -53218,7 +53218,7 @@
     "p": 0.8309,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "AUT-20261206-sturm-graz-austria-vienna",
@@ -53230,7 +53230,7 @@
     "p": 0.826,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "NOR-20261206-tromso-start",
@@ -53242,7 +53242,7 @@
     "p": 0.8341,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "DNK-20261206-horsens-fc-copenhagen",
@@ -53254,7 +53254,7 @@
     "p": 0.8709,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "ROU-20261206-petrolul-univ-craiova",
@@ -53266,7 +53266,7 @@
     "p": 0.8352,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "ROU-20261207-sepsi-sf-gheorghe-corvinul",
@@ -53278,7 +53278,7 @@
     "p": 0.8315,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "ROU-20261207-dinamo-bucuresti-otelul",
@@ -53290,12 +53290,12 @@
     "p": 0.8483,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.01694,
   "odds": 59.04,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-04T14:54:25.489068+01:00"
  },
  {
@@ -53927,7 +53927,7 @@
     "p": 0.8903,
     "odds": null,
     "min_odds": 1.16,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UCL-20261208-napoli-club-brugge",
@@ -53951,7 +53951,7 @@
     "p": 0.8718,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.67855,
@@ -57116,7 +57116,7 @@
     "p": 0.8313,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP2-20261207-cordoba-las-palmas",
@@ -57427,7 +57427,7 @@
     "p": 0.6336,
     "odds": 1.47,
     "min_odds": 1.63,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC0-20261207-hibernian-rangers",
@@ -57641,7 +57641,7 @@
     "p": 0.8313,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP2-20261207-cordoba-las-palmas",
@@ -59308,5 +59308,655 @@
   "odds": 3.14,
   "result": null,
   "created": "2026-12-08T03:16:09.075130+01:00"
+ },
+ {
+  "match_id": "E1-20261209-preston-portsmouth",
+  "match": "Preston - Portsmouth",
+  "league": "Championship",
+  "ko": "2026-12-09T20:45:00+01:00",
+  "key": "btts",
+  "label": "Les deux équipes marquent",
+  "p": 0.5064,
+  "odds": null,
+  "min_odds": 2.03,
+  "result": null,
+  "uid": "contre_pied:E1-20261209-preston-portsmouth:btts",
+  "kind": "contre_pied",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "UCL-20261209-dortmund-inter",
+  "match": "Dortmund - Inter",
+  "league": "Ligue des champions",
+  "ko": "2026-12-09T21:00:00+01:00",
+  "key": "a_scores",
+  "label": "Inter marque",
+  "p": 0.8223,
+  "odds": null,
+  "min_odds": 1.25,
+  "result": null,
+  "uid": "solide:UCL-20261209-dortmund-inter:a_scores",
+  "kind": "solide",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "I2-20261208-ascoli-juve-stabia",
+  "match": "Ascoli - Juve Stabia",
+  "league": "Serie B",
+  "ko": "2026-12-08T17:15:00+01:00",
+  "key": "cadres-:10.5",
+  "label": "Moins de 10,5 tirs cadrés",
+  "p": 0.7049,
+  "odds": null,
+  "min_odds": 1.46,
+  "result": null,
+  "uid": "stat:I2-20261208-ascoli-juve-stabia:cadres-:10.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "I2-20261209-arezzo-cesena",
+  "match": "Arezzo - Cesena",
+  "league": "Serie B",
+  "ko": "2026-12-09T20:00:00+01:00",
+  "key": "cadres+:6.5",
+  "label": "Plus de 6,5 tirs cadrés",
+  "p": 0.6661,
+  "odds": null,
+  "min_odds": 1.55,
+  "result": null,
+  "uid": "stat:I2-20261209-arezzo-cesena:cadres+:6.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "E1-20261209-derby-bristol-city",
+  "match": "Derby - Bristol City",
+  "league": "Championship",
+  "ko": "2026-12-09T20:45:00+01:00",
+  "key": "cadres+:6.5",
+  "label": "Plus de 6,5 tirs cadrés",
+  "p": 0.6654,
+  "odds": null,
+  "min_odds": 1.55,
+  "result": null,
+  "uid": "stat:E1-20261209-derby-bristol-city:cadres+:6.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "E1-20261208-millwall-sheffield-united",
+  "match": "Millwall - Sheffield United",
+  "league": "Championship",
+  "ko": "2026-12-08T20:45:00+01:00",
+  "key": "cadres+:6.5",
+  "label": "Plus de 6,5 tirs cadrés",
+  "p": 0.6634,
+  "odds": null,
+  "min_odds": 1.55,
+  "result": null,
+  "uid": "stat:E1-20261208-millwall-sheffield-united:cadres+:6.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "E1-20261208-wrexham-charlton",
+  "match": "Wrexham - Charlton",
+  "league": "Championship",
+  "ko": "2026-12-08T20:45:00+01:00",
+  "key": "cadres-:8.5",
+  "label": "Moins de 8,5 tirs cadrés",
+  "p": 0.6616,
+  "odds": null,
+  "min_odds": 1.56,
+  "result": null,
+  "uid": "stat:E1-20261208-wrexham-charlton:cadres-:8.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "I2-20261209-verona-avellino",
+  "match": "Verona - Avellino",
+  "league": "Serie B",
+  "ko": "2026-12-09T19:00:00+01:00",
+  "key": "cadres+:6.5",
+  "label": "Plus de 6,5 tirs cadrés",
+  "p": 0.659,
+  "odds": null,
+  "min_odds": 1.56,
+  "result": null,
+  "uid": "stat:I2-20261209-verona-avellino:cadres+:6.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "E1-20261208-west-ham-middlesbrough",
+  "match": "West Ham - Middlesbrough",
+  "league": "Championship",
+  "ko": "2026-12-08T21:00:00+01:00",
+  "key": "cadres+:7.5",
+  "label": "Plus de 7,5 tirs cadrés",
+  "p": 0.6559,
+  "odds": null,
+  "min_odds": 1.57,
+  "result": null,
+  "uid": "stat:E1-20261208-west-ham-middlesbrough:cadres+:7.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "E1-20261208-west-brom-cardiff",
+  "match": "West Brom - Cardiff",
+  "league": "Championship",
+  "ko": "2026-12-08T20:45:00+01:00",
+  "key": "cadres-:10.5",
+  "label": "Moins de 10,5 tirs cadrés",
+  "p": 0.6558,
+  "odds": null,
+  "min_odds": 1.57,
+  "result": null,
+  "uid": "stat:E1-20261208-west-brom-cardiff:cadres-:10.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "SP2-20261209-andorra-mallorca",
+  "match": "Andorra - Mallorca",
+  "league": "Liga 2",
+  "ko": "2026-12-09T21:00:00+01:00",
+  "key": "cadres-:9.5",
+  "label": "Moins de 9,5 tirs cadrés",
+  "p": 0.6542,
+  "odds": null,
+  "min_odds": 1.57,
+  "result": null,
+  "uid": "stat:SP2-20261209-andorra-mallorca:cadres-:9.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "E1-20261208-swansea-bolton",
+  "match": "Swansea - Bolton",
+  "league": "Championship",
+  "ko": "2026-12-08T20:45:00+01:00",
+  "key": "cadres-:10.5",
+  "label": "Moins de 10,5 tirs cadrés",
+  "p": 0.652,
+  "odds": null,
+  "min_odds": 1.58,
+  "result": null,
+  "uid": "stat:E1-20261208-swansea-bolton:cadres-:10.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "SP2-20261209-granada-tenerife",
+  "match": "Granada - Tenerife",
+  "league": "Liga 2",
+  "ko": "2026-12-09T21:00:00+01:00",
+  "key": "cadres+:5.5",
+  "label": "Plus de 5,5 tirs cadrés",
+  "p": 0.6487,
+  "odds": null,
+  "min_odds": 1.59,
+  "result": null,
+  "uid": "stat:SP2-20261209-granada-tenerife:cadres+:5.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "match_id": "I2-20261209-palermo-cremonese",
+  "match": "Palermo - Cremonese",
+  "league": "Serie B",
+  "ko": "2026-12-09T20:00:00+01:00",
+  "key": "cadres-:10.5",
+  "label": "Moins de 10,5 tirs cadrés",
+  "p": 0.6482,
+  "odds": null,
+  "min_odds": 1.59,
+  "result": null,
+  "uid": "stat:I2-20261209-palermo-cremonese:cadres-:10.5",
+  "kind": "stat",
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "uid": "combo:a0571ca23d",
+  "kind": "combo",
+  "name": "Le combiné béton",
+  "legs": [
+   {
+    "match_id": "UEL-20261210-benfica-ofi-crete",
+    "match": "Benfica - OFI Crete",
+    "league": "Ligue Europa",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "12",
+    "label": "Pas de match nul",
+    "p": 0.8883,
+    "odds": null,
+    "min_odds": 1.16,
+    "result": null
+   },
+   {
+    "match_id": "UCL-20261209-psv-eindhoven-ath-madrid",
+    "match": "PSV Eindhoven - Ath Madrid",
+    "league": "Ligue des champions",
+    "ko": "2026-12-09T21:00:00+01:00",
+    "key": "a_scores",
+    "label": "Ath Madrid marque",
+    "p": 0.8638,
+    "odds": null,
+    "min_odds": 1.19,
+    "result": null
+   },
+   {
+    "match_id": "UCL-20261208-aston-villa-paris-sg",
+    "match": "Aston Villa - Paris SG",
+    "league": "Ligue des champions",
+    "ko": "2026-12-08T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8562,
+    "odds": null,
+    "min_odds": 1.2,
+    "result": null
+   }
+  ],
+  "p": 0.65693,
+  "odds": 1.66,
+  "result": null,
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "uid": "combo:c28b00f2ed",
+  "kind": "combo",
+  "name": "Petite chatte",
+  "legs": [
+   {
+    "match_id": "UECL-20261210-brighton-monaco",
+    "match": "Brighton - Monaco",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5739,
+    "odds": null,
+    "min_odds": 1.79,
+    "result": null
+   },
+   {
+    "match_id": "UEL-20261210-bournemouth-viktoria-plzen",
+    "match": "Bournemouth - Viktoria Plzen",
+    "league": "Ligue Europa",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5388,
+    "odds": null,
+    "min_odds": 1.91,
+    "result": null
+   },
+   {
+    "match_id": "E1-20261209-preston-portsmouth",
+    "match": "Preston - Portsmouth",
+    "league": "Championship",
+    "ko": "2026-12-09T20:45:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5064,
+    "odds": null,
+    "min_odds": 2.03,
+    "result": null
+   }
+  ],
+  "p": 0.15657,
+  "odds": 6.98,
+  "result": null,
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "uid": "combo:543143a29d",
+  "kind": "combo",
+  "name": "Le combiné de l'enfer",
+  "legs": [
+   {
+    "match_id": "UCL-20261208-viking-feyenoord",
+    "match": "Viking - Feyenoord",
+    "league": "Ligue des champions",
+    "ko": "2026-12-08T18:45:00+01:00",
+    "key": "a_scores",
+    "label": "Feyenoord marque",
+    "p": 0.8231,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "E1-20261208-west-brom-cardiff",
+    "match": "West Brom - Cardiff",
+    "league": "Championship",
+    "ko": "2026-12-08T20:45:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8382,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "I2-20261209-palermo-cremonese",
+    "match": "Palermo - Cremonese",
+    "league": "Serie B",
+    "ko": "2026-12-09T20:00:00+01:00",
+    "key": "h_scores",
+    "label": "Palermo marque",
+    "p": 0.8389,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UCL-20261209-dortmund-inter",
+    "match": "Dortmund - Inter",
+    "league": "Ligue des champions",
+    "ko": "2026-12-09T21:00:00+01:00",
+    "key": "a_scores",
+    "label": "Inter marque",
+    "p": 0.8223,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "E1-20261209-southampton-burnley",
+    "match": "Southampton - Burnley",
+    "league": "Championship",
+    "ko": "2026-12-09T21:00:00+01:00",
+    "key": "1N",
+    "label": "Southampton ou nul",
+    "p": 0.8234,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UCL-20261209-arsenal-real-madrid",
+    "match": "Arsenal - Real Madrid",
+    "league": "Ligue des champions",
+    "ko": "2026-12-09T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8284,
+    "odds": null,
+    "min_odds": 1.24,
+    "result": null
+   },
+   {
+    "match_id": "UCL-20261209-lask-fenerbahce",
+    "match": "LASK - Fenerbahce",
+    "league": "Ligue des champions",
+    "ko": "2026-12-09T21:00:00+01:00",
+    "key": "a_scores",
+    "label": "Fenerbahce marque",
+    "p": 0.8321,
+    "odds": null,
+    "min_odds": 1.24,
+    "result": null
+   },
+   {
+    "match_id": "UCL-20261209-liverpool-porto",
+    "match": "Liverpool - Porto",
+    "league": "Ligue des champions",
+    "ko": "2026-12-09T21:00:00+01:00",
+    "key": "1N",
+    "label": "Liverpool ou nul",
+    "p": 0.8441,
+    "odds": null,
+    "min_odds": 1.22,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261210-brann-sp-braga",
+    "match": "Brann - Sp Braga",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-10T18:45:00+01:00",
+    "key": "a_scores",
+    "label": "Sp Braga marque",
+    "p": 0.8228,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261210-kups-cska-sofia",
+    "match": "KuPS - CSKA Sofia",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-10T18:45:00+01:00",
+    "key": "a_scores",
+    "label": "CSKA Sofia marque",
+    "p": 0.8228,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UEL-20261210-omonia-nicosia-celtic",
+    "match": "Omonia Nicosia - Celtic",
+    "league": "Ligue Europa",
+    "ko": "2026-12-10T18:45:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8254,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261210-f-c-k-benhavn-lugano",
+    "match": "F.C. København - Lugano",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-10T18:45:00+01:00",
+    "key": "h_scores",
+    "label": "F.C. København marque",
+    "p": 0.8258,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UEL-20261210-hapoel-be-er-juventus",
+    "match": "Hapoel Be'er - Juventus",
+    "league": "Ligue Europa",
+    "ko": "2026-12-10T18:45:00+01:00",
+    "key": "12",
+    "label": "Pas de match nul",
+    "p": 0.8337,
+    "odds": null,
+    "min_odds": 1.24,
+    "result": null
+   },
+   {
+    "match_id": "UEL-20261210-jagiellonia-crystal-palace",
+    "match": "Jagiellonia - Crystal Palace",
+    "league": "Ligue Europa",
+    "ko": "2026-12-10T18:45:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8367,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UEL-20261210-nk-celje-olympiakos",
+    "match": "NK Celje - Olympiakos",
+    "league": "Ligue Europa",
+    "ko": "2026-12-10T18:45:00+01:00",
+    "key": "N2",
+    "label": "Olympiakos ou nul",
+    "p": 0.8392,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261210-riga-fc-atalanta",
+    "match": "Riga FC - Atalanta",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-10T18:45:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8403,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261210-brighton-monaco",
+    "match": "Brighton - Monaco",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8223,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "E2-20261210-leicester-sheffield-weds",
+    "match": "Leicester - Sheffield Weds",
+    "league": "League One",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8228,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261210-egnatia-kauno-zalgiris",
+    "match": "Egnatia - Kauno Zalgiris",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "h_scores",
+    "label": "Egnatia marque",
+    "p": 0.8265,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UEL-20261210-levski-sofia-lillestrom",
+    "match": "Levski Sofia - Lillestrom",
+    "league": "Ligue Europa",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "h_scores",
+    "label": "Levski Sofia marque",
+    "p": 0.829,
+    "odds": null,
+    "min_odds": 1.24,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261210-sint-truidense-ajax",
+    "match": "Sint-Truidense - Ajax",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8339,
+    "odds": null,
+    "min_odds": 1.24,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261210-agf-twente",
+    "match": "AGF - Twente",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "a_scores",
+    "label": "Twente marque",
+    "p": 0.8406,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UEL-20261210-salzburg-sparta-prague",
+    "match": "Salzburg - Sparta Prague",
+    "league": "Ligue Europa",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8423,
+    "odds": null,
+    "min_odds": 1.22,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261210-hearts-borac-banja-luka",
+    "match": "Hearts - Borac Banja Luka",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-10T21:00:00+01:00",
+    "key": "1N",
+    "label": "Hearts ou nul",
+    "p": 0.8432,
+    "odds": null,
+    "min_odds": 1.22,
+    "result": null
+   }
+  ],
+  "p": 0.01195,
+  "odds": 83.71,
+  "result": null,
+  "created": "2026-12-08T16:39:13.579282+01:00"
+ },
+ {
+  "uid": "coup:fc884c42f7",
+  "kind": "coup",
+  "name": "La grosse cote du jour",
+  "legs": [
+   {
+    "match_id": "E1-20261209-preston-portsmouth",
+    "match": "Preston - Portsmouth",
+    "league": "Championship",
+    "ko": "2026-12-09T20:45:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5064,
+    "odds": null,
+    "min_odds": 2.03,
+    "result": null
+   },
+   {
+    "match_id": "UCL-20261208-napoli-club-brugge",
+    "match": "Napoli - Club Brugge",
+    "league": "Ligue des champions",
+    "ko": "2026-12-08T21:00:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.7278,
+    "odds": null,
+    "min_odds": 1.42,
+    "result": null
+   },
+   {
+    "match_id": "tn-187752",
+    "match": "Joel Josef Schwaerzler - Martin Landaluce",
+    "league": "ATP · Next Gen ATP Finals",
+    "ko": "2026-12-09T21:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Joel Josef Schwaerzler",
+    "p": 0.407,
+    "odds": null,
+    "min_odds": 2.53,
+    "result": null
+   }
+  ],
+  "p": 0.14999,
+  "odds": 7.29,
+  "result": null,
+  "created": "2026-12-08T16:39:13.579282+01:00"
  }
 ]
