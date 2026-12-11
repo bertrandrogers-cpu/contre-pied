@@ -56738,7 +56738,7 @@
   "p": 0.6716,
   "odds": null,
   "min_odds": 1.53,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:UEL-20261210-anderlecht-hoffenheim:btts",
   "kind": "contre_pied",
   "created": "2026-12-06T23:49:02.901923+01:00"
@@ -56753,7 +56753,7 @@
   "p": 0.5861,
   "odds": null,
   "min_odds": 1.76,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:UECL-20261210-brighton-monaco:btts",
   "kind": "contre_pied",
   "created": "2026-12-06T23:49:02.901923+01:00"
@@ -56768,7 +56768,7 @@
   "p": 0.8841,
   "odds": null,
   "min_odds": 1.17,
-  "result": null,
+  "result": "won",
   "uid": "solide:UEL-20261210-benfica-ofi-crete:12",
   "kind": "solide",
   "created": "2026-12-06T23:49:02.901923+01:00"
@@ -56783,7 +56783,7 @@
   "p": 0.8596,
   "odds": null,
   "min_odds": 1.2,
-  "result": null,
+  "result": "won",
   "uid": "solide:UEL-20261210-bournemouth-viktoria-plzen:12",
   "kind": "solide",
   "created": "2026-12-06T23:49:02.901923+01:00"
@@ -56798,7 +56798,7 @@
   "p": 0.8419,
   "odds": null,
   "min_odds": 1.22,
-  "result": null,
+  "result": "won",
   "uid": "solide:UEL-20261210-salzburg-sparta-prague:h_scores",
   "kind": "solide",
   "created": "2026-12-06T23:49:02.901923+01:00"
@@ -56813,7 +56813,7 @@
   "p": 0.8373,
   "odds": null,
   "min_odds": 1.23,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261210-sint-truidense-ajax:o15",
   "kind": "solide",
   "created": "2026-12-06T23:49:02.901923+01:00"
@@ -57045,7 +57045,7 @@
     "p": 0.5861,
     "odds": null,
     "min_odds": 1.76,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I1-20261207-venezia-sassuolo",
@@ -57069,7 +57069,7 @@
     "p": 0.6716,
     "odds": null,
     "min_odds": 1.53,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261207-panetolikos-atromitos",
@@ -57098,7 +57098,7 @@
   ],
   "p": 0.10714,
   "odds": 10.82,
-  "result": null,
+  "result": "won",
   "created": "2026-12-06T23:49:02.901923+01:00"
  },
  {
@@ -57935,7 +57935,7 @@
   "p": 0.4759,
   "odds": null,
   "min_odds": 2.16,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:tn-187754:w1",
   "kind": "contre_pied",
   "created": "2026-12-07T17:19:20.116060+01:00"
@@ -57965,7 +57965,7 @@
   "p": 0.4979,
   "odds": null,
   "min_odds": 2.07,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:tn-187757:w1",
   "kind": "contre_pied",
   "created": "2026-12-07T17:19:20.116060+01:00"
@@ -58025,7 +58025,7 @@
   "p": 0.4452,
   "odds": null,
   "min_odds": 2.31,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-187760:w1",
   "kind": "contre_pied",
   "created": "2026-12-07T17:19:20.116060+01:00"
@@ -58055,7 +58055,7 @@
   "p": 0.4171,
   "odds": null,
   "min_odds": 2.47,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-187751:w1",
   "kind": "contre_pied",
   "created": "2026-12-07T17:19:20.116060+01:00"
@@ -58100,7 +58100,7 @@
   "p": 0.6456,
   "odds": null,
   "min_odds": 1.6,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187754:jeux+:19.5",
   "kind": "stat",
   "created": "2026-12-07T17:19:20.116060+01:00"
@@ -58135,7 +58135,7 @@
     "p": 0.8869,
     "odds": null,
     "min_odds": 1.16,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UCL-20261208-napoli-club-brugge",
@@ -58164,7 +58164,7 @@
   ],
   "p": 0.66753,
   "odds": 1.64,
-  "result": null,
+  "result": "won",
   "created": "2026-12-07T17:19:20.116060+01:00"
  },
  {
@@ -58194,7 +58194,7 @@
     "p": 0.5876,
     "odds": null,
     "min_odds": 1.75,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187754",
@@ -58206,12 +58206,12 @@
     "p": 0.4759,
     "odds": null,
     "min_odds": 2.16,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.16702,
   "odds": 6.54,
-  "result": null,
+  "result": "won",
   "created": "2026-12-07T17:19:20.116060+01:00"
  },
  {
@@ -58728,7 +58728,7 @@
   "p": 0.5388,
   "odds": null,
   "min_odds": 1.91,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:UEL-20261210-bournemouth-viktoria-plzen:btts",
   "kind": "contre_pied",
   "created": "2026-12-08T03:16:09.075130+01:00"
@@ -58743,7 +58743,7 @@
   "p": 0.8423,
   "odds": null,
   "min_odds": 1.22,
-  "result": null,
+  "result": "lost",
   "uid": "solide:UEL-20261210-salzburg-sparta-prague:o15",
   "kind": "solide",
   "created": "2026-12-08T03:16:09.075130+01:00"
@@ -58758,7 +58758,7 @@
   "p": 0.8305,
   "odds": null,
   "min_odds": 1.24,
-  "result": null,
+  "result": "won",
   "uid": "solide:UEL-20261210-hapoel-be-er-juventus:12",
   "kind": "solide",
   "created": "2026-12-08T03:16:09.075130+01:00"
@@ -58833,7 +58833,7 @@
   "p": 0.6313,
   "odds": null,
   "min_odds": 1.63,
-  "result": null,
+  "result": "lost",
   "uid": "stat:tn-187751:jeux+:20.5",
   "kind": "stat",
   "created": "2026-12-08T03:16:09.075130+01:00"
@@ -58863,7 +58863,7 @@
   "p": 0.6301,
   "odds": null,
   "min_odds": 1.63,
-  "result": null,
+  "result": "lost",
   "uid": "stat:tn-187760:jeux+:20.5",
   "kind": "stat",
   "created": "2026-12-08T03:16:09.075130+01:00"
@@ -58908,7 +58908,7 @@
   "p": 0.6258,
   "odds": null,
   "min_odds": 1.65,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187757:jeux-:25.5",
   "kind": "stat",
   "created": "2026-12-08T03:16:09.075130+01:00"
@@ -58943,7 +58943,7 @@
     "p": 0.5739,
     "odds": null,
     "min_odds": 1.79,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-bournemouth-viktoria-plzen",
@@ -58955,7 +58955,7 @@
     "p": 0.5388,
     "odds": null,
     "min_odds": 1.91,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187754",
@@ -58967,12 +58967,12 @@
     "p": 0.4759,
     "odds": null,
     "min_odds": 2.16,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.14715,
   "odds": 7.43,
-  "result": null,
+  "result": "won",
   "created": "2026-12-08T03:16:09.075130+01:00"
  },
  {
@@ -59534,7 +59534,7 @@
     "p": 0.8883,
     "odds": null,
     "min_odds": 1.16,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UCL-20261209-psv-eindhoven-ath-madrid",
@@ -59563,7 +59563,7 @@
   ],
   "p": 0.65693,
   "odds": 1.66,
-  "result": null,
+  "result": "won",
   "created": "2026-12-08T16:39:13.579282+01:00"
  },
  {
@@ -59969,7 +59969,7 @@
   "p": 0.8238,
   "odds": null,
   "min_odds": 1.25,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261210-freiburg-panathinaikos:h_scores",
   "kind": "solide",
   "created": "2026-12-09T02:55:34.982426+01:00"
@@ -59984,7 +59984,7 @@
   "p": 0.8188,
   "odds": null,
   "min_odds": 1.26,
-  "result": null,
+  "result": "won",
   "uid": "solide:UEL-20261210-omonia-nicosia-celtic:a_scores",
   "kind": "solide",
   "created": "2026-12-09T02:55:34.982426+01:00"
@@ -60079,7 +60079,7 @@
     "p": 0.8883,
     "odds": null,
     "min_odds": 1.16,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UCL-20261209-psv-eindhoven-ath-madrid",
@@ -60103,12 +60103,12 @@
     "p": 0.8548,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.65245,
   "odds": 1.67,
-  "result": null,
+  "result": "won",
   "created": "2026-12-09T02:55:34.982426+01:00"
  },
  {
@@ -60485,7 +60485,7 @@
   "p": 0.8321,
   "odds": 1.1428571428571428,
   "min_odds": 1.24,
-  "result": null,
+  "result": "won",
   "uid": "solide:UEL-20261210-sociedad-torreense:1",
   "kind": "solide",
   "created": "2026-12-09T18:59:47.063652+01:00"
@@ -60500,7 +60500,7 @@
   "p": 0.821,
   "odds": null,
   "min_odds": 1.25,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261210-riga-fc-atalanta:N2",
   "kind": "solide",
   "created": "2026-12-09T18:59:47.063652+01:00"
@@ -60698,7 +60698,7 @@
     "p": 0.821,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-kups-cska-sofia",
@@ -60710,7 +60710,7 @@
     "p": 0.8249,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-freiburg-panathinaikos",
@@ -60722,7 +60722,7 @@
     "p": 0.8255,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-omonia-nicosia-celtic",
@@ -60734,7 +60734,7 @@
     "p": 0.8269,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-jagiellonia-crystal-palace",
@@ -60746,7 +60746,7 @@
     "p": 0.8277,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-brann-sp-braga",
@@ -60758,7 +60758,7 @@
     "p": 0.83,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261210-f-c-k-benhavn-lugano",
@@ -60770,7 +60770,7 @@
     "p": 0.8383,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-hapoel-be-er-juventus",
@@ -60782,7 +60782,7 @@
     "p": 0.8389,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-nk-celje-olympiakos",
@@ -60794,7 +60794,7 @@
     "p": 0.8392,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-trabzonspor-jablonec",
@@ -60806,7 +60806,7 @@
     "p": 0.8414,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-milan-sunderland",
@@ -60818,7 +60818,7 @@
     "p": 0.8207,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-agf-twente",
@@ -60830,7 +60830,7 @@
     "p": 0.8208,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261210-brighton-monaco",
@@ -60842,7 +60842,7 @@
     "p": 0.8224,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261210-leicester-sheffield-weds",
@@ -60866,7 +60866,7 @@
     "p": 0.8265,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-levski-sofia-lillestrom",
@@ -60878,7 +60878,7 @@
     "p": 0.8269,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-sociedad-torreense",
@@ -60890,7 +60890,7 @@
     "p": 0.8321,
     "odds": 1.1428571428571428,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-leverkusen-besiktas",
@@ -60902,7 +60902,7 @@
     "p": 0.8348,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-salzburg-sparta-prague",
@@ -60914,12 +60914,12 @@
     "p": 0.8423,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.01148,
   "odds": 87.13,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-09T18:59:47.063652+01:00"
  },
  {
@@ -61122,7 +61122,7 @@
   "p": 0.8502,
   "odds": null,
   "min_odds": 1.21,
-  "result": null,
+  "result": "won",
   "uid": "solide:UEL-20261210-rennes-dinamo-zagreb:o15",
   "kind": "solide",
   "created": "2026-12-10T09:53:24.962324+01:00"
@@ -61137,7 +61137,7 @@
   "p": 0.8226,
   "odds": null,
   "min_odds": 1.25,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261210-thun-gent:o15",
   "kind": "solide",
   "created": "2026-12-10T09:53:24.962324+01:00"
@@ -61152,7 +61152,7 @@
   "p": 0.814,
   "odds": null,
   "min_odds": 1.27,
-  "result": null,
+  "result": "lost",
   "uid": "solide:UECL-20261210-agf-twente:a_scores",
   "kind": "solide",
   "created": "2026-12-10T09:53:24.962324+01:00"
@@ -61167,7 +61167,7 @@
   "p": 0.6456,
   "odds": null,
   "min_odds": 1.6,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187754:jeux+:18.5",
   "kind": "stat",
   "created": "2026-12-10T09:53:24.962324+01:00"
@@ -61227,7 +61227,7 @@
   "p": 0.6426,
   "odds": null,
   "min_odds": 1.6,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187751:jeux-:25.5",
   "kind": "stat",
   "created": "2026-12-10T09:53:24.962324+01:00"
@@ -61257,7 +61257,7 @@
   "p": 0.6388,
   "odds": null,
   "min_odds": 1.61,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187760:jeux-:24.5",
   "kind": "stat",
   "created": "2026-12-10T09:53:24.962324+01:00"
@@ -61287,7 +61287,7 @@
   "p": 0.638,
   "odds": null,
   "min_odds": 1.61,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187757:jeux-:24.5",
   "kind": "stat",
   "created": "2026-12-10T09:53:24.962324+01:00"
@@ -61322,7 +61322,7 @@
     "p": 0.8968,
     "odds": null,
     "min_odds": 1.15,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-rennes-dinamo-zagreb",
@@ -61334,7 +61334,7 @@
     "p": 0.8502,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-salzburg-sparta-prague",
@@ -61346,12 +61346,12 @@
     "p": 0.8456,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.64471,
   "odds": 1.69,
-  "result": null,
+  "result": "won",
   "created": "2026-12-10T09:53:24.962324+01:00"
  },
  {
@@ -61369,7 +61369,7 @@
     "p": 0.5312,
     "odds": null,
     "min_odds": 1.94,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-bournemouth-viktoria-plzen",
@@ -61381,7 +61381,7 @@
     "p": 0.5409,
     "odds": null,
     "min_odds": 1.9,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187754",
@@ -61393,7 +61393,7 @@
     "p": 0.6456,
     "odds": null,
     "min_odds": 1.6,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187750",
@@ -61440,7 +61440,7 @@
     "p": 0.8212,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-riga-fc-atalanta",
@@ -61452,7 +61452,7 @@
     "p": 0.8218,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-kups-cska-sofia",
@@ -61464,7 +61464,7 @@
     "p": 0.8258,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-omonia-nicosia-celtic",
@@ -61476,7 +61476,7 @@
     "p": 0.8269,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-freiburg-panathinaikos",
@@ -61488,7 +61488,7 @@
     "p": 0.8286,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-hapoel-be-er-juventus",
@@ -61500,7 +61500,7 @@
     "p": 0.8413,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-getafe-inter",
@@ -61512,7 +61512,7 @@
     "p": 0.8446,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-nk-celje-olympiakos",
@@ -61524,7 +61524,7 @@
     "p": 0.8457,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-ararat-armenia-nijmegen",
@@ -61536,7 +61536,7 @@
     "p": 0.8469,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-brann-sp-braga",
@@ -61548,7 +61548,7 @@
     "p": 0.8475,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261210-trabzonspor-jablonec",
@@ -61560,7 +61560,7 @@
     "p": 0.849,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-rennes-dinamo-zagreb",
@@ -61572,7 +61572,7 @@
     "p": 0.8502,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-jagiellonia-crystal-palace",
@@ -61584,7 +61584,7 @@
     "p": 0.8545,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-anderlecht-hoffenheim",
@@ -61596,7 +61596,7 @@
     "p": 0.8548,
     "odds": null,
     "min_odds": 1.2,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-thun-gent",
@@ -61608,7 +61608,7 @@
     "p": 0.8226,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261210-leicester-sheffield-weds",
@@ -61632,7 +61632,7 @@
     "p": 0.8231,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261210-hearts-borac-banja-luka",
@@ -61644,7 +61644,7 @@
     "p": 0.8285,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261210-egnatia-kauno-zalgiris",
@@ -61656,7 +61656,7 @@
     "p": 0.8323,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-sociedad-torreense",
@@ -61668,7 +61668,7 @@
     "p": 0.8358,
     "odds": 1.1428571428571428,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-bournemouth-viktoria-plzen",
@@ -61680,7 +61680,7 @@
     "p": 0.8373,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-sint-truidense-ajax",
@@ -61692,7 +61692,7 @@
     "p": 0.8399,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-leverkusen-besiktas",
@@ -61704,7 +61704,7 @@
     "p": 0.8451,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-salzburg-sparta-prague",
@@ -61716,12 +61716,12 @@
     "p": 0.8456,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.01401,
   "odds": 71.38,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-10T09:53:24.962324+01:00"
  },
  {
@@ -61739,7 +61739,7 @@
     "p": 0.6092,
     "odds": null,
     "min_odds": 1.69,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-iberia-1999-red-star",
@@ -61751,7 +61751,7 @@
     "p": 0.6788,
     "odds": 1.4,
     "min_odds": 1.52,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-az-alkmaar-sturm-graz",
@@ -61763,7 +61763,7 @@
     "p": 0.6619,
     "odds": 1.434782608695652,
     "min_odds": 1.56,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-ararat-armenia-nijmegen",
@@ -61775,7 +61775,7 @@
     "p": 0.6491,
     "odds": 1.4545454545454546,
     "min_odds": 1.59,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-riga-fc-atalanta",
@@ -61787,7 +61787,7 @@
     "p": 0.6467,
     "odds": 1.4651162790697674,
     "min_odds": 1.59,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-jagiellonia-crystal-palace",
@@ -61799,7 +61799,7 @@
     "p": 0.554,
     "odds": 1.7142857142857144,
     "min_odds": 1.86,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187754",
@@ -61811,7 +61811,7 @@
     "p": 0.5614,
     "odds": null,
     "min_odds": 1.83,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261210-brighton-monaco",
@@ -61823,7 +61823,7 @@
     "p": 0.5312,
     "odds": null,
     "min_odds": 1.94,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-bournemouth-viktoria-plzen",
@@ -61835,7 +61835,7 @@
     "p": 0.5409,
     "odds": null,
     "min_odds": 1.9,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-leverkusen-besiktas",
@@ -61847,7 +61847,7 @@
     "p": 0.6576,
     "odds": 1.4444444444444444,
     "min_odds": 1.57,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261210-hearts-borac-banja-luka",
@@ -61859,7 +61859,7 @@
     "p": 0.6508,
     "odds": 1.4651162790697674,
     "min_odds": 1.58,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187751",
@@ -61871,7 +61871,7 @@
     "p": 0.5796,
     "odds": null,
     "min_odds": 1.78,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187761",
@@ -61912,7 +61912,7 @@
   ],
   "p": 0.0006,
   "odds": 1659.79,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-10T09:53:24.962324+01:00"
  },
  {
@@ -61930,7 +61930,7 @@
     "p": 0.5312,
     "odds": null,
     "min_odds": 1.94,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UEL-20261210-bournemouth-viktoria-plzen",
@@ -61942,12 +61942,137 @@
     "p": 0.5409,
     "odds": null,
     "min_odds": 1.9,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.28733,
   "odds": 3.69,
-  "result": null,
+  "result": "won",
   "created": "2026-12-10T09:53:24.962324+01:00"
+ },
+ {
+  "match_id": "tn-187761",
+  "match": "Pierluigi Basile - Jan Kumstat",
+  "league": "ATP · Next Gen ATP Finals",
+  "ko": "2026-12-11T14:00:00+01:00",
+  "key": "s2",
+  "label": "Jan Kumstat gagne au moins un set",
+  "p": 0.8333,
+  "odds": null,
+  "min_odds": 1.24,
+  "result": null,
+  "uid": "solide:tn-187761:s2",
+  "kind": "solide",
+  "created": "2026-12-11T06:57:36.118025+01:00"
+ },
+ {
+  "match_id": "tn-187750",
+  "match": "Federico Cina - Martin Landaluce",
+  "league": "ATP · Next Gen ATP Finals",
+  "ko": "2026-12-11T19:30:00+01:00",
+  "key": "s2",
+  "label": "Martin Landaluce gagne au moins un set",
+  "p": 0.8078,
+  "odds": null,
+  "min_odds": 1.27,
+  "result": null,
+  "uid": "solide:tn-187750:s2",
+  "kind": "solide",
+  "created": "2026-12-11T06:57:36.118025+01:00"
+ },
+ {
+  "match_id": "tn-187761",
+  "match": "Pierluigi Basile - Jan Kumstat",
+  "league": "ATP · Next Gen ATP Finals",
+  "ko": "2026-12-11T14:00:00+01:00",
+  "key": "jeux-:22.5",
+  "label": "Moins de 22,5 jeux dans le match",
+  "p": 0.663,
+  "odds": null,
+  "min_odds": 1.55,
+  "result": null,
+  "uid": "stat:tn-187761:jeux-:22.5",
+  "kind": "stat",
+  "created": "2026-12-11T06:57:36.118025+01:00"
+ },
+ {
+  "match_id": "tn-187755",
+  "match": "Joel Josef Schwaerzler - Darwin Blanch",
+  "league": "ATP · Next Gen ATP Finals",
+  "ko": "2026-12-11T21:00:00+01:00",
+  "key": "jeux-:23.5",
+  "label": "Moins de 23,5 jeux dans le match",
+  "p": 0.6438,
+  "odds": null,
+  "min_odds": 1.6,
+  "result": null,
+  "uid": "stat:tn-187755:jeux-:23.5",
+  "kind": "stat",
+  "created": "2026-12-11T06:57:36.118025+01:00"
+ },
+ {
+  "match_id": "tn-187750",
+  "match": "Federico Cina - Martin Landaluce",
+  "league": "ATP · Next Gen ATP Finals",
+  "ko": "2026-12-11T19:30:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6386,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:tn-187750:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-11T06:57:36.118025+01:00"
+ },
+ {
+  "match_id": "tn-187756",
+  "match": "Rei Sakamoto - Moise Kouame",
+  "league": "ATP · Next Gen ATP Finals",
+  "ko": "2026-12-11T15:30:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6221,
+  "odds": null,
+  "min_odds": 1.66,
+  "result": null,
+  "uid": "stat:tn-187756:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-11T06:57:36.118025+01:00"
+ },
+ {
+  "uid": "combo:237647fe2f",
+  "kind": "combo",
+  "name": "Le combiné béton",
+  "legs": [
+   {
+    "match_id": "tn-187761",
+    "match": "Pierluigi Basile - Jan Kumstat",
+    "league": "ATP · Next Gen ATP Finals",
+    "ko": "2026-12-11T14:00:00+01:00",
+    "key": "s2",
+    "label": "Jan Kumstat gagne au moins un set",
+    "p": 0.8333,
+    "odds": null,
+    "min_odds": 1.24,
+    "result": null
+   },
+   {
+    "match_id": "tn-187750",
+    "match": "Federico Cina - Martin Landaluce",
+    "league": "ATP · Next Gen ATP Finals",
+    "ko": "2026-12-11T19:30:00+01:00",
+    "key": "s2",
+    "label": "Martin Landaluce gagne au moins un set",
+    "p": 0.8078,
+    "odds": null,
+    "min_odds": 1.27,
+    "result": null
+   }
+  ],
+  "p": 0.6732,
+  "odds": 1.58,
+  "result": null,
+  "created": "2026-12-11T06:57:36.118025+01:00"
  }
 ]
