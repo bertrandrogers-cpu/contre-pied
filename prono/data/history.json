@@ -66000,5 +66000,136 @@
   "odds": 6.07,
   "result": null,
   "created": "2026-12-14T22:06:34.310793+01:00"
+ },
+ {
+  "uid": "combo:fa3d7fefef",
+  "kind": "combo",
+  "name": "Le ticket à 1000",
+  "legs": [
+   {
+    "match_id": "tn-187589",
+    "match": "Ekaterine Gorgodze - Samira De Stefano",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-15T11:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Samira De Stefano",
+    "p": 0.5861,
+    "odds": null,
+    "min_odds": 1.76,
+    "result": null
+   },
+   {
+    "match_id": "tn-187596",
+    "match": "Jil Teichmann - Alice Tubello",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-15T12:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Alice Tubello",
+    "p": 0.4119,
+    "odds": null,
+    "min_odds": 2.5,
+    "result": null
+   },
+   {
+    "match_id": "tn-187592",
+    "match": "Weronika Falkowska - Ekaterina Alexandrova",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-15T15:30:00+01:00",
+    "key": "s1",
+    "label": "Weronika Falkowska gagne au moins un set",
+    "p": 0.4423,
+    "odds": null,
+    "min_odds": 2.33,
+    "result": null
+   },
+   {
+    "match_id": "tn-187593",
+    "match": "Tamara Korpatsch - Anna-Lena Friedsam",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-15T17:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Anna-Lena Friedsam",
+    "p": 0.4243,
+    "odds": null,
+    "min_odds": 2.43,
+    "result": null
+   },
+   {
+    "match_id": "tn-187595",
+    "match": "Gina Feistel - Greet Minnen",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-15T18:30:00+01:00",
+    "key": "w1",
+    "label": "Victoire Gina Feistel",
+    "p": 0.5062,
+    "odds": null,
+    "min_odds": 2.03,
+    "result": null
+   },
+   {
+    "match_id": "tn-187599",
+    "match": "Julia Avdeeva - Zhang Shuai",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Julia Avdeeva",
+    "p": 0.4247,
+    "odds": null,
+    "min_odds": 2.43,
+    "result": null
+   },
+   {
+    "match_id": "tn-187594",
+    "match": "Elsa Jacquemot - Sara Sorribes Tormo",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Elsa Jacquemot",
+    "p": 0.4357,
+    "odds": null,
+    "min_odds": 2.36,
+    "result": null
+   },
+   {
+    "match_id": "tn-187588",
+    "match": "Jessika Ponchet - Amandine Monnot",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Amandine Monnot",
+    "p": 0.535,
+    "odds": null,
+    "min_odds": 1.93,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-panathinaikos-brighton",
+    "match": "Panathinaikos - Brighton",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5653,
+    "odds": null,
+    "min_odds": 1.82,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-jablonec-iberia-1999",
+    "match": "Jablonec - Iberia 1999",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "1",
+    "label": "Victoire Jablonec",
+    "p": 0.6621,
+    "odds": 1.434782608695652,
+    "min_odds": 1.56,
+    "result": null
+   }
+  ],
+  "p": 0.00085,
+  "odds": 1176.79,
+  "result": null,
+  "created": "2026-12-14T22:38:55.617134+01:00"
  }
 ]
