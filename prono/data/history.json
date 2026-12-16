@@ -63243,7 +63243,7 @@
   "p": 0.5062,
   "odds": null,
   "min_odds": 2.03,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-187595:w1",
   "kind": "contre_pied",
   "created": "2026-12-12T20:46:42.268728+01:00"
@@ -63318,7 +63318,7 @@
   "p": 0.4243,
   "odds": null,
   "min_odds": 2.43,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:tn-187593:w2",
   "kind": "contre_pied",
   "created": "2026-12-12T20:46:42.268728+01:00"
@@ -65369,7 +65369,7 @@
   "p": 0.6417,
   "odds": null,
   "min_odds": 1.61,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187593:jeux-:24.5",
   "kind": "stat",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -65444,7 +65444,7 @@
   "p": 0.6265,
   "odds": null,
   "min_odds": 1.64,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187595:jeux-:25.5",
   "kind": "stat",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -65993,12 +65993,12 @@
     "p": 0.4243,
     "odds": null,
     "min_odds": 2.43,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.17476,
   "odds": 6.07,
-  "result": null,
+  "result": "won",
   "created": "2026-12-14T22:06:34.310793+01:00"
  },
  {
@@ -66401,7 +66401,7 @@
     "p": 0.5062,
     "odds": null,
     "min_odds": 2.03,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187594",
@@ -66418,7 +66418,7 @@
   ],
   "p": 0.118,
   "odds": 9.26,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-15T20:38:21.312351+01:00"
  },
  {
@@ -66460,7 +66460,7 @@
     "p": 0.5062,
     "odds": null,
     "min_odds": 2.03,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187588",
@@ -66489,7 +66489,7 @@
   ],
   "p": 0.03384,
   "odds": 34.26,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-15T20:38:21.312351+01:00"
  },
  {
@@ -66758,7 +66758,7 @@
     "p": 0.5062,
     "odds": null,
     "min_odds": 2.03,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187598",
@@ -66883,7 +66883,7 @@
   ],
   "p": 0.00083,
   "odds": 1209.12,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-15T20:38:21.312351+01:00"
  },
  {
@@ -66920,5 +66920,598 @@
   "odds": 5.73,
   "result": null,
   "created": "2026-12-15T20:38:21.312351+01:00"
+ },
+ {
+  "match_id": "UECL-20261217-inter-agf",
+  "match": "Inter - AGF",
+  "league": "Ligue Conférence",
+  "ko": "2026-12-17T21:00:00+01:00",
+  "key": "o15",
+  "label": "Plus de 1,5 buts",
+  "p": 0.8249,
+  "odds": null,
+  "min_odds": 1.25,
+  "result": null,
+  "uid": "solide:UECL-20261217-inter-agf:o15",
+  "kind": "solide",
+  "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "match_id": "tn-187609",
+  "match": "Maria Timofeeva - Greet Minnen",
+  "league": "WTA · Open BLS de Limoges",
+  "ko": "2026-12-16T19:00:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6404,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:tn-187609:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "match_id": "G1-20261216-atromitos-aek",
+  "match": "Atromitos - AEK",
+  "league": "Super League (Grèce)",
+  "ko": "2026-12-16T18:00:00+01:00",
+  "key": "cadres+:6.5",
+  "label": "Plus de 6,5 tirs cadrés",
+  "p": 0.6286,
+  "odds": null,
+  "min_odds": 1.64,
+  "result": null,
+  "uid": "stat:G1-20261216-atromitos-aek:cadres+:6.5",
+  "kind": "stat",
+  "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "match_id": "G1-20261216-atromitos-aek",
+  "match": "Atromitos - AEK",
+  "league": "Super League (Grèce)",
+  "ko": "2026-12-16T18:00:00+01:00",
+  "key": "tirs+:21.5",
+  "label": "Plus de 21,5 tirs",
+  "p": 0.6252,
+  "odds": null,
+  "min_odds": 1.65,
+  "result": null,
+  "uid": "stat:G1-20261216-atromitos-aek:tirs+:21.5",
+  "kind": "stat",
+  "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "match_id": "E3-20261217-crewe-salford",
+  "match": "Crewe - Salford",
+  "league": "League Two",
+  "ko": "2026-12-17T21:00:00+01:00",
+  "key": "tirs+:24.5",
+  "label": "Plus de 24,5 tirs",
+  "p": 0.623,
+  "odds": null,
+  "min_odds": 1.65,
+  "result": null,
+  "uid": "stat:E3-20261217-crewe-salford:tirs+:24.5",
+  "kind": "stat",
+  "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "match_id": "E3-20261217-crewe-salford",
+  "match": "Crewe - Salford",
+  "league": "League Two",
+  "ko": "2026-12-17T21:00:00+01:00",
+  "key": "cadres+:6.5",
+  "label": "Plus de 6,5 tirs cadrés",
+  "p": 0.6227,
+  "odds": null,
+  "min_odds": 1.65,
+  "result": null,
+  "uid": "stat:E3-20261217-crewe-salford:cadres+:6.5",
+  "kind": "stat",
+  "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "match_id": "tn-187608",
+  "match": "Ekaterine Gorgodze - Joanna Garland",
+  "league": "WTA · Open BLS de Limoges",
+  "ko": "2026-12-17T20:00:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6219,
+  "odds": null,
+  "min_odds": 1.66,
+  "result": null,
+  "uid": "stat:tn-187608:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "uid": "combo:c54a14ecbb",
+  "kind": "combo",
+  "name": "Petite chatte",
+  "legs": [
+   {
+    "match_id": "tn-187588",
+    "match": "Jessika Ponchet - Amandine Monnot",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T14:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Amandine Monnot",
+    "p": 0.535,
+    "odds": null,
+    "min_odds": 1.93,
+    "result": null
+   },
+   {
+    "match_id": "tn-187594",
+    "match": "Elsa Jacquemot - Sara Sorribes Tormo",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T13:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Elsa Jacquemot",
+    "p": 0.4357,
+    "odds": null,
+    "min_odds": 2.36,
+    "result": null
+   },
+   {
+    "match_id": "tn-187599",
+    "match": "Julia Avdeeva - Zhang Shuai",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T11:30:00+01:00",
+    "key": "w1",
+    "label": "Victoire Julia Avdeeva",
+    "p": 0.4247,
+    "odds": null,
+    "min_odds": 2.43,
+    "result": null
+   }
+  ],
+  "p": 0.09899,
+  "odds": 11.04,
+  "result": null,
+  "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "uid": "combo:66c0d5ccb2",
+  "kind": "combo",
+  "name": "Grosse chatte",
+  "legs": [
+   {
+    "match_id": "tn-187599",
+    "match": "Julia Avdeeva - Zhang Shuai",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T11:30:00+01:00",
+    "key": "w1",
+    "label": "Victoire Julia Avdeeva",
+    "p": 0.4247,
+    "odds": null,
+    "min_odds": 2.43,
+    "result": null
+   },
+   {
+    "match_id": "tn-187594",
+    "match": "Elsa Jacquemot - Sara Sorribes Tormo",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T13:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Elsa Jacquemot",
+    "p": 0.4357,
+    "odds": null,
+    "min_odds": 2.36,
+    "result": null
+   },
+   {
+    "match_id": "tn-187588",
+    "match": "Jessika Ponchet - Amandine Monnot",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T14:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Amandine Monnot",
+    "p": 0.535,
+    "odds": null,
+    "min_odds": 1.93,
+    "result": null
+   },
+   {
+    "match_id": "tn-187613",
+    "match": "Mia Ristic - Ekaterina Alexandrova",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-17T20:00:00+01:00",
+    "key": "jeux+:18.5",
+    "label": "Plus de 18,5 jeux dans le match",
+    "p": 0.6552,
+    "odds": null,
+    "min_odds": 1.57,
+    "result": null
+   },
+   {
+    "match_id": "tn-187610",
+    "match": "Liv Boulard - Lisa Pigato",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T17:30:00+01:00",
+    "key": "jeux-:25.5",
+    "label": "Moins de 25,5 jeux dans le match",
+    "p": 0.6415,
+    "odds": null,
+    "min_odds": 1.61,
+    "result": null
+   }
+  ],
+  "p": 0.04161,
+  "odds": 27.86,
+  "result": null,
+  "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "uid": "combo:16d8e9062f",
+  "kind": "combo",
+  "name": "Le combiné de l'enfer",
+  "legs": [
+   {
+    "match_id": "G1-20261216-atromitos-aek",
+    "match": "Atromitos - AEK",
+    "league": "Super League (Grèce)",
+    "ko": "2026-12-16T18:00:00+01:00",
+    "key": "N2",
+    "label": "AEK ou nul",
+    "p": 0.8436,
+    "odds": null,
+    "min_odds": 1.22,
+    "result": null
+   },
+   {
+    "match_id": "tn-187613",
+    "match": "Mia Ristic - Ekaterina Alexandrova",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-17T20:00:00+01:00",
+    "key": "s2",
+    "label": "Ekaterina Alexandrova gagne au moins un set",
+    "p": 0.8753,
+    "odds": null,
+    "min_odds": 1.18,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-panathinaikos-brighton",
+    "match": "Panathinaikos - Brighton",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "a_scores",
+    "label": "Brighton marque",
+    "p": 0.8214,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-pafos-hearts",
+    "match": "Pafos - Hearts",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8233,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-ajax-getafe",
+    "match": "Ajax - Getafe",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8239,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-inter-agf",
+    "match": "Inter - AGF",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8249,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-borac-banja-luka-riga-fc",
+    "match": "Borac Banja Luka - Riga FC",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "h_scores",
+    "label": "Borac Banja Luka marque",
+    "p": 0.8253,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-kauno-zalgiris-freiburg",
+    "match": "Kauno Zalgiris - Freiburg",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8352,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-lugano-sint-truidense",
+    "match": "Lugano - Sint-Truidense",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "h_scores",
+    "label": "Lugano marque",
+    "p": 0.8381,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-cska-sofia-thun",
+    "match": "CSKA Sofia - Thun",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8385,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-fc-nordsj-lland-kups",
+    "match": "FC Nordsjælland - KuPS",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "1",
+    "label": "Victoire FC Nordsjælland",
+    "p": 0.8399,
+    "odds": 1.1333333333333333,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-monaco-lincoln",
+    "match": "Monaco - Lincoln",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o25",
+    "label": "Plus de 2,5 buts",
+    "p": 0.8425,
+    "odds": null,
+    "min_odds": 1.22,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-sp-braga-egnatia",
+    "match": "Sp Braga - Egnatia",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "12",
+    "label": "Pas de match nul",
+    "p": 0.8459,
+    "odds": null,
+    "min_odds": 1.22,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-gent-brann",
+    "match": "Gent - Brann",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8488,
+    "odds": null,
+    "min_odds": 1.21,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-atalanta-mjallby",
+    "match": "Atalanta - Mjallby",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "12",
+    "label": "Pas de match nul",
+    "p": 0.8609,
+    "odds": null,
+    "min_odds": 1.2,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-jablonec-iberia-1999",
+    "match": "Jablonec - Iberia 1999",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "1N",
+    "label": "Jablonec ou nul",
+    "p": 0.8685,
+    "odds": null,
+    "min_odds": 1.19,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-twente-kairat-almaty",
+    "match": "Twente - Kairat Almaty",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "12",
+    "label": "Pas de match nul",
+    "p": 0.8696,
+    "odds": null,
+    "min_odds": 1.18,
+    "result": null
+   }
+  ],
+  "p": 0.0543,
+  "odds": 18.42,
+  "result": null,
+  "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "uid": "combo:523c20c3ac",
+  "kind": "combo",
+  "name": "Le ticket à 1000",
+  "legs": [
+   {
+    "match_id": "tn-187599",
+    "match": "Julia Avdeeva - Zhang Shuai",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T11:30:00+01:00",
+    "key": "w1",
+    "label": "Victoire Julia Avdeeva",
+    "p": 0.4247,
+    "odds": null,
+    "min_odds": 2.43,
+    "result": null
+   },
+   {
+    "match_id": "tn-187594",
+    "match": "Elsa Jacquemot - Sara Sorribes Tormo",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T13:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Elsa Jacquemot",
+    "p": 0.4357,
+    "odds": null,
+    "min_odds": 2.36,
+    "result": null
+   },
+   {
+    "match_id": "tn-187588",
+    "match": "Jessika Ponchet - Amandine Monnot",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T14:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Amandine Monnot",
+    "p": 0.535,
+    "odds": null,
+    "min_odds": 1.93,
+    "result": null
+   },
+   {
+    "match_id": "tn-187610",
+    "match": "Liv Boulard - Lisa Pigato",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T17:30:00+01:00",
+    "key": "w2",
+    "label": "Victoire Lisa Pigato",
+    "p": 0.5097,
+    "odds": null,
+    "min_odds": 2.02,
+    "result": null
+   },
+   {
+    "match_id": "G1-20261216-atromitos-aek",
+    "match": "Atromitos - AEK",
+    "league": "Super League (Grèce)",
+    "ko": "2026-12-16T18:00:00+01:00",
+    "key": "2",
+    "label": "Victoire AEK",
+    "p": 0.6112,
+    "odds": 1.46,
+    "min_odds": 1.69,
+    "result": null
+   },
+   {
+    "match_id": "tn-187609",
+    "match": "Maria Timofeeva - Greet Minnen",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-16T19:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Maria Timofeeva",
+    "p": 0.6206,
+    "odds": null,
+    "min_odds": 1.66,
+    "result": null
+   },
+   {
+    "match_id": "tn-187608",
+    "match": "Ekaterine Gorgodze - Joanna Garland",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-17T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Joanna Garland",
+    "p": 0.604,
+    "odds": null,
+    "min_odds": 1.71,
+    "result": null
+   },
+   {
+    "match_id": "tn-187606",
+    "match": "Jenny Lim - Aneta Kucmova",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-17T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Aneta Kucmova",
+    "p": 0.5184,
+    "odds": null,
+    "min_odds": 1.99,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-jablonec-iberia-1999",
+    "match": "Jablonec - Iberia 1999",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "1",
+    "label": "Victoire Jablonec",
+    "p": 0.6621,
+    "odds": 1.434782608695652,
+    "min_odds": 1.56,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-gent-brann",
+    "match": "Gent - Brann",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "1",
+    "label": "Victoire Gent",
+    "p": 0.5743,
+    "odds": 1.6666666666666665,
+    "min_odds": 1.79,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-cska-sofia-thun",
+    "match": "CSKA Sofia - Thun",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "1",
+    "label": "Victoire CSKA Sofia",
+    "p": 0.5713,
+    "odds": 1.6666666666666665,
+    "min_odds": 1.8,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-panathinaikos-brighton",
+    "match": "Panathinaikos - Brighton",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "2",
+    "label": "Victoire Brighton",
+    "p": 0.5149,
+    "odds": 1.8333333333333335,
+    "min_odds": 2.0,
+    "result": null
+   }
+  ],
+  "p": 0.00067,
+  "odds": 1491.96,
+  "result": null,
+  "created": "2026-12-16T10:13:59.919262+01:00"
  }
 ]
