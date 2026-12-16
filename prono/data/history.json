@@ -63228,7 +63228,7 @@
   "p": 0.535,
   "odds": null,
   "min_odds": 1.93,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-187588:w2",
   "kind": "contre_pied",
   "created": "2026-12-12T20:46:42.268728+01:00"
@@ -63288,7 +63288,7 @@
   "p": 0.4357,
   "odds": null,
   "min_odds": 2.36,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-187594:w1",
   "kind": "contre_pied",
   "created": "2026-12-12T20:46:42.268728+01:00"
@@ -63303,7 +63303,7 @@
   "p": 0.4247,
   "odds": null,
   "min_odds": 2.43,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-187599:w1",
   "kind": "contre_pied",
   "created": "2026-12-12T20:46:42.268728+01:00"
@@ -65339,7 +65339,7 @@
   "p": 0.6442,
   "odds": null,
   "min_odds": 1.6,
-  "result": null,
+  "result": "lost",
   "uid": "stat:tn-187594:jeux-:25.5",
   "kind": "stat",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -65384,7 +65384,7 @@
   "p": 0.6415,
   "odds": null,
   "min_odds": 1.61,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187610:jeux-:25.5",
   "kind": "stat",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -65429,7 +65429,7 @@
   "p": 0.6288,
   "odds": null,
   "min_odds": 1.64,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187588:jeux-:25.5",
   "kind": "stat",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -65459,7 +65459,7 @@
   "p": 0.6228,
   "odds": null,
   "min_odds": 1.65,
-  "result": null,
+  "result": "lost",
   "uid": "stat:tn-187599:jeux+:19.5",
   "kind": "stat",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -65474,7 +65474,7 @@
   "p": 0.6222,
   "odds": null,
   "min_odds": 1.66,
-  "result": null,
+  "result": "lost",
   "uid": "stat:tn-187598:jeux-:24.5",
   "kind": "stat",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -66901,7 +66901,7 @@
     "p": 0.4247,
     "odds": null,
     "min_odds": 2.43,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187594",
@@ -66913,12 +66913,12 @@
     "p": 0.4357,
     "odds": null,
     "min_odds": 2.36,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.18505,
   "odds": 5.73,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-15T20:38:21.312351+01:00"
  },
  {
@@ -67041,7 +67041,7 @@
     "p": 0.535,
     "odds": null,
     "min_odds": 1.93,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187594",
@@ -67053,7 +67053,7 @@
     "p": 0.4357,
     "odds": null,
     "min_odds": 2.36,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187599",
@@ -67065,12 +67065,12 @@
     "p": 0.4247,
     "odds": null,
     "min_odds": 2.43,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.09899,
   "odds": 11.04,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-16T10:13:59.919262+01:00"
  },
  {
@@ -67088,7 +67088,7 @@
     "p": 0.4247,
     "odds": null,
     "min_odds": 2.43,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187594",
@@ -67100,7 +67100,7 @@
     "p": 0.4357,
     "odds": null,
     "min_odds": 2.36,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187588",
@@ -67112,7 +67112,7 @@
     "p": 0.535,
     "odds": null,
     "min_odds": 1.93,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187613",
@@ -67136,12 +67136,12 @@
     "p": 0.6415,
     "odds": null,
     "min_odds": 1.61,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.04161,
   "odds": 27.86,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-16T10:13:59.919262+01:00"
  },
  {
@@ -67374,7 +67374,7 @@
     "p": 0.4247,
     "odds": null,
     "min_odds": 2.43,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187594",
@@ -67386,7 +67386,7 @@
     "p": 0.4357,
     "odds": null,
     "min_odds": 2.36,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187588",
@@ -67398,7 +67398,7 @@
     "p": 0.535,
     "odds": null,
     "min_odds": 1.93,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187610",
@@ -67410,7 +67410,7 @@
     "p": 0.5097,
     "odds": null,
     "min_odds": 2.02,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261216-atromitos-aek",
@@ -67511,7 +67511,314 @@
   ],
   "p": 0.00067,
   "odds": 1491.96,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-16T10:13:59.919262+01:00"
+ },
+ {
+  "match_id": "tn-187607",
+  "match": "Anna-Lena Friedsam - Jessika Ponchet",
+  "league": "WTA · Open BLS de Limoges",
+  "ko": "2026-12-17T14:00:00+01:00",
+  "key": "jeux-:25.5",
+  "label": "Moins de 25,5 jeux dans le match",
+  "p": 0.6432,
+  "odds": null,
+  "min_odds": 1.6,
+  "result": null,
+  "uid": "stat:tn-187607:jeux-:25.5",
+  "kind": "stat",
+  "created": "2026-12-16T22:12:38.661640+01:00"
+ },
+ {
+  "match_id": "tn-187615",
+  "match": "Sara Sorribes Tormo - Alice Tubello",
+  "league": "WTA · Open BLS de Limoges",
+  "ko": "2026-12-17T17:00:00+01:00",
+  "key": "jeux-:25.5",
+  "label": "Moins de 25,5 jeux dans le match",
+  "p": 0.6408,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:tn-187615:jeux-:25.5",
+  "kind": "stat",
+  "created": "2026-12-16T22:12:38.661640+01:00"
+ },
+ {
+  "match_id": "tn-187614",
+  "match": "Vendula Valdmannova - Zhang Shuai",
+  "league": "WTA · Open BLS de Limoges",
+  "ko": "2026-12-17T11:30:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6388,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:tn-187614:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-16T22:12:38.661640+01:00"
+ },
+ {
+  "uid": "combo:187e81092a",
+  "kind": "combo",
+  "name": "Grosse chatte",
+  "legs": [
+   {
+    "match_id": "tn-187613",
+    "match": "Mia Ristic - Ekaterina Alexandrova",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-17T15:30:00+01:00",
+    "key": "jeux+:18.5",
+    "label": "Plus de 18,5 jeux dans le match",
+    "p": 0.6552,
+    "odds": null,
+    "min_odds": 1.57,
+    "result": null
+   },
+   {
+    "match_id": "tn-187607",
+    "match": "Anna-Lena Friedsam - Jessika Ponchet",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-17T14:00:00+01:00",
+    "key": "jeux-:25.5",
+    "label": "Moins de 25,5 jeux dans le match",
+    "p": 0.6432,
+    "odds": null,
+    "min_odds": 1.6,
+    "result": null
+   },
+   {
+    "match_id": "tn-187615",
+    "match": "Sara Sorribes Tormo - Alice Tubello",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-17T17:00:00+01:00",
+    "key": "jeux-:25.5",
+    "label": "Moins de 25,5 jeux dans le match",
+    "p": 0.6408,
+    "odds": null,
+    "min_odds": 1.61,
+    "result": null
+   },
+   {
+    "match_id": "tn-187614",
+    "match": "Vendula Valdmannova - Zhang Shuai",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-17T11:30:00+01:00",
+    "key": "jeux-:24.5",
+    "label": "Moins de 24,5 jeux dans le match",
+    "p": 0.6388,
+    "odds": null,
+    "min_odds": 1.61,
+    "result": null
+   },
+   {
+    "match_id": "tn-187606",
+    "match": "Jenny Lim - Aneta Kucmova",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-17T12:30:00+01:00",
+    "key": "jeux-:25.5",
+    "label": "Moins de 25,5 jeux dans le match",
+    "p": 0.6379,
+    "odds": null,
+    "min_odds": 1.61,
+    "result": null
+   }
+  ],
+  "p": 0.11004,
+  "odds": 10.53,
+  "result": null,
+  "created": "2026-12-16T22:12:38.661640+01:00"
+ },
+ {
+  "uid": "combo:a11a9f41ed",
+  "kind": "combo",
+  "name": "Le combiné de l'enfer",
+  "legs": [
+   {
+    "match_id": "tn-187613",
+    "match": "Mia Ristic - Ekaterina Alexandrova",
+    "league": "WTA · Open BLS de Limoges",
+    "ko": "2026-12-17T15:30:00+01:00",
+    "key": "s2",
+    "label": "Ekaterina Alexandrova gagne au moins un set",
+    "p": 0.8753,
+    "odds": null,
+    "min_odds": 1.18,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-pafos-hearts",
+    "match": "Pafos - Hearts",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8249,
+    "odds": null,
+    "min_odds": 1.25,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-inter-agf",
+    "match": "Inter - AGF",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8279,
+    "odds": null,
+    "min_odds": 1.24,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-monaco-lincoln",
+    "match": "Monaco - Lincoln",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o25",
+    "label": "Plus de 2,5 buts",
+    "p": 0.8322,
+    "odds": null,
+    "min_odds": 1.24,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-borac-banja-luka-riga-fc",
+    "match": "Borac Banja Luka - Riga FC",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "h_scores",
+    "label": "Borac Banja Luka marque",
+    "p": 0.8336,
+    "odds": null,
+    "min_odds": 1.24,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-kauno-zalgiris-freiburg",
+    "match": "Kauno Zalgiris - Freiburg",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8348,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-cska-sofia-thun",
+    "match": "CSKA Sofia - Thun",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8399,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-ajax-getafe",
+    "match": "Ajax - Getafe",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8401,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-lugano-sint-truidense",
+    "match": "Lugano - Sint-Truidense",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "h_scores",
+    "label": "Lugano marque",
+    "p": 0.8401,
+    "odds": null,
+    "min_odds": 1.23,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-fc-nordsj-lland-kups",
+    "match": "FC Nordsjælland - KuPS",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "1",
+    "label": "Victoire FC Nordsjælland",
+    "p": 0.8446,
+    "odds": 1.125,
+    "min_odds": 1.22,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-sp-braga-egnatia",
+    "match": "Sp Braga - Egnatia",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "12",
+    "label": "Pas de match nul",
+    "p": 0.8459,
+    "odds": null,
+    "min_odds": 1.22,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-gent-brann",
+    "match": "Gent - Brann",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8488,
+    "odds": null,
+    "min_odds": 1.21,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-atalanta-mjallby",
+    "match": "Atalanta - Mjallby",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "12",
+    "label": "Pas de match nul",
+    "p": 0.8609,
+    "odds": null,
+    "min_odds": 1.2,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-jablonec-iberia-1999",
+    "match": "Jablonec - Iberia 1999",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "1N",
+    "label": "Jablonec ou nul",
+    "p": 0.8694,
+    "odds": null,
+    "min_odds": 1.18,
+    "result": null
+   },
+   {
+    "match_id": "UECL-20261217-twente-kairat-almaty",
+    "match": "Twente - Kairat Almaty",
+    "league": "Ligue Conférence",
+    "ko": "2026-12-17T21:00:00+01:00",
+    "key": "12",
+    "label": "Pas de match nul",
+    "p": 0.8762,
+    "odds": null,
+    "min_odds": 1.18,
+    "result": null
+   }
+  ],
+  "p": 0.0816,
+  "odds": 12.26,
+  "result": null,
+  "created": "2026-12-16T22:12:38.661640+01:00"
  }
 ]
