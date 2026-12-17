@@ -66142,7 +66142,7 @@
   "p": 0.8753,
   "odds": null,
   "min_odds": 1.18,
-  "result": null,
+  "result": "won",
   "uid": "solide:tn-187613:s2",
   "kind": "solide",
   "created": "2026-12-15T20:38:21.312351+01:00"
@@ -66247,7 +66247,7 @@
   "p": 0.6552,
   "odds": null,
   "min_odds": 1.57,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187613:jeux+:18.5",
   "kind": "stat",
   "created": "2026-12-15T20:38:21.312351+01:00"
@@ -66342,7 +66342,7 @@
     "p": 0.8753,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-atalanta-mjallby",
@@ -66543,7 +66543,7 @@
     "p": 0.8753,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-panathinaikos-brighton",
@@ -67171,7 +67171,7 @@
     "p": 0.8753,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-panathinaikos-brighton",
@@ -67524,7 +67524,7 @@
   "p": 0.6432,
   "odds": null,
   "min_odds": 1.6,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187607:jeux-:25.5",
   "kind": "stat",
   "created": "2026-12-16T22:12:38.661640+01:00"
@@ -67539,7 +67539,7 @@
   "p": 0.6408,
   "odds": null,
   "min_odds": 1.61,
-  "result": null,
+  "result": "won",
   "uid": "stat:tn-187615:jeux-:25.5",
   "kind": "stat",
   "created": "2026-12-16T22:12:38.661640+01:00"
@@ -67574,7 +67574,7 @@
     "p": 0.6552,
     "odds": null,
     "min_odds": 1.57,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187607",
@@ -67586,7 +67586,7 @@
     "p": 0.6432,
     "odds": null,
     "min_odds": 1.6,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187615",
@@ -67598,7 +67598,7 @@
     "p": 0.6408,
     "odds": null,
     "min_odds": 1.61,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187614",
@@ -67627,7 +67627,7 @@
   ],
   "p": 0.11004,
   "odds": 10.53,
-  "result": null,
+  "result": "won",
   "created": "2026-12-16T22:12:38.661640+01:00"
  },
  {
@@ -67645,7 +67645,7 @@
     "p": 0.8753,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-pafos-hearts",
@@ -67866,7 +67866,7 @@
     "p": 0.8753,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-atalanta-mjallby",
@@ -67913,7 +67913,7 @@
     "p": 0.6552,
     "odds": null,
     "min_odds": 1.57,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187604",
@@ -67937,7 +67937,7 @@
     "p": 0.6432,
     "odds": null,
     "min_odds": 1.6,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187615",
@@ -67949,7 +67949,7 @@
     "p": 0.6408,
     "odds": null,
     "min_odds": 1.61,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187614",
@@ -67984,7 +67984,7 @@
     "p": 0.8753,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-twente-kairat-almaty",
@@ -68259,7 +68259,7 @@
     "p": 0.8753,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.67953,
@@ -68282,7 +68282,7 @@
     "p": 0.6552,
     "odds": null,
     "min_odds": 1.57,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187604",
@@ -68306,7 +68306,7 @@
     "p": 0.6408,
     "odds": null,
     "min_odds": 1.61,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261217-crewe-salford",
@@ -68353,7 +68353,7 @@
     "p": 0.8753,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-red-star-trabzonspor",
@@ -68552,5 +68552,50 @@
   "odds": 16.33,
   "result": null,
   "created": "2026-12-17T16:10:47.088477+01:00"
+ },
+ {
+  "match_id": "tn-187612",
+  "match": "Alice Tubello - Ekaterina Alexandrova",
+  "league": "WTA · Open BLS de Limoges",
+  "ko": "2026-12-18T15:30:00+01:00",
+  "key": "s2",
+  "label": "Ekaterina Alexandrova gagne au moins un set",
+  "p": 0.8114,
+  "odds": null,
+  "min_odds": 1.27,
+  "result": null,
+  "uid": "solide:tn-187612:s2",
+  "kind": "solide",
+  "created": "2026-12-17T21:37:50.712968+01:00"
+ },
+ {
+  "match_id": "tn-187605",
+  "match": "Jessika Ponchet - Joanna Garland",
+  "league": "WTA · Open BLS de Limoges",
+  "ko": "2026-12-18T13:00:00+01:00",
+  "key": "jeux-:25.5",
+  "label": "Moins de 25,5 jeux dans le match",
+  "p": 0.6434,
+  "odds": null,
+  "min_odds": 1.6,
+  "result": null,
+  "uid": "stat:tn-187605:jeux-:25.5",
+  "kind": "stat",
+  "created": "2026-12-17T21:37:50.712968+01:00"
+ },
+ {
+  "match_id": "tn-187612",
+  "match": "Alice Tubello - Ekaterina Alexandrova",
+  "league": "WTA · Open BLS de Limoges",
+  "ko": "2026-12-18T15:30:00+01:00",
+  "key": "jeux-:24.5",
+  "label": "Moins de 24,5 jeux dans le match",
+  "p": 0.6361,
+  "odds": null,
+  "min_odds": 1.62,
+  "result": null,
+  "uid": "stat:tn-187612:jeux-:24.5",
+  "kind": "stat",
+  "created": "2026-12-17T21:37:50.712968+01:00"
  }
 ]
