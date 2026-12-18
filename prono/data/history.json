@@ -64512,7 +64512,7 @@
   "p": 0.5652,
   "odds": null,
   "min_odds": 1.82,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:UECL-20261217-panathinaikos-brighton:btts",
   "kind": "contre_pied",
   "created": "2026-12-14T04:50:46.234239+01:00"
@@ -64527,7 +64527,7 @@
   "p": 0.8819,
   "odds": null,
   "min_odds": 1.17,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-fc-nordsj-lland-kups:12",
   "kind": "solide",
   "created": "2026-12-14T04:50:46.234239+01:00"
@@ -64542,7 +64542,7 @@
   "p": 0.8463,
   "odds": null,
   "min_odds": 1.22,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-sp-braga-egnatia:12",
   "kind": "solide",
   "created": "2026-12-14T04:50:46.234239+01:00"
@@ -64557,7 +64557,7 @@
   "p": 0.8336,
   "odds": null,
   "min_odds": 1.24,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-lugano-sint-truidense:h_scores",
   "kind": "solide",
   "created": "2026-12-14T04:50:46.234239+01:00"
@@ -64572,7 +64572,7 @@
   "p": 0.8257,
   "odds": null,
   "min_odds": 1.25,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-inter-agf:N2",
   "kind": "solide",
   "created": "2026-12-14T04:50:46.234239+01:00"
@@ -64587,7 +64587,7 @@
   "p": 0.8211,
   "odds": null,
   "min_odds": 1.25,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-kauno-zalgiris-freiburg:12",
   "kind": "solide",
   "created": "2026-12-14T04:50:46.234239+01:00"
@@ -64602,7 +64602,7 @@
   "p": 0.821,
   "odds": null,
   "min_odds": 1.25,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-panathinaikos-brighton:a_scores",
   "kind": "solide",
   "created": "2026-12-14T04:50:46.234239+01:00"
@@ -64617,7 +64617,7 @@
   "p": 0.813,
   "odds": null,
   "min_odds": 1.27,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-borac-banja-luka-riga-fc:o15",
   "kind": "solide",
   "created": "2026-12-14T04:50:46.234239+01:00"
@@ -64632,7 +64632,7 @@
   "p": 0.8095,
   "odds": null,
   "min_odds": 1.27,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-monaco-lincoln:o25",
   "kind": "solide",
   "created": "2026-12-14T04:50:46.234239+01:00"
@@ -64647,7 +64647,7 @@
   "p": 0.8083,
   "odds": null,
   "min_odds": 1.27,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-ajax-getafe:o15",
   "kind": "solide",
   "created": "2026-12-14T04:50:46.234239+01:00"
@@ -64817,7 +64817,7 @@
     "p": 0.8819,
     "odds": null,
     "min_odds": 1.17,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187592",
@@ -64841,12 +64841,12 @@
     "p": 0.8463,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.65214,
   "odds": 1.68,
-  "result": null,
+  "result": "won",
   "created": "2026-12-14T04:50:46.234239+01:00"
  },
  {
@@ -65264,7 +65264,7 @@
   "p": 0.8354,
   "odds": 1.1428571428571428,
   "min_odds": 1.23,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-fc-nordsj-lland-kups:1",
   "kind": "solide",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -65279,7 +65279,7 @@
   "p": 0.828,
   "odds": null,
   "min_odds": 1.24,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-kauno-zalgiris-freiburg:o15",
   "kind": "solide",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -65294,7 +65294,7 @@
   "p": 0.8011,
   "odds": null,
   "min_odds": 1.29,
-  "result": null,
+  "result": "lost",
   "uid": "solide:UECL-20261217-pafos-hearts:h_scores",
   "kind": "solide",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -65309,7 +65309,7 @@
   "p": 0.7978,
   "odds": 1.1904761904761905,
   "min_odds": 1.29,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-twente-kairat-almaty:1",
   "kind": "solide",
   "created": "2026-12-14T22:06:34.310793+01:00"
@@ -65506,7 +65506,7 @@
     "p": 0.8459,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-monaco-lincoln",
@@ -65518,12 +65518,12 @@
     "p": 0.8425,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.62272,
   "odds": 1.75,
-  "result": null,
+  "result": "won",
   "created": "2026-12-14T22:06:34.310793+01:00"
  },
  {
@@ -65671,7 +65671,7 @@
     "p": 0.8207,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261217-panathinaikos-brighton",
@@ -65683,7 +65683,7 @@
     "p": 0.8214,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-ajax-getafe",
@@ -65695,7 +65695,7 @@
     "p": 0.8242,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-kauno-zalgiris-freiburg",
@@ -65707,7 +65707,7 @@
     "p": 0.828,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-inter-agf",
@@ -65719,7 +65719,7 @@
     "p": 0.8313,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-lugano-sint-truidense",
@@ -65731,7 +65731,7 @@
     "p": 0.8339,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-fc-nordsj-lland-kups",
@@ -65743,7 +65743,7 @@
     "p": 0.8354,
     "odds": 1.1428571428571428,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-cska-sofia-thun",
@@ -65755,7 +65755,7 @@
     "p": 0.8386,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-monaco-lincoln",
@@ -65767,7 +65767,7 @@
     "p": 0.8425,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-sp-braga-egnatia",
@@ -65779,7 +65779,7 @@
     "p": 0.8459,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-gent-brann",
@@ -65791,7 +65791,7 @@
     "p": 0.8488,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-twente-kairat-almaty",
@@ -65803,7 +65803,7 @@
     "p": 0.8656,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-atalanta-mjallby",
@@ -65815,7 +65815,7 @@
     "p": 0.8673,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-jablonec-iberia-1999",
@@ -65827,12 +65827,12 @@
     "p": 0.8685,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.07701,
   "odds": 12.99,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-14T22:06:34.310793+01:00"
  },
  {
@@ -66157,7 +66157,7 @@
   "p": 0.8609,
   "odds": null,
   "min_odds": 1.2,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-atalanta-mjallby:12",
   "kind": "solide",
   "created": "2026-12-15T20:38:21.312351+01:00"
@@ -66354,7 +66354,7 @@
     "p": 0.8609,
     "odds": null,
     "min_odds": 1.2,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-sp-braga-egnatia",
@@ -66366,12 +66366,12 @@
     "p": 0.8459,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.63741,
   "odds": 1.71,
-  "result": null,
+  "result": "won",
   "created": "2026-12-15T20:38:21.312351+01:00"
  },
  {
@@ -66555,7 +66555,7 @@
     "p": 0.8214,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-pafos-hearts",
@@ -66567,7 +66567,7 @@
     "p": 0.8233,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-ajax-getafe",
@@ -66579,7 +66579,7 @@
     "p": 0.8239,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-inter-agf",
@@ -66591,7 +66591,7 @@
     "p": 0.8249,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261217-borac-banja-luka-riga-fc",
@@ -66603,7 +66603,7 @@
     "p": 0.8253,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261217-kauno-zalgiris-freiburg",
@@ -66615,7 +66615,7 @@
     "p": 0.8352,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-fc-nordsj-lland-kups",
@@ -66627,7 +66627,7 @@
     "p": 0.8354,
     "odds": 1.1428571428571428,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-lugano-sint-truidense",
@@ -66639,7 +66639,7 @@
     "p": 0.8381,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-cska-sofia-thun",
@@ -66651,7 +66651,7 @@
     "p": 0.8385,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-monaco-lincoln",
@@ -66663,7 +66663,7 @@
     "p": 0.8425,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-sp-braga-egnatia",
@@ -66675,7 +66675,7 @@
     "p": 0.8459,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-gent-brann",
@@ -66687,7 +66687,7 @@
     "p": 0.8488,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-atalanta-mjallby",
@@ -66699,7 +66699,7 @@
     "p": 0.8609,
     "odds": null,
     "min_odds": 1.2,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-jablonec-iberia-1999",
@@ -66711,7 +66711,7 @@
     "p": 0.8685,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-twente-kairat-almaty",
@@ -66723,12 +66723,12 @@
     "p": 0.8696,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.04095,
   "odds": 24.42,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-15T20:38:21.312351+01:00"
  },
  {
@@ -66931,7 +66931,7 @@
   "p": 0.8249,
   "odds": null,
   "min_odds": 1.25,
-  "result": null,
+  "result": "lost",
   "uid": "solide:UECL-20261217-inter-agf:o15",
   "kind": "solide",
   "created": "2026-12-16T10:13:59.919262+01:00"
@@ -67183,7 +67183,7 @@
     "p": 0.8214,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-pafos-hearts",
@@ -67195,7 +67195,7 @@
     "p": 0.8233,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-ajax-getafe",
@@ -67207,7 +67207,7 @@
     "p": 0.8239,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-inter-agf",
@@ -67219,7 +67219,7 @@
     "p": 0.8249,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261217-borac-banja-luka-riga-fc",
@@ -67231,7 +67231,7 @@
     "p": 0.8253,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261217-kauno-zalgiris-freiburg",
@@ -67243,7 +67243,7 @@
     "p": 0.8352,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-lugano-sint-truidense",
@@ -67255,7 +67255,7 @@
     "p": 0.8381,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-cska-sofia-thun",
@@ -67267,7 +67267,7 @@
     "p": 0.8385,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-fc-nordsj-lland-kups",
@@ -67279,7 +67279,7 @@
     "p": 0.8399,
     "odds": 1.1333333333333333,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-monaco-lincoln",
@@ -67291,7 +67291,7 @@
     "p": 0.8425,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-sp-braga-egnatia",
@@ -67303,7 +67303,7 @@
     "p": 0.8459,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-gent-brann",
@@ -67315,7 +67315,7 @@
     "p": 0.8488,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-atalanta-mjallby",
@@ -67327,7 +67327,7 @@
     "p": 0.8609,
     "odds": null,
     "min_odds": 1.2,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-jablonec-iberia-1999",
@@ -67339,7 +67339,7 @@
     "p": 0.8685,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-twente-kairat-almaty",
@@ -67351,12 +67351,12 @@
     "p": 0.8696,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.0543,
   "odds": 18.42,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-16T10:13:59.919262+01:00"
  },
  {
@@ -67657,7 +67657,7 @@
     "p": 0.8249,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-inter-agf",
@@ -67669,7 +67669,7 @@
     "p": 0.8279,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261217-monaco-lincoln",
@@ -67681,7 +67681,7 @@
     "p": 0.8322,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-borac-banja-luka-riga-fc",
@@ -67693,7 +67693,7 @@
     "p": 0.8336,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261217-kauno-zalgiris-freiburg",
@@ -67705,7 +67705,7 @@
     "p": 0.8348,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-cska-sofia-thun",
@@ -67717,7 +67717,7 @@
     "p": 0.8399,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-ajax-getafe",
@@ -67729,7 +67729,7 @@
     "p": 0.8401,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-lugano-sint-truidense",
@@ -67741,7 +67741,7 @@
     "p": 0.8401,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-fc-nordsj-lland-kups",
@@ -67753,7 +67753,7 @@
     "p": 0.8446,
     "odds": 1.125,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-sp-braga-egnatia",
@@ -67765,7 +67765,7 @@
     "p": 0.8459,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-gent-brann",
@@ -67777,7 +67777,7 @@
     "p": 0.8488,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-atalanta-mjallby",
@@ -67789,7 +67789,7 @@
     "p": 0.8609,
     "odds": null,
     "min_odds": 1.2,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-jablonec-iberia-1999",
@@ -67801,7 +67801,7 @@
     "p": 0.8694,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-twente-kairat-almaty",
@@ -67813,12 +67813,12 @@
     "p": 0.8762,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.0816,
   "odds": 12.26,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-16T22:12:38.661640+01:00"
  },
  {
@@ -67831,7 +67831,7 @@
   "p": 0.8489,
   "odds": null,
   "min_odds": 1.21,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-gent-brann:o15",
   "kind": "solide",
   "created": "2026-12-17T07:04:40.674412+01:00"
@@ -67878,7 +67878,7 @@
     "p": 0.8645,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-gent-brann",
@@ -67890,12 +67890,12 @@
     "p": 0.8489,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.64232,
   "odds": 1.7,
-  "result": null,
+  "result": "won",
   "created": "2026-12-17T07:04:40.674412+01:00"
  },
  {
@@ -67996,7 +67996,7 @@
     "p": 0.8227,
     "odds": 1.1538461538461537,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-inter-agf",
@@ -68008,7 +68008,7 @@
     "p": 0.8279,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261217-monaco-lincoln",
@@ -68020,7 +68020,7 @@
     "p": 0.8325,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-lugano-sint-truidense",
@@ -68032,7 +68032,7 @@
     "p": 0.8353,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-borac-banja-luka-riga-fc",
@@ -68044,7 +68044,7 @@
     "p": 0.8388,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-kauno-zalgiris-freiburg",
@@ -68056,7 +68056,7 @@
     "p": 0.8391,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-pafos-hearts",
@@ -68068,7 +68068,7 @@
     "p": 0.8399,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-ajax-getafe",
@@ -68080,7 +68080,7 @@
     "p": 0.8401,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-cska-sofia-thun",
@@ -68092,7 +68092,7 @@
     "p": 0.8442,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-sp-braga-egnatia",
@@ -68104,7 +68104,7 @@
     "p": 0.8459,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-fc-nordsj-lland-kups",
@@ -68116,7 +68116,7 @@
     "p": 0.8479,
     "odds": 1.125,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-gent-brann",
@@ -68128,7 +68128,7 @@
     "p": 0.8489,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-atalanta-mjallby",
@@ -68140,7 +68140,7 @@
     "p": 0.8645,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-jablonec-iberia-1999",
@@ -68152,12 +68152,12 @@
     "p": 0.8694,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.07952,
   "odds": 12.58,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-17T07:04:40.674412+01:00"
  },
  {
@@ -68170,7 +68170,7 @@
   "p": 0.8476,
   "odds": null,
   "min_odds": 1.22,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-sp-braga-egnatia:o15",
   "kind": "solide",
   "created": "2026-12-17T16:10:47.088477+01:00"
@@ -68185,7 +68185,7 @@
   "p": 0.8302,
   "odds": null,
   "min_odds": 1.24,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-pafos-hearts:a_scores",
   "kind": "solide",
   "created": "2026-12-17T16:10:47.088477+01:00"
@@ -68200,7 +68200,7 @@
   "p": 0.8221,
   "odds": null,
   "min_odds": 1.25,
-  "result": null,
+  "result": "won",
   "uid": "solide:UECL-20261217-red-star-trabzonspor:o15",
   "kind": "solide",
   "created": "2026-12-17T16:10:47.088477+01:00"
@@ -68235,7 +68235,7 @@
     "p": 0.8824,
     "odds": 1.0833333333333333,
     "min_odds": 1.17,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-atalanta-mjallby",
@@ -68247,7 +68247,7 @@
     "p": 0.8798,
     "odds": null,
     "min_odds": 1.17,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187613",
@@ -68264,7 +68264,7 @@
   ],
   "p": 0.67953,
   "odds": 1.49,
-  "result": null,
+  "result": "won",
   "created": "2026-12-17T16:10:47.088477+01:00"
  },
  {
@@ -68365,7 +68365,7 @@
     "p": 0.8221,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-twente-kairat-almaty",
@@ -68377,7 +68377,7 @@
     "p": 0.8223,
     "odds": 1.1538461538461537,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-lugano-sint-truidense",
@@ -68389,7 +68389,7 @@
     "p": 0.8255,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-pafos-hearts",
@@ -68401,7 +68401,7 @@
     "p": 0.8302,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-panathinaikos-brighton",
@@ -68413,7 +68413,7 @@
     "p": 0.8319,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-gent-brann",
@@ -68425,7 +68425,7 @@
     "p": 0.8337,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-inter-agf",
@@ -68437,7 +68437,7 @@
     "p": 0.8381,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261217-borac-banja-luka-riga-fc",
@@ -68449,7 +68449,7 @@
     "p": 0.8388,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-ajax-getafe",
@@ -68461,7 +68461,7 @@
     "p": 0.8422,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "UECL-20261217-monaco-lincoln",
@@ -68473,7 +68473,7 @@
     "p": 0.8447,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-kauno-zalgiris-freiburg",
@@ -68485,7 +68485,7 @@
     "p": 0.8457,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-sp-braga-egnatia",
@@ -68497,7 +68497,7 @@
     "p": 0.8476,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-cska-sofia-thun",
@@ -68509,7 +68509,7 @@
     "p": 0.8709,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-atalanta-mjallby",
@@ -68521,7 +68521,7 @@
     "p": 0.8798,
     "odds": null,
     "min_odds": 1.17,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-fc-nordsj-lland-kups",
@@ -68533,7 +68533,7 @@
     "p": 0.8824,
     "odds": 1.0833333333333333,
     "min_odds": 1.17,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "UECL-20261217-jablonec-iberia-1999",
@@ -68545,12 +68545,12 @@
     "p": 0.8984,
     "odds": null,
     "min_odds": 1.15,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.06124,
   "odds": 16.33,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-17T16:10:47.088477+01:00"
  },
  {
