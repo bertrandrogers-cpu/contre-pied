@@ -70233,5 +70233,52 @@
   "odds": 1429.92,
   "result": null,
   "created": "2026-12-18T21:36:07.128387+01:00"
+ },
+ {
+  "uid": "combo:1cfc0861f1",
+  "kind": "combo",
+  "name": "Petite chatte",
+  "legs": [
+   {
+    "match_id": "E3-20261219-swindon-tranmere",
+    "match": "Swindon - Tranmere",
+    "league": "League Two",
+    "ko": "2026-12-19T16:00:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.6132,
+    "odds": null,
+    "min_odds": 1.68,
+    "result": null
+   },
+   {
+    "match_id": "N1-20261220-psv-eindhoven-zwolle",
+    "match": "PSV Eindhoven - Zwolle",
+    "league": "Eredivisie",
+    "ko": "2026-12-20T20:00:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5824,
+    "odds": null,
+    "min_odds": 1.77,
+    "result": null
+   },
+   {
+    "match_id": "E2-20261219-plymouth-mansfield",
+    "match": "Plymouth - Mansfield",
+    "league": "League One",
+    "ko": "2026-12-19T16:00:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5819,
+    "odds": null,
+    "min_odds": 1.77,
+    "result": null
+   }
+  ],
+  "p": 0.20783,
+  "odds": 5.26,
+  "result": null,
+  "created": "2026-12-19T06:25:42.397420+01:00"
  }
 ]
