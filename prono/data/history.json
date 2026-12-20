@@ -72845,5 +72845,106 @@
   "odds": 8.18,
   "result": null,
   "created": "2026-12-20T21:09:45.619248+01:00"
+ },
+ {
+  "match_id": "P1-20261221-famalicao-porto",
+  "match": "Famalicao - Porto",
+  "league": "Liga Portugal",
+  "ko": "2026-12-21T21:45:00+01:00",
+  "key": "tirs-:24.5",
+  "label": "Moins de 24,5 tirs",
+  "p": 0.6256,
+  "odds": null,
+  "min_odds": 1.65,
+  "result": null,
+  "uid": "stat:P1-20261221-famalicao-porto:tirs-:24.5",
+  "kind": "stat",
+  "created": "2026-12-21T00:40:30.318684+01:00"
+ },
+ {
+  "match_id": "P1-20261221-rio-ave-benfica",
+  "match": "Rio Ave - Benfica",
+  "league": "Liga Portugal",
+  "ko": "2026-12-21T19:45:00+01:00",
+  "key": "tirs-:28.5",
+  "label": "Moins de 28,5 tirs",
+  "p": 0.6236,
+  "odds": null,
+  "min_odds": 1.65,
+  "result": null,
+  "uid": "stat:P1-20261221-rio-ave-benfica:tirs-:28.5",
+  "kind": "stat",
+  "created": "2026-12-21T00:40:30.318684+01:00"
+ },
+ {
+  "uid": "combo:32dfb5e72f",
+  "kind": "combo",
+  "name": "Grosse chatte",
+  "legs": [
+   {
+    "match_id": "SP2-20261221-celta-b-eldense",
+    "match": "Celta B - Eldense",
+    "league": "Liga 2",
+    "ko": "2026-12-21T20:30:00+01:00",
+    "key": "cadres+:7.5",
+    "label": "Plus de 7,5 tirs cadrés",
+    "p": 0.7002,
+    "odds": null,
+    "min_odds": 1.47,
+    "result": null
+   },
+   {
+    "match_id": "E0-20261221-chelsea-aston-villa",
+    "match": "Chelsea - Aston Villa",
+    "league": "Premier League",
+    "ko": "2026-12-21T21:00:00+01:00",
+    "key": "cadres-:11.5",
+    "label": "Moins de 11,5 tirs cadrés",
+    "p": 0.6915,
+    "odds": null,
+    "min_odds": 1.49,
+    "result": null
+   },
+   {
+    "match_id": "SP1-20261221-ath-bilbao-betis",
+    "match": "Ath Bilbao - Betis",
+    "league": "Liga",
+    "ko": "2026-12-21T21:00:00+01:00",
+    "key": "cadres-:11.5",
+    "label": "Moins de 11,5 tirs cadrés",
+    "p": 0.6871,
+    "odds": null,
+    "min_odds": 1.5,
+    "result": null
+   },
+   {
+    "match_id": "P1-20261221-famalicao-porto",
+    "match": "Famalicao - Porto",
+    "league": "Liga Portugal",
+    "ko": "2026-12-21T21:45:00+01:00",
+    "key": "cadres-:8.5",
+    "label": "Moins de 8,5 tirs cadrés",
+    "p": 0.6494,
+    "odds": null,
+    "min_odds": 1.59,
+    "result": null
+   },
+   {
+    "match_id": "T1-20261221-trabzonspor-kocaelispor",
+    "match": "Trabzonspor - Kocaelispor",
+    "league": "Süper Lig",
+    "ko": "2026-12-21T18:00:00+01:00",
+    "key": "tirs-:28.5",
+    "label": "Moins de 28,5 tirs",
+    "p": 0.6487,
+    "odds": null,
+    "min_odds": 1.59,
+    "result": null
+   }
+  ],
+  "p": 0.14016,
+  "odds": 8.27,
+  "result": null,
+  "created": "2026-12-21T00:40:30.318684+01:00"
  }
 ]
