@@ -72946,5 +72946,76 @@
   "odds": 8.27,
   "result": null,
   "created": "2026-12-21T00:40:30.318684+01:00"
+ },
+ {
+  "uid": "combo:80a9c398c8",
+  "kind": "combo",
+  "name": "Grosse chatte",
+  "legs": [
+   {
+    "match_id": "SP2-20261221-celta-b-eldense",
+    "match": "Celta B - Eldense",
+    "league": "Liga 2",
+    "ko": "2026-12-21T20:30:00+01:00",
+    "key": "cadres+:7.5",
+    "label": "Plus de 7,5 tirs cadrés",
+    "p": 0.7002,
+    "odds": null,
+    "min_odds": 1.47,
+    "result": null
+   },
+   {
+    "match_id": "E0-20261221-chelsea-aston-villa",
+    "match": "Chelsea - Aston Villa",
+    "league": "Premier League",
+    "ko": "2026-12-21T21:00:00+01:00",
+    "key": "cadres-:11.5",
+    "label": "Moins de 11,5 tirs cadrés",
+    "p": 0.6916,
+    "odds": null,
+    "min_odds": 1.49,
+    "result": null
+   },
+   {
+    "match_id": "SP1-20261221-ath-bilbao-betis",
+    "match": "Ath Bilbao - Betis",
+    "league": "Liga",
+    "ko": "2026-12-21T21:00:00+01:00",
+    "key": "cadres-:11.5",
+    "label": "Moins de 11,5 tirs cadrés",
+    "p": 0.6871,
+    "odds": null,
+    "min_odds": 1.5,
+    "result": null
+   },
+   {
+    "match_id": "P1-20261221-famalicao-porto",
+    "match": "Famalicao - Porto",
+    "league": "Liga Portugal",
+    "ko": "2026-12-21T21:45:00+01:00",
+    "key": "cadres-:8.5",
+    "label": "Moins de 8,5 tirs cadrés",
+    "p": 0.6494,
+    "odds": null,
+    "min_odds": 1.59,
+    "result": null
+   },
+   {
+    "match_id": "P1-20261221-rio-ave-benfica",
+    "match": "Rio Ave - Benfica",
+    "league": "Liga Portugal",
+    "ko": "2026-12-21T19:45:00+01:00",
+    "key": "cadres-:10.5",
+    "label": "Moins de 10,5 tirs cadrés",
+    "p": 0.6296,
+    "odds": null,
+    "min_odds": 1.64,
+    "result": null
+   }
+  ],
+  "p": 0.13603,
+  "odds": 8.52,
+  "result": null,
+  "created": "2026-12-21T18:58:20.014203+01:00"
  }
 ]
