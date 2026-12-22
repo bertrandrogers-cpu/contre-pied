@@ -66991,7 +66991,7 @@
   "p": 0.623,
   "odds": null,
   "min_odds": 1.65,
-  "result": null,
+  "result": "won",
   "uid": "stat:E3-20261217-crewe-salford:tirs+:24.5",
   "kind": "stat",
   "created": "2026-12-16T10:13:59.919262+01:00"
@@ -67006,7 +67006,7 @@
   "p": 0.6227,
   "odds": null,
   "min_odds": 1.65,
-  "result": null,
+  "result": "won",
   "uid": "stat:E3-20261217-crewe-salford:cadres+:6.5",
   "kind": "stat",
   "created": "2026-12-16T10:13:59.919262+01:00"
@@ -68608,7 +68608,7 @@
   "p": 0.6132,
   "odds": null,
   "min_odds": 1.68,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:E3-20261219-swindon-tranmere:btts",
   "kind": "contre_pied",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68623,7 +68623,7 @@
   "p": 0.5888,
   "odds": null,
   "min_odds": 1.75,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:E2-20261219-plymouth-mansfield:btts",
   "kind": "contre_pied",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68638,7 +68638,7 @@
   "p": 0.5824,
   "odds": null,
   "min_odds": 1.77,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:N1-20261220-psv-eindhoven-zwolle:btts",
   "kind": "contre_pied",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68653,7 +68653,7 @@
   "p": 0.5723,
   "odds": null,
   "min_odds": 1.8,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:E0-20261219-liverpool-tottenham:btts",
   "kind": "contre_pied",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68668,7 +68668,7 @@
   "p": 0.5455,
   "odds": null,
   "min_odds": 1.89,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:SP1-20261220-alaves-elche:btts",
   "kind": "contre_pied",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68683,7 +68683,7 @@
   "p": 0.5191,
   "odds": null,
   "min_odds": 1.98,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:P1-20261219-alverca-gil-vicente:btts",
   "kind": "contre_pied",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68698,7 +68698,7 @@
   "p": 0.5175,
   "odds": null,
   "min_odds": 1.99,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:SP2-20261220-castellon-granada:btts",
   "kind": "contre_pied",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68713,7 +68713,7 @@
   "p": 0.5056,
   "odds": null,
   "min_odds": 2.04,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:E3-20261219-port-vale-rotherham:btts",
   "kind": "contre_pied",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68728,7 +68728,7 @@
   "p": 0.8897,
   "odds": null,
   "min_odds": 1.16,
-  "result": null,
+  "result": "won",
   "uid": "solide:N1-20261220-psv-eindhoven-zwolle:12",
   "kind": "solide",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68743,7 +68743,7 @@
   "p": 0.8782,
   "odds": null,
   "min_odds": 1.17,
-  "result": null,
+  "result": "won",
   "uid": "solide:P1-20261221-rio-ave-benfica:12",
   "kind": "solide",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68758,7 +68758,7 @@
   "p": 0.8705,
   "odds": null,
   "min_odds": 1.18,
-  "result": null,
+  "result": "won",
   "uid": "solide:SWZ-20261219-grasshoppers-luzern:o15",
   "kind": "solide",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68773,7 +68773,7 @@
   "p": 0.8674,
   "odds": null,
   "min_odds": 1.19,
-  "result": null,
+  "result": "won",
   "uid": "solide:ROU-20261221-univ-craiova-otelul:h_scores",
   "kind": "solide",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68788,7 +68788,7 @@
   "p": 0.8611,
   "odds": null,
   "min_odds": 1.2,
-  "result": null,
+  "result": "won",
   "uid": "solide:SC1-20261219-partick-ayr:h_scores",
   "kind": "solide",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68803,7 +68803,7 @@
   "p": 0.8587,
   "odds": null,
   "min_odds": 1.2,
-  "result": null,
+  "result": "won",
   "uid": "solide:D1-20261220-freiburg-stuttgart:o15",
   "kind": "solide",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68818,7 +68818,7 @@
   "p": 0.8585,
   "odds": null,
   "min_odds": 1.2,
-  "result": null,
+  "result": "won",
   "uid": "solide:I2-20261220-palermo-virtus-entella:1N",
   "kind": "solide",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68833,7 +68833,7 @@
   "p": 0.8549,
   "odds": null,
   "min_odds": 1.2,
-  "result": null,
+  "result": "won",
   "uid": "solide:SWZ-20261220-vaduz-lugano:o15",
   "kind": "solide",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68848,7 +68848,7 @@
   "p": 0.8511,
   "odds": 1.13,
   "min_odds": 1.21,
-  "result": null,
+  "result": "won",
   "uid": "solide:SP1-20261219-barcelona-sociedad:o25",
   "kind": "solide",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68863,7 +68863,7 @@
   "p": 0.8503,
   "odds": null,
   "min_odds": 1.21,
-  "result": null,
+  "result": "lost",
   "uid": "solide:T1-20261219-galatasaray-alanyaspor:12",
   "kind": "solide",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68878,7 +68878,7 @@
   "p": 0.7137,
   "odds": null,
   "min_odds": 1.44,
-  "result": null,
+  "result": "won",
   "uid": "stat:G1-20261220-aris-aek:cadres-:10.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68893,7 +68893,7 @@
   "p": 0.7111,
   "odds": null,
   "min_odds": 1.45,
-  "result": null,
+  "result": "won",
   "uid": "stat:I2-20261218-verona-cremonese:cadres-:10.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68908,7 +68908,7 @@
   "p": 0.7104,
   "odds": null,
   "min_odds": 1.45,
-  "result": null,
+  "result": "won",
   "uid": "stat:SC1-20261218-queens-park-raith-rvs:tirs-:19.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68923,7 +68923,7 @@
   "p": 0.7084,
   "odds": null,
   "min_odds": 1.45,
-  "result": null,
+  "result": "won",
   "uid": "stat:SP2-20261220-sp-gijon-leganes:cadres-:10.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68938,7 +68938,7 @@
   "p": 0.7079,
   "odds": null,
   "min_odds": 1.46,
-  "result": null,
+  "result": "won",
   "uid": "stat:T1-20261220-samsunspor-gaziantep:cadres-:10.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68953,7 +68953,7 @@
   "p": 0.7075,
   "odds": null,
   "min_odds": 1.46,
-  "result": null,
+  "result": "won",
   "uid": "stat:I2-20261219-padova-cesena:cadres-:10.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68968,7 +68968,7 @@
   "p": 0.7044,
   "odds": null,
   "min_odds": 1.46,
-  "result": null,
+  "result": "won",
   "uid": "stat:E2-20261219-wycombe-doncaster:cadres-:10.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68983,7 +68983,7 @@
   "p": 0.7039,
   "odds": null,
   "min_odds": 1.46,
-  "result": null,
+  "result": "won",
   "uid": "stat:T1-20261219-buyuksehyr-erzurumspor:cadres-:10.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -68998,7 +68998,7 @@
   "p": 0.703,
   "odds": null,
   "min_odds": 1.47,
-  "result": null,
+  "result": "won",
   "uid": "stat:E0-20261219-man-city-hull:cadres-:11.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -69013,7 +69013,7 @@
   "p": 0.7023,
   "odds": null,
   "min_odds": 1.47,
-  "result": null,
+  "result": "won",
   "uid": "stat:D2-20261220-darmstadt-greuther-furth:cadres-:10.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -69028,7 +69028,7 @@
   "p": 0.7005,
   "odds": null,
   "min_odds": 1.47,
-  "result": null,
+  "result": "lost",
   "uid": "stat:SP2-20261221-celta-b-eldense:cadres+:7.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -69043,7 +69043,7 @@
   "p": 0.7002,
   "odds": null,
   "min_odds": 1.47,
-  "result": null,
+  "result": "lost",
   "uid": "stat:T1-20261220-genclerbirligi-corum:cadres-:10.5",
   "kind": "stat",
   "created": "2026-12-18T16:05:53.012718+01:00"
@@ -69063,7 +69063,7 @@
     "p": 0.8897,
     "odds": null,
     "min_odds": 1.16,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261221-rio-ave-benfica",
@@ -69075,7 +69075,7 @@
     "p": 0.8782,
     "odds": null,
     "min_odds": 1.17,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261219-grasshoppers-luzern",
@@ -69087,12 +69087,12 @@
     "p": 0.8705,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.68014,
   "odds": 1.61,
-  "result": null,
+  "result": "won",
   "created": "2026-12-18T16:05:53.012718+01:00"
  },
  {
@@ -69110,7 +69110,7 @@
     "p": 0.6132,
     "odds": null,
     "min_odds": 1.68,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261219-plymouth-mansfield",
@@ -69122,7 +69122,7 @@
     "p": 0.5888,
     "odds": null,
     "min_odds": 1.75,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261220-psv-eindhoven-zwolle",
@@ -69134,12 +69134,12 @@
     "p": 0.5824,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.2103,
   "odds": 5.2,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-18T16:05:53.012718+01:00"
  },
  {
@@ -69157,7 +69157,7 @@
     "p": 0.5056,
     "odds": null,
     "min_odds": 2.04,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP2-20261220-castellon-granada",
@@ -69169,7 +69169,7 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "P1-20261219-alverca-gil-vicente",
@@ -69181,7 +69181,7 @@
     "p": 0.5191,
     "odds": null,
     "min_odds": 1.98,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -69193,7 +69193,7 @@
     "p": 0.5455,
     "odds": null,
     "min_odds": 1.89,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "E0-20261219-liverpool-tottenham",
@@ -69205,12 +69205,12 @@
     "p": 0.5723,
     "odds": null,
     "min_odds": 1.8,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.0424,
   "odds": 27.34,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-18T16:05:53.012718+01:00"
  },
  {
@@ -69228,7 +69228,7 @@
     "p": 0.8209,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D2-20261219-wolfsburg-bielefeld",
@@ -69240,7 +69240,7 @@
     "p": 0.8217,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E1-20261219-swansea-preston",
@@ -69252,7 +69252,7 @@
     "p": 0.8204,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261219-sheffield-weds-luton",
@@ -69264,7 +69264,7 @@
     "p": 0.8214,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-brentford-newcastle",
@@ -69276,7 +69276,7 @@
     "p": 0.824,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261219-buyuksehyr-erzurumspor",
@@ -69288,7 +69288,7 @@
     "p": 0.8235,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261219-mainz-fc-koln",
@@ -69300,7 +69300,7 @@
     "p": 0.8222,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261219-leverkusen-ein-frankfurt",
@@ -69312,7 +69312,7 @@
     "p": 0.8247,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-port-vale-rotherham",
@@ -69324,7 +69324,7 @@
     "p": 0.8205,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-man-city-hull",
@@ -69336,7 +69336,7 @@
     "p": 0.8207,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-walsall-shrewsbury",
@@ -69348,7 +69348,7 @@
     "p": 0.8216,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E1-20261219-southampton-blackburn",
@@ -69360,7 +69360,7 @@
     "p": 0.8226,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC0-20261219-hibernian-st-johnstone",
@@ -69372,7 +69372,7 @@
     "p": 0.8227,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261219-reading-leicester",
@@ -69384,7 +69384,7 @@
     "p": 0.8251,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261219-excelsior-az-alkmaar",
@@ -69396,7 +69396,7 @@
     "p": 0.8254,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-liverpool-tottenham",
@@ -69408,7 +69408,7 @@
     "p": 0.821,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261219-asteras-tripolis-paok",
@@ -69420,7 +69420,7 @@
     "p": 0.8249,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261219-for-sittard-sparta-rotterdam",
@@ -69432,7 +69432,7 @@
     "p": 0.8225,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I1-20261219-roma-juventus",
@@ -69444,7 +69444,7 @@
     "p": 0.8215,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261220-nijmegen-den-haag",
@@ -69456,7 +69456,7 @@
     "p": 0.8246,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261220-thun-sion",
@@ -69468,7 +69468,7 @@
     "p": 0.8238,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -69480,7 +69480,7 @@
     "p": 0.8206,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261220-aris-aek",
@@ -69492,7 +69492,7 @@
     "p": 0.8233,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261221-ath-bilbao-betis",
@@ -69504,12 +69504,12 @@
     "p": 0.8248,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.00924,
   "odds": 108.27,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-18T16:05:53.012718+01:00"
  },
  {
@@ -69539,7 +69539,7 @@
     "p": 0.7434,
     "odds": 1.32,
     "min_odds": 1.39,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261219-konyaspor-eyupspor",
@@ -69551,7 +69551,7 @@
     "p": 0.6893,
     "odds": 1.3,
     "min_odds": 1.49,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261219-leverkusen-ein-frankfurt",
@@ -69563,7 +69563,7 @@
     "p": 0.6627,
     "odds": 1.45,
     "min_odds": 1.55,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-port-vale-rotherham",
@@ -69575,7 +69575,7 @@
     "p": 0.5056,
     "odds": null,
     "min_odds": 2.04,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261219-plymouth-mansfield",
@@ -69587,7 +69587,7 @@
     "p": 0.5888,
     "odds": null,
     "min_odds": 1.75,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-swindon-tranmere",
@@ -69599,7 +69599,7 @@
     "p": 0.6132,
     "odds": null,
     "min_odds": 1.68,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC1-20261219-partick-ayr",
@@ -69611,7 +69611,7 @@
     "p": 0.6383,
     "odds": 1.44,
     "min_odds": 1.61,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-liverpool-tottenham",
@@ -69623,7 +69623,7 @@
     "p": 0.5723,
     "odds": null,
     "min_odds": 1.8,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261219-alverca-gil-vicente",
@@ -69635,7 +69635,7 @@
     "p": 0.5191,
     "odds": null,
     "min_odds": 1.98,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "T1-20261220-besiktas-rizespor",
@@ -69647,7 +69647,7 @@
     "p": 0.6494,
     "odds": 1.36,
     "min_odds": 1.59,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -69659,7 +69659,7 @@
     "p": 0.5455,
     "odds": null,
     "min_odds": 1.89,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261220-psv-eindhoven-zwolle",
@@ -69671,7 +69671,7 @@
     "p": 0.5824,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP2-20261220-castellon-granada",
@@ -69683,12 +69683,12 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.00084,
   "odds": 1188.49,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-18T16:05:53.012718+01:00"
  },
  {
@@ -69706,7 +69706,7 @@
     "p": 0.5056,
     "odds": null,
     "min_odds": 2.04,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261219-alverca-gil-vicente",
@@ -69718,12 +69718,12 @@
     "p": 0.5191,
     "odds": null,
     "min_odds": 1.98,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.26242,
   "odds": 4.04,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-18T16:05:53.012718+01:00"
  },
  {
@@ -69736,7 +69736,7 @@
   "p": 0.6994,
   "odds": null,
   "min_odds": 1.47,
-  "result": null,
+  "result": "lost",
   "uid": "stat:N1-20261220-psv-eindhoven-zwolle:cadres+:9.5",
   "kind": "stat",
   "created": "2026-12-18T21:36:07.128387+01:00"
@@ -69751,7 +69751,7 @@
   "p": 0.6993,
   "odds": null,
   "min_odds": 1.47,
-  "result": null,
+  "result": "won",
   "uid": "stat:N1-20261219-for-sittard-sparta-rotterdam:cadres-:11.5",
   "kind": "stat",
   "created": "2026-12-18T21:36:07.128387+01:00"
@@ -69771,7 +69771,7 @@
     "p": 0.8209,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D2-20261219-wolfsburg-bielefeld",
@@ -69783,7 +69783,7 @@
     "p": 0.8217,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E1-20261219-swansea-preston",
@@ -69795,7 +69795,7 @@
     "p": 0.8204,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261219-sheffield-weds-luton",
@@ -69807,7 +69807,7 @@
     "p": 0.8213,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-brentford-newcastle",
@@ -69819,7 +69819,7 @@
     "p": 0.824,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261219-buyuksehyr-erzurumspor",
@@ -69831,7 +69831,7 @@
     "p": 0.8235,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261219-mainz-fc-koln",
@@ -69843,7 +69843,7 @@
     "p": 0.8222,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261219-leverkusen-ein-frankfurt",
@@ -69855,7 +69855,7 @@
     "p": 0.8247,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-port-vale-rotherham",
@@ -69867,7 +69867,7 @@
     "p": 0.8205,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-man-city-hull",
@@ -69879,7 +69879,7 @@
     "p": 0.8207,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "B1-20261219-beveren-mechelen",
@@ -69891,7 +69891,7 @@
     "p": 0.8212,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-walsall-shrewsbury",
@@ -69903,7 +69903,7 @@
     "p": 0.8216,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E1-20261219-southampton-blackburn",
@@ -69915,7 +69915,7 @@
     "p": 0.8226,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC0-20261219-hibernian-st-johnstone",
@@ -69927,7 +69927,7 @@
     "p": 0.8227,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261219-reading-leicester",
@@ -69939,7 +69939,7 @@
     "p": 0.8251,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-liverpool-tottenham",
@@ -69951,7 +69951,7 @@
     "p": 0.821,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261219-asteras-tripolis-paok",
@@ -69963,7 +69963,7 @@
     "p": 0.8249,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261219-for-sittard-sparta-rotterdam",
@@ -69975,7 +69975,7 @@
     "p": 0.8225,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I1-20261219-roma-juventus",
@@ -69987,7 +69987,7 @@
     "p": 0.8215,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261220-nijmegen-den-haag",
@@ -69999,7 +69999,7 @@
     "p": 0.8246,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261220-thun-sion",
@@ -70011,7 +70011,7 @@
     "p": 0.8238,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -70023,7 +70023,7 @@
     "p": 0.8206,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261220-aris-aek",
@@ -70035,7 +70035,7 @@
     "p": 0.8233,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261221-ath-bilbao-betis",
@@ -70047,12 +70047,12 @@
     "p": 0.8248,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.00919,
   "odds": 108.84,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-18T21:36:07.128387+01:00"
  },
  {
@@ -70070,7 +70070,7 @@
     "p": 0.6893,
     "odds": 1.3,
     "min_odds": 1.49,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261219-leverkusen-ein-frankfurt",
@@ -70082,7 +70082,7 @@
     "p": 0.6626,
     "odds": 1.45,
     "min_odds": 1.55,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-port-vale-rotherham",
@@ -70094,7 +70094,7 @@
     "p": 0.5056,
     "odds": null,
     "min_odds": 2.04,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261219-plymouth-mansfield",
@@ -70106,7 +70106,7 @@
     "p": 0.5888,
     "odds": null,
     "min_odds": 1.75,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-swindon-tranmere",
@@ -70118,7 +70118,7 @@
     "p": 0.6132,
     "odds": null,
     "min_odds": 1.68,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC1-20261219-partick-ayr",
@@ -70130,7 +70130,7 @@
     "p": 0.6383,
     "odds": 1.44,
     "min_odds": 1.61,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-bournemouth-coventry",
@@ -70142,7 +70142,7 @@
     "p": 0.6351,
     "odds": 1.38,
     "min_odds": 1.62,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187617",
@@ -70166,7 +70166,7 @@
     "p": 0.5723,
     "odds": null,
     "min_odds": 1.8,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261219-alverca-gil-vicente",
@@ -70178,7 +70178,7 @@
     "p": 0.5191,
     "odds": null,
     "min_odds": 1.98,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "T1-20261220-besiktas-rizespor",
@@ -70190,7 +70190,7 @@
     "p": 0.6494,
     "odds": 1.36,
     "min_odds": 1.59,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -70202,7 +70202,7 @@
     "p": 0.5455,
     "odds": null,
     "min_odds": 1.89,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261220-psv-eindhoven-zwolle",
@@ -70214,7 +70214,7 @@
     "p": 0.5824,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP2-20261220-castellon-granada",
@@ -70226,12 +70226,12 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.0007,
   "odds": 1429.92,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-18T21:36:07.128387+01:00"
  },
  {
@@ -70249,7 +70249,7 @@
     "p": 0.6132,
     "odds": null,
     "min_odds": 1.68,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261220-psv-eindhoven-zwolle",
@@ -70261,7 +70261,7 @@
     "p": 0.5824,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "E2-20261219-plymouth-mansfield",
@@ -70273,12 +70273,12 @@
     "p": 0.5819,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.20783,
   "odds": 5.26,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-19T06:25:42.397420+01:00"
  },
  {
@@ -70291,7 +70291,7 @@
   "p": 0.6986,
   "odds": null,
   "min_odds": 1.47,
-  "result": null,
+  "result": "lost",
   "uid": "stat:I2-20261219-ascoli-modena:cadres+:7.5",
   "kind": "stat",
   "created": "2026-12-19T15:18:21.530220+01:00"
@@ -70306,7 +70306,7 @@
   "p": 0.6969,
   "odds": null,
   "min_odds": 1.48,
-  "result": null,
+  "result": "won",
   "uid": "stat:SC1-20261219-morton-arbroath:tirs-:19.5",
   "kind": "stat",
   "created": "2026-12-19T15:18:21.530220+01:00"
@@ -70326,7 +70326,7 @@
     "p": 0.8222,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261219-leverkusen-ein-frankfurt",
@@ -70338,7 +70338,7 @@
     "p": 0.8247,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-port-vale-rotherham",
@@ -70350,7 +70350,7 @@
     "p": 0.8205,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-man-city-hull",
@@ -70362,7 +70362,7 @@
     "p": 0.8207,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-walsall-shrewsbury",
@@ -70374,7 +70374,7 @@
     "p": 0.8216,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E1-20261219-southampton-blackburn",
@@ -70386,7 +70386,7 @@
     "p": 0.8226,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC0-20261219-hibernian-st-johnstone",
@@ -70398,7 +70398,7 @@
     "p": 0.8227,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261219-reading-leicester",
@@ -70410,7 +70410,7 @@
     "p": 0.8251,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "B1-20261219-beveren-mechelen",
@@ -70422,7 +70422,7 @@
     "p": 0.8256,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261219-wycombe-doncaster",
@@ -70434,7 +70434,7 @@
     "p": 0.8278,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261219-excelsior-az-alkmaar",
@@ -70446,7 +70446,7 @@
     "p": 0.8254,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261219-lausanne-st-gallen",
@@ -70458,7 +70458,7 @@
     "p": 0.8247,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-liverpool-tottenham",
@@ -70470,7 +70470,7 @@
     "p": 0.821,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261219-asteras-tripolis-paok",
@@ -70482,7 +70482,7 @@
     "p": 0.8249,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261219-for-sittard-sparta-rotterdam",
@@ -70494,7 +70494,7 @@
     "p": 0.8225,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I1-20261219-roma-juventus",
@@ -70506,7 +70506,7 @@
     "p": 0.8215,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261220-nijmegen-den-haag",
@@ -70518,7 +70518,7 @@
     "p": 0.8246,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261220-cambuur-groningen",
@@ -70530,7 +70530,7 @@
     "p": 0.8289,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I2-20261220-catanzaro-arezzo",
@@ -70542,7 +70542,7 @@
     "p": 0.8266,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261220-thun-sion",
@@ -70554,7 +70554,7 @@
     "p": 0.8238,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -70566,7 +70566,7 @@
     "p": 0.8206,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261220-aris-aek",
@@ -70578,7 +70578,7 @@
     "p": 0.8233,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261220-la-coruna-real-madrid",
@@ -70590,7 +70590,7 @@
     "p": 0.8279,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261221-ath-bilbao-betis",
@@ -70602,12 +70602,12 @@
     "p": 0.8248,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.00957,
   "odds": 104.45,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-19T15:18:21.530220+01:00"
  },
  {
@@ -70625,7 +70625,7 @@
     "p": 0.6626,
     "odds": 1.45,
     "min_odds": 1.55,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-port-vale-rotherham",
@@ -70637,7 +70637,7 @@
     "p": 0.5056,
     "odds": null,
     "min_odds": 2.04,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E2-20261219-plymouth-mansfield",
@@ -70649,7 +70649,7 @@
     "p": 0.5889,
     "odds": null,
     "min_odds": 1.75,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E3-20261219-swindon-tranmere",
@@ -70661,7 +70661,7 @@
     "p": 0.6132,
     "odds": null,
     "min_odds": 1.68,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC1-20261219-partick-ayr",
@@ -70673,7 +70673,7 @@
     "p": 0.6383,
     "odds": 1.44,
     "min_odds": 1.61,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261219-bournemouth-coventry",
@@ -70685,7 +70685,7 @@
     "p": 0.6351,
     "odds": 1.38,
     "min_odds": 1.62,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-187617",
@@ -70709,7 +70709,7 @@
     "p": 0.5723,
     "odds": null,
     "min_odds": 1.8,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261219-alverca-gil-vicente",
@@ -70721,7 +70721,7 @@
     "p": 0.5191,
     "odds": null,
     "min_odds": 1.98,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "T1-20261220-besiktas-rizespor",
@@ -70733,7 +70733,7 @@
     "p": 0.6493,
     "odds": 1.36,
     "min_odds": 1.59,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I2-20261220-palermo-virtus-entella",
@@ -70745,7 +70745,7 @@
     "p": 0.634,
     "odds": 1.44,
     "min_odds": 1.62,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -70757,7 +70757,7 @@
     "p": 0.5455,
     "odds": null,
     "min_odds": 1.89,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261220-psv-eindhoven-zwolle",
@@ -70769,7 +70769,7 @@
     "p": 0.5824,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP2-20261220-castellon-granada",
@@ -70781,12 +70781,12 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.00064,
   "odds": 1554.67,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-19T15:18:21.530220+01:00"
  },
  {
@@ -70804,7 +70804,7 @@
     "p": 0.5056,
     "odds": null,
     "min_odds": 2.04,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP2-20261220-castellon-granada",
@@ -70816,12 +70816,12 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.26164,
   "odds": 4.05,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-19T15:18:21.530220+01:00"
  },
  {
@@ -70834,7 +70834,7 @@
   "p": 0.8493,
   "odds": null,
   "min_odds": 1.21,
-  "result": null,
+  "result": "won",
   "uid": "solide:D1-20261220-union-berlin-hoffenheim:o15",
   "kind": "solide",
   "created": "2026-12-19T20:52:39.832324+01:00"
@@ -70849,7 +70849,7 @@
   "p": 0.8474,
   "odds": null,
   "min_odds": 1.22,
-  "result": null,
+  "result": "won",
   "uid": "solide:P1-20261221-famalicao-porto:a_scores",
   "kind": "solide",
   "created": "2026-12-19T20:52:39.832324+01:00"
@@ -70864,7 +70864,7 @@
   "p": 0.8419,
   "odds": null,
   "min_odds": 1.22,
-  "result": null,
+  "result": "won",
   "uid": "solide:G1-20261220-panathinaikos-iraklis:o15",
   "kind": "solide",
   "created": "2026-12-19T20:52:39.832324+01:00"
@@ -70879,7 +70879,7 @@
   "p": 0.6914,
   "odds": null,
   "min_odds": 1.49,
-  "result": null,
+  "result": "won",
   "uid": "stat:E0-20261221-chelsea-aston-villa:cadres-:11.5",
   "kind": "stat",
   "created": "2026-12-19T20:52:39.832324+01:00"
@@ -70894,7 +70894,7 @@
   "p": 0.6912,
   "odds": null,
   "min_odds": 1.49,
-  "result": null,
+  "result": "lost",
   "uid": "stat:D1-20261220-freiburg-stuttgart:cadres-:11.5",
   "kind": "stat",
   "created": "2026-12-19T20:52:39.832324+01:00"
@@ -70909,7 +70909,7 @@
   "p": 0.687,
   "odds": null,
   "min_odds": 1.5,
-  "result": null,
+  "result": "won",
   "uid": "stat:SP1-20261221-ath-bilbao-betis:cadres-:11.5",
   "kind": "stat",
   "created": "2026-12-19T20:52:39.832324+01:00"
@@ -70924,7 +70924,7 @@
   "p": 0.6845,
   "odds": null,
   "min_odds": 1.5,
-  "result": null,
+  "result": "won",
   "uid": "stat:N1-20261220-go-ahead-eagles-ajax:cadres-:12.5",
   "kind": "stat",
   "created": "2026-12-19T20:52:39.832324+01:00"
@@ -70939,7 +70939,7 @@
   "p": 0.6788,
   "odds": null,
   "min_odds": 1.52,
-  "result": null,
+  "result": "won",
   "uid": "stat:N1-20261219-utrecht-heerenveen:cadres-:12.5",
   "kind": "stat",
   "created": "2026-12-19T20:52:39.832324+01:00"
@@ -70954,7 +70954,7 @@
   "p": 0.6761,
   "odds": null,
   "min_odds": 1.52,
-  "result": null,
+  "result": "won",
   "uid": "stat:SP1-20261220-getafe-levante:cadres-:8.5",
   "kind": "stat",
   "created": "2026-12-19T20:52:39.832324+01:00"
@@ -70974,7 +70974,7 @@
     "p": 0.8897,
     "odds": null,
     "min_odds": 1.16,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261221-rio-ave-benfica",
@@ -70986,7 +70986,7 @@
     "p": 0.8782,
     "odds": null,
     "min_odds": 1.17,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "ROU-20261221-univ-craiova-otelul",
@@ -70998,12 +70998,12 @@
     "p": 0.8673,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.6776,
   "odds": 1.61,
-  "result": null,
+  "result": "won",
   "created": "2026-12-19T20:52:39.832324+01:00"
  },
  {
@@ -71021,7 +71021,7 @@
     "p": 0.5825,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -71033,7 +71033,7 @@
     "p": 0.5455,
     "odds": null,
     "min_odds": 1.89,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP2-20261220-castellon-granada",
@@ -71045,12 +71045,12 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.16443,
   "odds": 6.65,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-19T20:52:39.832324+01:00"
  },
  {
@@ -71068,7 +71068,7 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -71080,7 +71080,7 @@
     "p": 0.5455,
     "odds": null,
     "min_odds": 1.89,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261220-psv-eindhoven-zwolle",
@@ -71092,7 +71092,7 @@
     "p": 0.5825,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP2-20261220-sp-gijon-leganes",
@@ -71104,7 +71104,7 @@
     "p": 0.7084,
     "odds": null,
     "min_odds": 1.45,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261220-samsunspor-gaziantep",
@@ -71116,12 +71116,12 @@
     "p": 0.7078,
     "odds": null,
     "min_odds": 1.46,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.08245,
   "odds": 14.06,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-19T20:52:39.832324+01:00"
  },
  {
@@ -71139,7 +71139,7 @@
     "p": 0.8326,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP2-20261219-almeria-valladolid",
@@ -71151,7 +71151,7 @@
     "p": 0.8357,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261220-nijmegen-den-haag",
@@ -71163,7 +71163,7 @@
     "p": 0.8246,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC0-20261220-aberdeen-celtic",
@@ -71175,7 +71175,7 @@
     "p": 0.8298,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D2-20261220-heidenheim-braunschweig",
@@ -71187,7 +71187,7 @@
     "p": 0.8405,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261220-cambuur-groningen",
@@ -71199,7 +71199,7 @@
     "p": 0.8289,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261220-feyenoord-twente",
@@ -71211,7 +71211,7 @@
     "p": 0.8295,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I2-20261220-catanzaro-arezzo",
@@ -71223,7 +71223,7 @@
     "p": 0.8266,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261220-brighton-ipswich",
@@ -71235,7 +71235,7 @@
     "p": 0.8388,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC0-20261220-rangers-hearts",
@@ -71247,7 +71247,7 @@
     "p": 0.8481,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261220-olympiakos-panetolikos",
@@ -71259,7 +71259,7 @@
     "p": 0.8347,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261220-thun-sion",
@@ -71271,7 +71271,7 @@
     "p": 0.8238,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SWZ-20261220-servette-young-boys",
@@ -71283,7 +71283,7 @@
     "p": 0.8344,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261220-panathinaikos-iraklis",
@@ -71295,7 +71295,7 @@
     "p": 0.8419,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261220-besiktas-rizespor",
@@ -71307,7 +71307,7 @@
     "p": 0.8463,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261220-arsenal-man-united",
@@ -71319,7 +71319,7 @@
     "p": 0.8447,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -71331,7 +71331,7 @@
     "p": 0.8206,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP2-20261220-andorra-cadiz",
@@ -71343,7 +71343,7 @@
     "p": 0.8315,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I1-20261220-atalanta-napoli",
@@ -71355,7 +71355,7 @@
     "p": 0.8321,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-la-coruna-real-madrid",
@@ -71367,7 +71367,7 @@
     "p": 0.8279,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261221-trabzonspor-kocaelispor",
@@ -71379,7 +71379,7 @@
     "p": 0.8341,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261221-ath-bilbao-betis",
@@ -71391,7 +71391,7 @@
     "p": 0.8204,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261221-chelsea-aston-villa",
@@ -71403,7 +71403,7 @@
     "p": 0.834,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "P1-20261221-famalicao-porto",
@@ -71415,12 +71415,12 @@
     "p": 0.8474,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.0127,
   "odds": 78.73,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-19T20:52:39.832324+01:00"
  },
  {
@@ -71438,7 +71438,7 @@
     "p": 0.617,
     "odds": 1.45,
     "min_odds": 1.67,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D2-20261220-heidenheim-braunschweig",
@@ -71450,7 +71450,7 @@
     "p": 0.5039,
     "odds": 1.77,
     "min_odds": 2.04,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-187618",
@@ -71474,7 +71474,7 @@
     "p": 0.5022,
     "odds": 1.87,
     "min_odds": 2.05,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261220-besiktas-rizespor",
@@ -71486,7 +71486,7 @@
     "p": 0.6493,
     "odds": 1.36,
     "min_odds": 1.59,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I2-20261220-palermo-virtus-entella",
@@ -71498,7 +71498,7 @@
     "p": 0.634,
     "odds": 1.44,
     "min_odds": 1.62,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261220-ofi-crete-kalamata",
@@ -71510,7 +71510,7 @@
     "p": 0.5124,
     "odds": 1.73,
     "min_odds": 2.01,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261220-union-berlin-hoffenheim",
@@ -71522,7 +71522,7 @@
     "p": 0.5044,
     "odds": 1.77,
     "min_odds": 2.04,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -71534,7 +71534,7 @@
     "p": 0.5455,
     "odds": null,
     "min_odds": 1.89,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261220-psv-eindhoven-zwolle",
@@ -71546,7 +71546,7 @@
     "p": 0.5825,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP2-20261220-castellon-granada",
@@ -71558,7 +71558,7 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "ROU-20261221-univ-craiova-otelul",
@@ -71570,12 +71570,12 @@
     "p": 0.5027,
     "odds": 1.37,
     "min_odds": 2.05,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.00091,
   "odds": 1104.92,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-19T20:52:39.832324+01:00"
  },
  {
@@ -71593,7 +71593,7 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -71605,12 +71605,12 @@
     "p": 0.5455,
     "odds": null,
     "min_odds": 1.89,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.2823,
   "odds": 3.76,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-19T20:52:39.832324+01:00"
  },
  {
@@ -71623,7 +71623,7 @@
   "p": 0.8405,
   "odds": null,
   "min_odds": 1.23,
-  "result": null,
+  "result": "won",
   "uid": "solide:D2-20261220-heidenheim-braunschweig:o15",
   "kind": "solide",
   "created": "2026-12-20T00:10:06.358216+01:00"
@@ -71638,7 +71638,7 @@
   "p": 0.6758,
   "odds": null,
   "min_odds": 1.52,
-  "result": null,
+  "result": "won",
   "uid": "stat:D1-20261220-freiburg-stuttgart:tirs+:25.5",
   "kind": "stat",
   "created": "2026-12-20T00:10:06.358216+01:00"
@@ -71658,7 +71658,7 @@
     "p": 0.8246,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC0-20261220-aberdeen-celtic",
@@ -71670,7 +71670,7 @@
     "p": 0.8298,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D2-20261220-heidenheim-braunschweig",
@@ -71682,7 +71682,7 @@
     "p": 0.8405,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261220-cambuur-groningen",
@@ -71694,7 +71694,7 @@
     "p": 0.8289,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261220-feyenoord-twente",
@@ -71706,7 +71706,7 @@
     "p": 0.8295,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I2-20261220-catanzaro-arezzo",
@@ -71718,7 +71718,7 @@
     "p": 0.8266,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261220-brighton-ipswich",
@@ -71730,7 +71730,7 @@
     "p": 0.8388,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SC0-20261220-rangers-hearts",
@@ -71742,7 +71742,7 @@
     "p": 0.8481,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261220-olympiakos-panetolikos",
@@ -71754,7 +71754,7 @@
     "p": 0.8347,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261220-thun-sion",
@@ -71766,7 +71766,7 @@
     "p": 0.8238,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SWZ-20261220-servette-young-boys",
@@ -71778,7 +71778,7 @@
     "p": 0.8344,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261220-panathinaikos-iraklis",
@@ -71790,7 +71790,7 @@
     "p": 0.8419,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261220-besiktas-rizespor",
@@ -71802,7 +71802,7 @@
     "p": 0.8463,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261220-arsenal-man-united",
@@ -71814,7 +71814,7 @@
     "p": 0.8447,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261220-union-berlin-hoffenheim",
@@ -71826,7 +71826,7 @@
     "p": 0.8493,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -71838,7 +71838,7 @@
     "p": 0.8206,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP2-20261220-andorra-cadiz",
@@ -71850,7 +71850,7 @@
     "p": 0.8315,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I1-20261220-atalanta-napoli",
@@ -71862,7 +71862,7 @@
     "p": 0.8321,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-la-coruna-real-madrid",
@@ -71874,7 +71874,7 @@
     "p": 0.8279,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP2-20261220-castellon-granada",
@@ -71886,7 +71886,7 @@
     "p": 0.8545,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261221-trabzonspor-kocaelispor",
@@ -71898,7 +71898,7 @@
     "p": 0.8341,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261221-ath-bilbao-betis",
@@ -71910,7 +71910,7 @@
     "p": 0.8248,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261221-chelsea-aston-villa",
@@ -71922,7 +71922,7 @@
     "p": 0.834,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "P1-20261221-famalicao-porto",
@@ -71934,12 +71934,12 @@
     "p": 0.8474,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.01332,
   "odds": 75.09,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-20T00:10:06.358216+01:00"
  },
  {
@@ -71952,7 +71952,7 @@
   "p": 0.8347,
   "odds": null,
   "min_odds": 1.23,
-  "result": null,
+  "result": "won",
   "uid": "solide:G1-20261220-olympiakos-panetolikos:o15",
   "kind": "solide",
   "created": "2026-12-20T15:38:21.173663+01:00"
@@ -71967,7 +71967,7 @@
   "p": 0.8341,
   "odds": null,
   "min_odds": 1.23,
-  "result": null,
+  "result": "lost",
   "uid": "solide:T1-20261221-trabzonspor-kocaelispor:1N",
   "kind": "solide",
   "created": "2026-12-20T15:38:21.173663+01:00"
@@ -71982,7 +71982,7 @@
   "p": 0.834,
   "odds": null,
   "min_odds": 1.24,
-  "result": null,
+  "result": "lost",
   "uid": "solide:E0-20261221-chelsea-aston-villa:h_scores",
   "kind": "solide",
   "created": "2026-12-20T15:38:21.173663+01:00"
@@ -71997,7 +71997,7 @@
   "p": 0.6743,
   "odds": null,
   "min_odds": 1.53,
-  "result": null,
+  "result": "won",
   "uid": "stat:I1-20261220-atalanta-napoli:tirs+:25.5",
   "kind": "stat",
   "created": "2026-12-20T15:38:21.173663+01:00"
@@ -72012,7 +72012,7 @@
   "p": 0.6741,
   "odds": null,
   "min_odds": 1.53,
-  "result": null,
+  "result": "won",
   "uid": "stat:G1-20261220-olympiakos-panetolikos:tirs+:25.5",
   "kind": "stat",
   "created": "2026-12-20T15:38:21.173663+01:00"
@@ -72027,7 +72027,7 @@
   "p": 0.6725,
   "odds": null,
   "min_odds": 1.53,
-  "result": null,
+  "result": "won",
   "uid": "stat:T1-20261220-besiktas-rizespor:cadres-:12.5",
   "kind": "stat",
   "created": "2026-12-20T15:38:21.173663+01:00"
@@ -72042,7 +72042,7 @@
   "p": 0.6659,
   "odds": null,
   "min_odds": 1.55,
-  "result": null,
+  "result": "won",
   "uid": "stat:SP1-20261220-alaves-elche:cadres+:6.5",
   "kind": "stat",
   "created": "2026-12-20T15:38:21.173663+01:00"
@@ -72057,7 +72057,7 @@
   "p": 0.6613,
   "odds": null,
   "min_odds": 1.56,
-  "result": null,
+  "result": "won",
   "uid": "stat:SP1-20261220-celta-ath-madrid:cadres-:9.5",
   "kind": "stat",
   "created": "2026-12-20T15:38:21.173663+01:00"
@@ -72077,7 +72077,7 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -72089,7 +72089,7 @@
     "p": 0.5455,
     "odds": null,
     "min_odds": 1.89,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261220-psv-eindhoven-zwolle",
@@ -72101,7 +72101,7 @@
     "p": 0.5825,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP2-20261220-sp-gijon-leganes",
@@ -72113,7 +72113,7 @@
     "p": 0.7084,
     "odds": null,
     "min_odds": 1.45,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP2-20261221-celta-b-eldense",
@@ -72125,12 +72125,12 @@
     "p": 0.7003,
     "odds": null,
     "min_odds": 1.47,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.08157,
   "odds": 14.21,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-20T15:38:21.173663+01:00"
  },
  {
@@ -72148,7 +72148,7 @@
     "p": 0.8347,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "B1-20261220-st-truiden-kortrijk",
@@ -72160,7 +72160,7 @@
     "p": 0.8547,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SWZ-20261220-thun-sion",
@@ -72172,7 +72172,7 @@
     "p": 0.8238,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SWZ-20261220-servette-young-boys",
@@ -72184,7 +72184,7 @@
     "p": 0.8344,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261220-panathinaikos-iraklis",
@@ -72196,7 +72196,7 @@
     "p": 0.8419,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261220-go-ahead-eagles-ajax",
@@ -72208,7 +72208,7 @@
     "p": 0.873,
     "odds": null,
     "min_odds": 1.18,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "T1-20261220-besiktas-rizespor",
@@ -72220,7 +72220,7 @@
     "p": 0.8463,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I2-20261220-palermo-virtus-entella",
@@ -72232,7 +72232,7 @@
     "p": 0.8584,
     "odds": null,
     "min_odds": 1.2,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261220-arsenal-man-united",
@@ -72244,7 +72244,7 @@
     "p": 0.8447,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261220-union-berlin-hoffenheim",
@@ -72256,7 +72256,7 @@
     "p": 0.8493,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -72268,7 +72268,7 @@
     "p": 0.8206,
     "odds": null,
     "min_odds": 1.26,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP2-20261220-andorra-cadiz",
@@ -72280,7 +72280,7 @@
     "p": 0.8315,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "N1-20261220-psv-eindhoven-zwolle",
@@ -72292,7 +72292,7 @@
     "p": 0.8896,
     "odds": null,
     "min_odds": 1.16,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I1-20261220-atalanta-napoli",
@@ -72304,7 +72304,7 @@
     "p": 0.8321,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-la-coruna-real-madrid",
@@ -72316,7 +72316,7 @@
     "p": 0.8279,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP2-20261220-castellon-granada",
@@ -72328,7 +72328,7 @@
     "p": 0.8545,
     "odds": null,
     "min_odds": 1.21,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261221-trabzonspor-kocaelispor",
@@ -72340,7 +72340,7 @@
     "p": 0.8341,
     "odds": null,
     "min_odds": 1.23,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "ROU-20261221-univ-craiova-otelul",
@@ -72352,7 +72352,7 @@
     "p": 0.8673,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261221-rio-ave-benfica",
@@ -72364,7 +72364,7 @@
     "p": 0.8781,
     "odds": null,
     "min_odds": 1.17,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261221-ath-bilbao-betis",
@@ -72376,7 +72376,7 @@
     "p": 0.8248,
     "odds": null,
     "min_odds": 1.25,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "E0-20261221-chelsea-aston-villa",
@@ -72388,7 +72388,7 @@
     "p": 0.834,
     "odds": null,
     "min_odds": 1.24,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "P1-20261221-famalicao-porto",
@@ -72400,12 +72400,12 @@
     "p": 0.8474,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.02485,
   "odds": 40.25,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-20T15:38:21.173663+01:00"
  },
  {
@@ -72435,7 +72435,7 @@
     "p": 0.5022,
     "odds": 1.87,
     "min_odds": 2.05,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "T1-20261220-besiktas-rizespor",
@@ -72447,7 +72447,7 @@
     "p": 0.6493,
     "odds": 1.36,
     "min_odds": 1.59,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "I2-20261220-palermo-virtus-entella",
@@ -72459,7 +72459,7 @@
     "p": 0.6339,
     "odds": 1.44,
     "min_odds": 1.62,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "G1-20261220-ofi-crete-kalamata",
@@ -72471,7 +72471,7 @@
     "p": 0.5124,
     "odds": 1.73,
     "min_odds": 2.01,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "D1-20261220-union-berlin-hoffenheim",
@@ -72483,7 +72483,7 @@
     "p": 0.5044,
     "odds": 1.77,
     "min_odds": 2.04,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261220-alaves-elche",
@@ -72495,7 +72495,7 @@
     "p": 0.5455,
     "odds": null,
     "min_odds": 1.89,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "ROU-20261220-dinamo-bucuresti-fc-rapid-bucuresti",
@@ -72507,7 +72507,7 @@
     "p": 0.4994,
     "odds": 1.98,
     "min_odds": 2.06,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "N1-20261220-psv-eindhoven-zwolle",
@@ -72519,7 +72519,7 @@
     "p": 0.5825,
     "odds": null,
     "min_odds": 1.77,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "SP2-20261220-castellon-granada",
@@ -72531,7 +72531,7 @@
     "p": 0.5175,
     "odds": null,
     "min_odds": 1.99,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "ROU-20261221-univ-craiova-otelul",
@@ -72543,7 +72543,7 @@
     "p": 0.5027,
     "odds": 1.37,
     "min_odds": 2.05,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261221-ath-bilbao-betis",
@@ -72555,12 +72555,12 @@
     "p": 0.4919,
     "odds": 1.91,
     "min_odds": 2.09,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.00071,
   "odds": 1398.81,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-20T15:38:21.173663+01:00"
  },
  {
@@ -72573,7 +72573,7 @@
   "p": 0.8009,
   "odds": null,
   "min_odds": 1.29,
-  "result": null,
+  "result": "won",
   "uid": "solide:SP1-20261221-ath-bilbao-betis:o15",
   "kind": "solide",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72588,7 +72588,7 @@
   "p": 0.7986,
   "odds": null,
   "min_odds": 1.29,
-  "result": null,
+  "result": "won",
   "uid": "solide:P1-20261220-santa-clara-guimaraes:u35",
   "kind": "solide",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72603,7 +72603,7 @@
   "p": 0.6556,
   "odds": null,
   "min_odds": 1.57,
-  "result": null,
+  "result": "won",
   "uid": "stat:P1-20261220-santa-clara-guimaraes:tirs+:20.5",
   "kind": "stat",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72618,7 +72618,7 @@
   "p": 0.6499,
   "odds": null,
   "min_odds": 1.58,
-  "result": null,
+  "result": "lost",
   "uid": "stat:P1-20261220-santa-clara-guimaraes:cadres-:7.5",
   "kind": "stat",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72633,7 +72633,7 @@
   "p": 0.6494,
   "odds": null,
   "min_odds": 1.59,
-  "result": null,
+  "result": "lost",
   "uid": "stat:P1-20261221-famalicao-porto:cadres-:8.5",
   "kind": "stat",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72648,7 +72648,7 @@
   "p": 0.6487,
   "odds": null,
   "min_odds": 1.59,
-  "result": null,
+  "result": "won",
   "uid": "stat:T1-20261221-trabzonspor-kocaelispor:tirs-:28.5",
   "kind": "stat",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72663,7 +72663,7 @@
   "p": 0.6459,
   "odds": null,
   "min_odds": 1.59,
-  "result": null,
+  "result": "won",
   "uid": "stat:SP2-20261221-celta-b-eldense:tirs+:23.5",
   "kind": "stat",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72678,7 +72678,7 @@
   "p": 0.6447,
   "odds": null,
   "min_odds": 1.6,
-  "result": null,
+  "result": "won",
   "uid": "stat:SP1-20261221-ath-bilbao-betis:tirs-:29.5",
   "kind": "stat",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72693,7 +72693,7 @@
   "p": 0.6375,
   "odds": null,
   "min_odds": 1.62,
-  "result": null,
+  "result": "won",
   "uid": "stat:T1-20261221-trabzonspor-kocaelispor:cadres-:9.5",
   "kind": "stat",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72708,7 +72708,7 @@
   "p": 0.6359,
   "odds": null,
   "min_odds": 1.62,
-  "result": null,
+  "result": "won",
   "uid": "stat:E0-20261221-chelsea-aston-villa:tirs-:28.5",
   "kind": "stat",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72723,7 +72723,7 @@
   "p": 0.6295,
   "odds": null,
   "min_odds": 1.64,
-  "result": null,
+  "result": "lost",
   "uid": "stat:P1-20261221-rio-ave-benfica:cadres-:10.5",
   "kind": "stat",
   "created": "2026-12-20T21:09:45.619248+01:00"
@@ -72743,7 +72743,7 @@
     "p": 0.8781,
     "odds": null,
     "min_odds": 1.17,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "ROU-20261221-univ-craiova-otelul",
@@ -72755,7 +72755,7 @@
     "p": 0.8673,
     "odds": null,
     "min_odds": 1.19,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261221-famalicao-porto",
@@ -72767,12 +72767,12 @@
     "p": 0.8474,
     "odds": null,
     "min_odds": 1.22,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.64533,
   "odds": 1.69,
-  "result": null,
+  "result": "won",
   "created": "2026-12-20T21:09:45.619248+01:00"
  },
  {
@@ -72790,7 +72790,7 @@
     "p": 0.7003,
     "odds": null,
     "min_odds": 1.47,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "E0-20261221-chelsea-aston-villa",
@@ -72802,7 +72802,7 @@
     "p": 0.6915,
     "odds": null,
     "min_odds": 1.49,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261221-ath-bilbao-betis",
@@ -72814,7 +72814,7 @@
     "p": 0.6871,
     "odds": null,
     "min_odds": 1.5,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261220-santa-clara-guimaraes",
@@ -72826,7 +72826,7 @@
     "p": 0.6556,
     "odds": null,
     "min_odds": 1.57,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261221-famalicao-porto",
@@ -72838,12 +72838,12 @@
     "p": 0.6494,
     "odds": null,
     "min_odds": 1.59,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.14165,
   "odds": 8.18,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-20T21:09:45.619248+01:00"
  },
  {
@@ -72856,7 +72856,7 @@
   "p": 0.6256,
   "odds": null,
   "min_odds": 1.65,
-  "result": null,
+  "result": "won",
   "uid": "stat:P1-20261221-famalicao-porto:tirs-:24.5",
   "kind": "stat",
   "created": "2026-12-21T00:40:30.318684+01:00"
@@ -72871,7 +72871,7 @@
   "p": 0.6236,
   "odds": null,
   "min_odds": 1.65,
-  "result": null,
+  "result": "won",
   "uid": "stat:P1-20261221-rio-ave-benfica:tirs-:28.5",
   "kind": "stat",
   "created": "2026-12-21T00:40:30.318684+01:00"
@@ -72891,7 +72891,7 @@
     "p": 0.7002,
     "odds": null,
     "min_odds": 1.47,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "E0-20261221-chelsea-aston-villa",
@@ -72903,7 +72903,7 @@
     "p": 0.6915,
     "odds": null,
     "min_odds": 1.49,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261221-ath-bilbao-betis",
@@ -72915,7 +72915,7 @@
     "p": 0.6871,
     "odds": null,
     "min_odds": 1.5,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261221-famalicao-porto",
@@ -72927,7 +72927,7 @@
     "p": 0.6494,
     "odds": null,
     "min_odds": 1.59,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "T1-20261221-trabzonspor-kocaelispor",
@@ -72939,12 +72939,12 @@
     "p": 0.6487,
     "odds": null,
     "min_odds": 1.59,
-    "result": null
+    "result": "won"
    }
   ],
   "p": 0.14016,
   "odds": 8.27,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-21T00:40:30.318684+01:00"
  },
  {
@@ -72962,7 +72962,7 @@
     "p": 0.7002,
     "odds": null,
     "min_odds": 1.47,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "E0-20261221-chelsea-aston-villa",
@@ -72974,7 +72974,7 @@
     "p": 0.6916,
     "odds": null,
     "min_odds": 1.49,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "SP1-20261221-ath-bilbao-betis",
@@ -72986,7 +72986,7 @@
     "p": 0.6871,
     "odds": null,
     "min_odds": 1.5,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "P1-20261221-famalicao-porto",
@@ -72998,7 +72998,7 @@
     "p": 0.6494,
     "odds": null,
     "min_odds": 1.59,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "P1-20261221-rio-ave-benfica",
@@ -73010,12 +73010,400 @@
     "p": 0.6296,
     "odds": null,
     "min_odds": 1.64,
-    "result": null
+    "result": "lost"
    }
   ],
   "p": 0.13603,
   "odds": 8.52,
-  "result": null,
+  "result": "lost",
   "created": "2026-12-21T18:58:20.014203+01:00"
+ },
+ {
+  "match_id": "P1-20261222-sp-lisbon-estoril",
+  "match": "Sp Lisbon - Estoril",
+  "league": "Liga Portugal",
+  "ko": "2026-12-22T21:45:00+01:00",
+  "key": "12",
+  "label": "Pas de match nul",
+  "p": 0.8581,
+  "odds": null,
+  "min_odds": 1.2,
+  "result": null,
+  "uid": "solide:P1-20261222-sp-lisbon-estoril:12",
+  "kind": "solide",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "SC1-20261223-arbroath-inverness-c",
+  "match": "Arbroath - Inverness C",
+  "league": "Championship (Écosse)",
+  "ko": "2026-12-23T20:30:00+01:00",
+  "key": "a_scores",
+  "label": "Inverness C marque",
+  "p": 0.8033,
+  "odds": null,
+  "min_odds": 1.28,
+  "result": null,
+  "uid": "solide:SC1-20261223-arbroath-inverness-c:a_scores",
+  "kind": "solide",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "P1-20261222-sp-braga-academico-viseu",
+  "match": "Sp Braga - Academico Viseu",
+  "league": "Liga Portugal",
+  "ko": "2026-12-22T19:45:00+01:00",
+  "key": "o15",
+  "label": "Plus de 1,5 buts",
+  "p": 0.8019,
+  "odds": null,
+  "min_odds": 1.28,
+  "result": null,
+  "uid": "solide:P1-20261222-sp-braga-academico-viseu:o15",
+  "kind": "solide",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "E2-20261222-mansfield-leyton-orient",
+  "match": "Mansfield - Leyton Orient",
+  "league": "League One",
+  "ko": "2026-12-22T20:45:00+01:00",
+  "key": "o15",
+  "label": "Plus de 1,5 buts",
+  "p": 0.7859,
+  "odds": null,
+  "min_odds": 1.31,
+  "result": null,
+  "uid": "solide:E2-20261222-mansfield-leyton-orient:o15",
+  "kind": "solide",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "SC1-20261223-ayr-morton",
+  "match": "Ayr - Morton",
+  "league": "Championship (Écosse)",
+  "ko": "2026-12-23T20:45:00+01:00",
+  "key": "1N",
+  "label": "Ayr ou nul",
+  "p": 0.7808,
+  "odds": null,
+  "min_odds": 1.32,
+  "result": null,
+  "uid": "solide:SC1-20261223-ayr-morton:1N",
+  "kind": "solide",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "G1-20261223-olympiakos-aek",
+  "match": "Olympiakos - AEK",
+  "league": "Super League (Grèce)",
+  "ko": "2026-12-23T19:00:00+01:00",
+  "key": "h_scores",
+  "label": "Olympiakos marque",
+  "p": 0.7808,
+  "odds": null,
+  "min_odds": 1.32,
+  "result": null,
+  "uid": "solide:G1-20261223-olympiakos-aek:h_scores",
+  "kind": "solide",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "SC1-20261223-arbroath-inverness-c",
+  "match": "Arbroath - Inverness C",
+  "league": "Championship (Écosse)",
+  "ko": "2026-12-23T20:30:00+01:00",
+  "key": "tirs-:19.5",
+  "label": "Moins de 19,5 tirs",
+  "p": 0.8275,
+  "odds": null,
+  "min_odds": 1.24,
+  "result": null,
+  "uid": "stat:SC1-20261223-arbroath-inverness-c:tirs-:19.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "P1-20261222-sp-lisbon-estoril",
+  "match": "Sp Lisbon - Estoril",
+  "league": "Liga Portugal",
+  "ko": "2026-12-22T21:45:00+01:00",
+  "key": "tirs-:30.5",
+  "label": "Moins de 30,5 tirs",
+  "p": 0.6713,
+  "odds": null,
+  "min_odds": 1.53,
+  "result": null,
+  "uid": "stat:P1-20261222-sp-lisbon-estoril:tirs-:30.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "SC1-20261223-ayr-morton",
+  "match": "Ayr - Morton",
+  "league": "Championship (Écosse)",
+  "ko": "2026-12-23T20:45:00+01:00",
+  "key": "cadres+:6.5",
+  "label": "Plus de 6,5 tirs cadrés",
+  "p": 0.6639,
+  "odds": null,
+  "min_odds": 1.55,
+  "result": null,
+  "uid": "stat:SC1-20261223-ayr-morton:cadres+:6.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "E2-20261222-mansfield-leyton-orient",
+  "match": "Mansfield - Leyton Orient",
+  "league": "League One",
+  "ko": "2026-12-22T20:45:00+01:00",
+  "key": "tirs-:27.5",
+  "label": "Moins de 27,5 tirs",
+  "p": 0.653,
+  "odds": null,
+  "min_odds": 1.58,
+  "result": null,
+  "uid": "stat:E2-20261222-mansfield-leyton-orient:tirs-:27.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "SC1-20261223-arbroath-inverness-c",
+  "match": "Arbroath - Inverness C",
+  "league": "Championship (Écosse)",
+  "ko": "2026-12-23T20:30:00+01:00",
+  "key": "cadres+:5.5",
+  "label": "Plus de 5,5 tirs cadrés",
+  "p": 0.6526,
+  "odds": null,
+  "min_odds": 1.58,
+  "result": null,
+  "uid": "stat:SC1-20261223-arbroath-inverness-c:cadres+:5.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "SC1-20261223-ayr-morton",
+  "match": "Ayr - Morton",
+  "league": "Championship (Écosse)",
+  "ko": "2026-12-23T20:45:00+01:00",
+  "key": "tirs-:20.5",
+  "label": "Moins de 20,5 tirs",
+  "p": 0.652,
+  "odds": null,
+  "min_odds": 1.58,
+  "result": null,
+  "uid": "stat:SC1-20261223-ayr-morton:tirs-:20.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "G1-20261223-olympiakos-aek",
+  "match": "Olympiakos - AEK",
+  "league": "Super League (Grèce)",
+  "ko": "2026-12-23T19:00:00+01:00",
+  "key": "cadres+:6.5",
+  "label": "Plus de 6,5 tirs cadrés",
+  "p": 0.6386,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:G1-20261223-olympiakos-aek:cadres+:6.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "E2-20261222-mansfield-leyton-orient",
+  "match": "Mansfield - Leyton Orient",
+  "league": "League One",
+  "ko": "2026-12-22T20:45:00+01:00",
+  "key": "cadres+:6.5",
+  "label": "Plus de 6,5 tirs cadrés",
+  "p": 0.6379,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:E2-20261222-mansfield-leyton-orient:cadres+:6.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "G1-20261223-olympiakos-aek",
+  "match": "Olympiakos - AEK",
+  "league": "Super League (Grèce)",
+  "ko": "2026-12-23T19:00:00+01:00",
+  "key": "tirs+:23.5",
+  "label": "Plus de 23,5 tirs",
+  "p": 0.6364,
+  "odds": null,
+  "min_odds": 1.62,
+  "result": null,
+  "uid": "stat:G1-20261223-olympiakos-aek:tirs+:23.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "P1-20261222-sp-lisbon-estoril",
+  "match": "Sp Lisbon - Estoril",
+  "league": "Liga Portugal",
+  "ko": "2026-12-22T21:45:00+01:00",
+  "key": "cadres+:8.5",
+  "label": "Plus de 8,5 tirs cadrés",
+  "p": 0.6294,
+  "odds": null,
+  "min_odds": 1.64,
+  "result": null,
+  "uid": "stat:P1-20261222-sp-lisbon-estoril:cadres+:8.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "P1-20261222-sp-braga-academico-viseu",
+  "match": "Sp Braga - Academico Viseu",
+  "league": "Liga Portugal",
+  "ko": "2026-12-22T19:45:00+01:00",
+  "key": "cadres-:9.5",
+  "label": "Moins de 9,5 tirs cadrés",
+  "p": 0.6269,
+  "odds": null,
+  "min_odds": 1.64,
+  "result": null,
+  "uid": "stat:P1-20261222-sp-braga-academico-viseu:cadres-:9.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "match_id": "P1-20261222-sp-braga-academico-viseu",
+  "match": "Sp Braga - Academico Viseu",
+  "league": "Liga Portugal",
+  "ko": "2026-12-22T19:45:00+01:00",
+  "key": "tirs-:28.5",
+  "label": "Moins de 28,5 tirs",
+  "p": 0.6267,
+  "odds": null,
+  "min_odds": 1.64,
+  "result": null,
+  "uid": "stat:P1-20261222-sp-braga-academico-viseu:tirs-:28.5",
+  "kind": "stat",
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "uid": "combo:cb773d1cc3",
+  "kind": "combo",
+  "name": "Le combiné béton",
+  "legs": [
+   {
+    "match_id": "P1-20261222-sp-lisbon-estoril",
+    "match": "Sp Lisbon - Estoril",
+    "league": "Liga Portugal",
+    "ko": "2026-12-22T21:45:00+01:00",
+    "key": "12",
+    "label": "Pas de match nul",
+    "p": 0.8581,
+    "odds": null,
+    "min_odds": 1.2,
+    "result": null
+   },
+   {
+    "match_id": "SC1-20261223-arbroath-inverness-c",
+    "match": "Arbroath - Inverness C",
+    "league": "Championship (Écosse)",
+    "ko": "2026-12-23T20:30:00+01:00",
+    "key": "a_scores",
+    "label": "Inverness C marque",
+    "p": 0.8033,
+    "odds": null,
+    "min_odds": 1.28,
+    "result": null
+   },
+   {
+    "match_id": "P1-20261222-sp-braga-academico-viseu",
+    "match": "Sp Braga - Academico Viseu",
+    "league": "Liga Portugal",
+    "ko": "2026-12-22T19:45:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8019,
+    "odds": null,
+    "min_odds": 1.28,
+    "result": null
+   }
+  ],
+  "p": 0.55278,
+  "odds": 1.98,
+  "result": null,
+  "created": "2026-12-22T12:44:59.176409+01:00"
+ },
+ {
+  "uid": "combo:ca46d17832",
+  "kind": "combo",
+  "name": "Grosse chatte",
+  "legs": [
+   {
+    "match_id": "SC1-20261223-arbroath-inverness-c",
+    "match": "Arbroath - Inverness C",
+    "league": "Championship (Écosse)",
+    "ko": "2026-12-23T20:30:00+01:00",
+    "key": "tirs-:19.5",
+    "label": "Moins de 19,5 tirs",
+    "p": 0.8275,
+    "odds": null,
+    "min_odds": 1.24,
+    "result": null
+   },
+   {
+    "match_id": "P1-20261222-sp-lisbon-estoril",
+    "match": "Sp Lisbon - Estoril",
+    "league": "Liga Portugal",
+    "ko": "2026-12-22T21:45:00+01:00",
+    "key": "tirs-:30.5",
+    "label": "Moins de 30,5 tirs",
+    "p": 0.6713,
+    "odds": null,
+    "min_odds": 1.53,
+    "result": null
+   },
+   {
+    "match_id": "SC1-20261223-ayr-morton",
+    "match": "Ayr - Morton",
+    "league": "Championship (Écosse)",
+    "ko": "2026-12-23T20:45:00+01:00",
+    "key": "cadres+:6.5",
+    "label": "Plus de 6,5 tirs cadrés",
+    "p": 0.6639,
+    "odds": null,
+    "min_odds": 1.55,
+    "result": null
+   },
+   {
+    "match_id": "E2-20261222-mansfield-leyton-orient",
+    "match": "Mansfield - Leyton Orient",
+    "league": "League One",
+    "ko": "2026-12-22T20:45:00+01:00",
+    "key": "tirs-:27.5",
+    "label": "Moins de 27,5 tirs",
+    "p": 0.653,
+    "odds": null,
+    "min_odds": 1.58,
+    "result": null
+   },
+   {
+    "match_id": "G1-20261223-olympiakos-aek",
+    "match": "Olympiakos - AEK",
+    "league": "Super League (Grèce)",
+    "ko": "2026-12-23T19:00:00+01:00",
+    "key": "cadres+:6.5",
+    "label": "Plus de 6,5 tirs cadrés",
+    "p": 0.6386,
+    "odds": null,
+    "min_odds": 1.61,
+    "result": null
+   }
+  ],
+  "p": 0.15379,
+  "odds": 7.54,
+  "result": null,
+  "created": "2026-12-22T12:44:59.176409+01:00"
  }
 ]
