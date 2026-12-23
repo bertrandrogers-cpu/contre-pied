@@ -73499,5 +73499,40 @@
   "odds": 2.22,
   "result": null,
   "created": "2026-12-23T01:33:13.653480+01:00"
+ },
+ {
+  "uid": "combo:bf9943e747",
+  "kind": "combo",
+  "name": "Le combiné béton",
+  "legs": [
+   {
+    "match_id": "SC1-20261223-arbroath-inverness-c",
+    "match": "Arbroath - Inverness C",
+    "league": "Championship (Écosse)",
+    "ko": "2026-12-23T20:30:00+01:00",
+    "key": "a_scores",
+    "label": "Inverness C marque",
+    "p": 0.8033,
+    "odds": null,
+    "min_odds": 1.28,
+    "result": null
+   },
+   {
+    "match_id": "SC1-20261223-ayr-morton",
+    "match": "Ayr - Morton",
+    "league": "Championship (Écosse)",
+    "ko": "2026-12-23T20:45:00+01:00",
+    "key": "1N",
+    "label": "Ayr ou nul",
+    "p": 0.7808,
+    "odds": null,
+    "min_odds": 1.32,
+    "result": null
+   }
+  ],
+  "p": 0.62721,
+  "odds": 1.69,
+  "result": null,
+  "created": "2026-12-23T20:06:36.154407+01:00"
  }
 ]
