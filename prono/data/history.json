@@ -77365,5 +77365,100 @@
   "odds": 9.61,
   "result": null,
   "created": "2026-12-27T16:26:02.945755+01:00"
+ },
+ {
+  "match_id": "P1-20261228-gil-vicente-arouca",
+  "match": "Gil Vicente - Arouca",
+  "league": "Liga Portugal",
+  "ko": "2026-12-28T19:45:00+01:00",
+  "key": "tirs+:22.5",
+  "label": "Plus de 22,5 tirs",
+  "p": 0.6385,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:P1-20261228-gil-vicente-arouca:tirs+:22.5",
+  "kind": "stat",
+  "created": "2026-12-27T21:44:46.133348+01:00"
+ },
+ {
+  "match_id": "P1-20261228-porto-nacional",
+  "match": "Porto - Nacional",
+  "league": "Liga Portugal",
+  "ko": "2026-12-28T21:45:00+01:00",
+  "key": "tirs+:24.5",
+  "label": "Plus de 24,5 tirs",
+  "p": 0.6378,
+  "odds": null,
+  "min_odds": 1.61,
+  "result": null,
+  "uid": "stat:P1-20261228-porto-nacional:tirs+:24.5",
+  "kind": "stat",
+  "created": "2026-12-27T21:44:46.133348+01:00"
+ },
+ {
+  "match_id": "P1-20261228-porto-nacional",
+  "match": "Porto - Nacional",
+  "league": "Liga Portugal",
+  "ko": "2026-12-28T21:45:00+01:00",
+  "key": "cadres-:10.5",
+  "label": "Moins de 10,5 tirs cadrés",
+  "p": 0.6314,
+  "odds": null,
+  "min_odds": 1.63,
+  "result": null,
+  "uid": "stat:P1-20261228-porto-nacional:cadres-:10.5",
+  "kind": "stat",
+  "created": "2026-12-27T21:44:46.133348+01:00"
+ },
+ {
+  "match_id": "P1-20261228-maritimo-sp-braga",
+  "match": "Maritimo - Sp Braga",
+  "league": "Liga Portugal",
+  "ko": "2026-12-28T19:00:00+01:00",
+  "key": "tirs+:21.5",
+  "label": "Plus de 21,5 tirs",
+  "p": 0.6258,
+  "odds": null,
+  "min_odds": 1.65,
+  "result": null,
+  "uid": "stat:P1-20261228-maritimo-sp-braga:tirs+:21.5",
+  "kind": "stat",
+  "created": "2026-12-27T21:44:46.133348+01:00"
+ },
+ {
+  "uid": "combo:e716c065bb",
+  "kind": "combo",
+  "name": "Le combiné béton",
+  "legs": [
+   {
+    "match_id": "P1-20261228-porto-nacional",
+    "match": "Porto - Nacional",
+    "league": "Liga Portugal",
+    "ko": "2026-12-28T21:45:00+01:00",
+    "key": "o15",
+    "label": "Plus de 1,5 buts",
+    "p": 0.8497,
+    "odds": null,
+    "min_odds": 1.21,
+    "result": null
+   },
+   {
+    "match_id": "P1-20261228-maritimo-sp-braga",
+    "match": "Maritimo - Sp Braga",
+    "league": "Liga Portugal",
+    "ko": "2026-12-28T19:00:00+01:00",
+    "key": "N2",
+    "label": "Sp Braga ou nul",
+    "p": 0.8083,
+    "odds": null,
+    "min_odds": 1.27,
+    "result": null
+   }
+  ],
+  "p": 0.68685,
+  "odds": 1.54,
+  "result": null,
+  "created": "2026-12-27T21:44:46.133348+01:00"
  }
 ]
