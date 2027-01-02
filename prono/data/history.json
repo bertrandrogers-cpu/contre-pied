@@ -79967,7 +79967,7 @@
   "p": 0.5559,
   "odds": null,
   "min_odds": 1.85,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-188991:s1",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -79982,7 +79982,7 @@
   "p": 0.5413,
   "odds": null,
   "min_odds": 1.9,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-189010:w2",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80027,7 +80027,7 @@
   "p": 0.5091,
   "odds": null,
   "min_odds": 2.02,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-188988:w2",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80042,7 +80042,7 @@
   "p": 0.509,
   "odds": null,
   "min_odds": 2.02,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:tn-189002:w2",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80102,7 +80102,7 @@
   "p": 0.4943,
   "odds": null,
   "min_odds": 2.08,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-188992:w1",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80117,7 +80117,7 @@
   "p": 0.4915,
   "odds": null,
   "min_odds": 2.1,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:tn-188985:w1",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80132,7 +80132,7 @@
   "p": 0.485,
   "odds": null,
   "min_odds": 2.12,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-188986:w2",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80207,7 +80207,7 @@
   "p": 0.4486,
   "odds": null,
   "min_odds": 2.3,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:tn-188982:w2",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80237,7 +80237,7 @@
   "p": 0.4409,
   "odds": null,
   "min_odds": 2.34,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-189009:w2",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80252,7 +80252,7 @@
   "p": 0.4352,
   "odds": null,
   "min_odds": 2.37,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:tn-188983:w2",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80267,7 +80267,7 @@
   "p": 0.43,
   "odds": null,
   "min_odds": 2.4,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-189007:w2",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80327,7 +80327,7 @@
   "p": 0.4036,
   "odds": null,
   "min_odds": 2.55,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-189004:w2",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80387,7 +80387,7 @@
   "p": 0.3916,
   "odds": null,
   "min_odds": 2.63,
-  "result": null,
+  "result": "won",
   "uid": "contre_pied:tn-189006:w1",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80402,7 +80402,7 @@
   "p": 0.369,
   "odds": null,
   "min_odds": 2.79,
-  "result": null,
+  "result": "lost",
   "uid": "contre_pied:tn-188989:w1",
   "kind": "contre_pied",
   "created": "2027-01-01T13:55:42.822817+01:00"
@@ -80645,7 +80645,7 @@
     "p": 0.369,
     "odds": null,
     "min_odds": 2.79,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-189006",
@@ -80657,7 +80657,7 @@
     "p": 0.3916,
     "odds": null,
     "min_odds": 2.63,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-189001",
@@ -80674,7 +80674,7 @@
   ],
   "p": 0.00728,
   "odds": 159.19,
-  "result": null,
+  "result": "lost",
   "created": "2027-01-01T13:55:42.822817+01:00"
  },
  {
@@ -80991,7 +80991,7 @@
     "p": 0.369,
     "odds": null,
     "min_odds": 2.79,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-189006",
@@ -81003,7 +81003,7 @@
     "p": 0.3916,
     "odds": null,
     "min_odds": 2.63,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-189003",
@@ -81080,7 +81080,7 @@
   ],
   "p": 0.00099,
   "odds": 1006.46,
-  "result": null,
+  "result": "lost",
   "created": "2027-01-01T13:55:42.822817+01:00"
  },
  {
@@ -81205,7 +81205,7 @@
     "p": 0.3916,
     "odds": null,
     "min_odds": 2.63,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-189001",
@@ -81551,7 +81551,7 @@
     "p": 0.3916,
     "odds": null,
     "min_odds": 2.63,
-    "result": null
+    "result": "won"
    },
    {
     "match_id": "tn-189004",
@@ -81563,7 +81563,7 @@
     "p": 0.4036,
     "odds": null,
     "min_odds": 2.55,
-    "result": null
+    "result": "lost"
    },
    {
     "match_id": "tn-189003",
@@ -81640,7 +81640,479 @@
   ],
   "p": 0.00094,
   "odds": 1059.44,
-  "result": null,
+  "result": "lost",
   "created": "2027-01-01T23:19:27.702710+01:00"
+ },
+ {
+  "match_id": "tn-188052",
+  "match": "Tereza Valentova - Antonia Ruzic",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "w2",
+  "label": "Victoire Antonia Ruzic",
+  "p": 0.486,
+  "odds": null,
+  "min_odds": 2.12,
+  "result": null,
+  "uid": "contre_pied:tn-188052:w2",
+  "kind": "contre_pied",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "match_id": "tn-188049",
+  "match": "Camila Osorio - Catherine McNally",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "s1",
+  "label": "Camila Osorio gagne au moins un set",
+  "p": 0.5401,
+  "odds": null,
+  "min_odds": 1.91,
+  "result": null,
+  "uid": "contre_pied:tn-188049:s1",
+  "kind": "contre_pied",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "match_id": "tn-188048",
+  "match": "Darja Vidmanova - Sinja Kraus",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "w2",
+  "label": "Victoire Sinja Kraus",
+  "p": 0.507,
+  "odds": null,
+  "min_odds": 2.03,
+  "result": null,
+  "uid": "contre_pied:tn-188048:w2",
+  "kind": "contre_pied",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "match_id": "tn-188053",
+  "match": "Anna Blinkova - Sloane Stephens",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "w2",
+  "label": "Victoire Sloane Stephens",
+  "p": 0.4633,
+  "odds": null,
+  "min_odds": 2.22,
+  "result": null,
+  "uid": "contre_pied:tn-188053:w2",
+  "kind": "contre_pied",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "match_id": "tn-188070",
+  "match": "Iva Jovic - Claire Liu",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "s2",
+  "label": "Claire Liu gagne au moins un set",
+  "p": 0.462,
+  "odds": null,
+  "min_odds": 2.23,
+  "result": null,
+  "uid": "contre_pied:tn-188070:s2",
+  "kind": "contre_pied",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "match_id": "tn-188072",
+  "match": "Sofia Kenin - Katie Volynets",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "w1",
+  "label": "Victoire Sofia Kenin",
+  "p": 0.46,
+  "odds": null,
+  "min_odds": 2.24,
+  "result": null,
+  "uid": "contre_pied:tn-188072:w1",
+  "kind": "contre_pied",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "match_id": "tn-188047",
+  "match": "Lanlana Tararudee - Kaitlin Quevedo",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "w1",
+  "label": "Victoire Lanlana Tararudee",
+  "p": 0.4593,
+  "odds": null,
+  "min_odds": 2.24,
+  "result": null,
+  "uid": "contre_pied:tn-188047:w1",
+  "kind": "contre_pied",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "match_id": "tn-188069",
+  "match": "Wang Xiyu - Magda Linette",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "w1",
+  "label": "Victoire Wang Xiyu",
+  "p": 0.4143,
+  "odds": null,
+  "min_odds": 2.49,
+  "result": null,
+  "uid": "contre_pied:tn-188069:w1",
+  "kind": "contre_pied",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "match_id": "tn-188055",
+  "match": "Julieta Pareja - Wang Xinyu",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "w1",
+  "label": "Victoire Julieta Pareja",
+  "p": 0.3624,
+  "odds": null,
+  "min_odds": 2.84,
+  "result": null,
+  "uid": "contre_pied:tn-188055:w1",
+  "kind": "contre_pied",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "match_id": "tn-188067",
+  "match": "Bianca Andreescu - Elina Svitolina",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "w2",
+  "label": "Victoire Elina Svitolina",
+  "p": 0.8907,
+  "odds": null,
+  "min_odds": 1.16,
+  "result": null,
+  "uid": "solide:tn-188067:w2",
+  "kind": "solide",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "match_id": "tn-188070",
+  "match": "Iva Jovic - Claire Liu",
+  "league": "WTA · ASB Classic",
+  "ko": "2027-01-04T20:00:00+01:00",
+  "key": "s1",
+  "label": "Iva Jovic gagne au moins un set",
+  "p": 0.8629,
+  "odds": null,
+  "min_odds": 1.19,
+  "result": null,
+  "uid": "solide:tn-188070:s1",
+  "kind": "solide",
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "uid": "combo:5545fe4639",
+  "kind": "combo",
+  "name": "Le combiné béton",
+  "legs": [
+   {
+    "match_id": "tn-187769",
+    "match": "Adolfo Daniel Vallejo - Alexander Zverev",
+    "league": "ATP · Brisbane International presented by ANZ",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Alexander Zverev",
+    "p": 0.9289,
+    "odds": null,
+    "min_odds": 1.11,
+    "result": null
+   },
+   {
+    "match_id": "tn-188067",
+    "match": "Bianca Andreescu - Elina Svitolina",
+    "league": "WTA · ASB Classic",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Elina Svitolina",
+    "p": 0.8907,
+    "odds": null,
+    "min_odds": 1.16,
+    "result": null
+   },
+   {
+    "match_id": "tn-187772",
+    "match": "Alexei Popyrin - Taylor Fritz",
+    "league": "ATP · Brisbane International presented by ANZ",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "s2",
+    "label": "Taylor Fritz gagne au moins un set",
+    "p": 0.8773,
+    "odds": null,
+    "min_odds": 1.17,
+    "result": null
+   }
+  ],
+  "p": 0.72591,
+  "odds": 1.51,
+  "result": null,
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "uid": "combo:51954ad3a3",
+  "kind": "combo",
+  "name": "Petite chatte",
+  "legs": [
+   {
+    "match_id": "tn-187782",
+    "match": "Learner Tien - Tomas Machac",
+    "league": "ATP · Brisbane International presented by ANZ",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "s2",
+    "label": "Tomas Machac gagne au moins un set",
+    "p": 0.5853,
+    "odds": null,
+    "min_odds": 1.76,
+    "result": null
+   },
+   {
+    "match_id": "SP2-20270102-granada-almeria",
+    "match": "Granada - Almeria",
+    "league": "Liga 2",
+    "ko": "2027-01-02T21:00:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5394,
+    "odds": null,
+    "min_odds": 1.91,
+    "result": null
+   },
+   {
+    "match_id": "F1-20270103-paris-fc-le-havre",
+    "match": "Paris FC - Le Havre",
+    "league": "Ligue 1",
+    "ko": "2027-01-03T17:15:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5337,
+    "odds": null,
+    "min_odds": 1.93,
+    "result": null
+   }
+  ],
+  "p": 0.1685,
+  "odds": 6.48,
+  "result": null,
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "uid": "combo:58f70611ae",
+  "kind": "combo",
+  "name": "Grosse chatte",
+  "legs": [
+   {
+    "match_id": "tn-187982",
+    "match": "Cristina Bucsa - Emerson Jones",
+    "league": "WTA · Brisbane International presented by ANZ",
+    "ko": "2027-01-03T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Emerson Jones",
+    "p": 0.3524,
+    "odds": null,
+    "min_odds": 2.92,
+    "result": null
+   },
+   {
+    "match_id": "tn-188055",
+    "match": "Julieta Pareja - Wang Xinyu",
+    "league": "WTA · ASB Classic",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Julieta Pareja",
+    "p": 0.3624,
+    "odds": null,
+    "min_odds": 2.84,
+    "result": null
+   },
+   {
+    "match_id": "tn-187971",
+    "match": "Magdalena Frech - Nikola Bartunkova",
+    "league": "WTA · Brisbane International presented by ANZ",
+    "ko": "2027-01-03T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Magdalena Frech",
+    "p": 0.3927,
+    "odds": null,
+    "min_odds": 2.62,
+    "result": null
+   },
+   {
+    "match_id": "tn-187954",
+    "match": "Katie Boulter - Tatjana Maria",
+    "league": "WTA · Brisbane International presented by ANZ",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Tatjana Maria",
+    "p": 0.3977,
+    "odds": null,
+    "min_odds": 2.59,
+    "result": null
+   },
+   {
+    "match_id": "tn-187770",
+    "match": "Sebastian Baez - Nuno Borges",
+    "league": "ATP · Brisbane International presented by ANZ",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Sebastian Baez",
+    "p": 0.4117,
+    "odds": null,
+    "min_odds": 2.5,
+    "result": null
+   }
+  ],
+  "p": 0.00821,
+  "odds": 141.17,
+  "result": null,
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "uid": "combo:5ecd4d0607",
+  "kind": "combo",
+  "name": "Le ticket à 1000",
+  "legs": [
+   {
+    "match_id": "tn-187963",
+    "match": "Kimberly Birrell - Ashlyn Krueger",
+    "league": "WTA · Brisbane International presented by ANZ",
+    "ko": "2027-01-03T03:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Kimberly Birrell",
+    "p": 0.4221,
+    "odds": null,
+    "min_odds": 2.44,
+    "result": null
+   },
+   {
+    "match_id": "tn-187982",
+    "match": "Cristina Bucsa - Emerson Jones",
+    "league": "WTA · Brisbane International presented by ANZ",
+    "ko": "2027-01-03T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Emerson Jones",
+    "p": 0.3524,
+    "odds": null,
+    "min_odds": 2.92,
+    "result": null
+   },
+   {
+    "match_id": "tn-187971",
+    "match": "Magdalena Frech - Nikola Bartunkova",
+    "league": "WTA · Brisbane International presented by ANZ",
+    "ko": "2027-01-03T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Magdalena Frech",
+    "p": 0.3927,
+    "odds": null,
+    "min_odds": 2.62,
+    "result": null
+   },
+   {
+    "match_id": "tn-188055",
+    "match": "Julieta Pareja - Wang Xinyu",
+    "league": "WTA · ASB Classic",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Julieta Pareja",
+    "p": 0.3624,
+    "odds": null,
+    "min_odds": 2.84,
+    "result": null
+   },
+   {
+    "match_id": "tn-187954",
+    "match": "Katie Boulter - Tatjana Maria",
+    "league": "WTA · Brisbane International presented by ANZ",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "w2",
+    "label": "Victoire Tatjana Maria",
+    "p": 0.3977,
+    "odds": null,
+    "min_odds": 2.59,
+    "result": null
+   },
+   {
+    "match_id": "tn-187770",
+    "match": "Sebastian Baez - Nuno Borges",
+    "league": "ATP · Brisbane International presented by ANZ",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Sebastian Baez",
+    "p": 0.4117,
+    "odds": null,
+    "min_odds": 2.5,
+    "result": null
+   },
+   {
+    "match_id": "tn-188069",
+    "match": "Wang Xiyu - Magda Linette",
+    "league": "WTA · ASB Classic",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Wang Xiyu",
+    "p": 0.4143,
+    "odds": null,
+    "min_odds": 2.49,
+    "result": null
+   },
+   {
+    "match_id": "tn-187790",
+    "match": "Alex de Minaur - Thiago Agustin Tirante",
+    "league": "ATP · Brisbane International presented by ANZ",
+    "ko": "2027-01-04T20:00:00+01:00",
+    "key": "w1",
+    "label": "Victoire Alex de Minaur",
+    "p": 0.6821,
+    "odds": null,
+    "min_odds": 1.51,
+    "result": null
+   }
+  ],
+  "p": 0.00098,
+  "odds": 1020.87,
+  "result": null,
+  "created": "2027-01-02T07:42:23.247906+01:00"
+ },
+ {
+  "uid": "coup:6deaaac3f5",
+  "kind": "coup",
+  "name": "La grosse cote du jour",
+  "legs": [
+   {
+    "match_id": "F1-20270103-paris-fc-le-havre",
+    "match": "Paris FC - Le Havre",
+    "league": "Ligue 1",
+    "ko": "2027-01-03T17:15:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5337,
+    "odds": null,
+    "min_odds": 1.93,
+    "result": null
+   },
+   {
+    "match_id": "SP2-20270102-granada-almeria",
+    "match": "Granada - Almeria",
+    "league": "Liga 2",
+    "ko": "2027-01-02T21:00:00+01:00",
+    "key": "btts",
+    "label": "Les deux équipes marquent",
+    "p": 0.5394,
+    "odds": null,
+    "min_odds": 1.91,
+    "result": null
+   }
+  ],
+  "p": 0.28788,
+  "odds": 3.69,
+  "result": null,
+  "created": "2027-01-02T07:42:23.247906+01:00"
  }
 ]
